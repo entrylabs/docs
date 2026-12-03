@@ -8,7 +8,9 @@
   "scripts": {
     "start": "hexo server -p 5001",
     "deploy": "hexo deploy --generate",
-    "build": "hexo generate"
+    "build": "hexo generate",
+    "search-index": "pagefind --site public",
+    "preview": "hexo generate && pagefind --site public --serve"
   },
   "dependencies": {
     "hexo": "^5.4.0",
@@ -30,5 +32,8 @@
     "cheerio": "0.22.0",
     "nth-check": "2.0.1",
     "minimist": "0.2.1"
+  },
+  "devDependencies": {
+    "pagefind": "1.6.0"
   }
 }

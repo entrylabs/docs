@@ -86,54 +86,20 @@
         <script src="<%- url_for("/js/css.escape.js") %>"></script>
         <script src="<%- url_for("/js/common.js") %>"></script>
 
-        <!-- at the end of the HEAD -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
+        <!-- 검색: hexo generate 뒤 public/ 을 색인한 Pagefind -->
+        <link rel="stylesheet" href="<%- url_for("/pagefind/pagefind-component-ui.css") %>">
         <style>
             :root {
-                --docsearch-primary-color: #42b983;
-            }
-            
-            .DocSearch-Button {
-                background: #ffffff;
-                border: 1px solid #e3e3e3;
-                height: 30px;
-                line-height: 30px;
-            }
-
-            .DocSearch-Button:active, .DocSearch-Button:focus, .DocSearch-Button:hover {
-                background: var(--docsearch-searchbox-focus-background);
-                box-shadow: var(--docsearch-searchbox-shadow);
-                color: #2c3e50;
-                outline: none;
-            }
-            .DocSearch-Button-Placeholder {
-                font-size: 0.9rem;
+                --pf-border-focus: #42b983;
+                --pf-outline-focus: #42b983;
             }
             .search-query-nav-wrapper {
-
                 vertical-align: middle !important;
             }
         </style>
-        <!-- at the end of the BODY -->
-        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@docsearch/js@3"></script>
-        <script>
-        [
-            '#search-query-nav',
-            '#search-query-sidebar',
-            '#search-query-menu'
-        ].forEach(function (selector) {
-            if (!document.querySelector(selector)) return
-                var match = window.location.pathname.match(/^\/(v\d+)/)
-                var version = match ? match[1] : 'v2'
-                docsearch({
-                    container: selector,
-                    appId: 'SA68SZF1Z4',
-                    apiKey: '2148f56602c452593e686003893d065b',
-                    indexName: 'entrylabs',
-                    insights: true
-                });
-            })
-        </script>
+        <pagefind-config lang="ko" bundle-path="<%- url_for("/pagefind/") %>"></pagefind-config>
+        <pagefind-modal></pagefind-modal>
+        <script type="module" src="<%- url_for("/pagefind/pagefind-component-ui.js") %>"></script>
 
         <!-- fastclick -->
         <script src="//cdnjs.cloudflare.com/ajax/libs/fastclick/1.0.6/fastclick.min.js"></script>

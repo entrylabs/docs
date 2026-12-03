@@ -5,6 +5,10 @@ on:
     branches:
       - master  # default branch
 
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   pages:
     runs-on: ubuntu-latest
@@ -25,6 +29,8 @@ jobs:
         run: npm install
       - name: Build
         run: npm run build
+      - name: Build search index
+        run: npm run search-index
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v3
         with:

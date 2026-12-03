@@ -8,7 +8,9 @@
   "scripts": {
     "start": "hexo server -p 5001",
     "deploy": "hexo deploy --generate",
-    "build": "hexo generate"
+    "build": "hexo generate",
+    "search-index": "pagefind --site public",
+    "preview": "hexo generate && pagefind --site public --serve"
   },
   "dependencies": {
     "hexo": "^8.1.2",
@@ -25,5 +27,8 @@
     "hexo-renderer-marked": "^7.0.1",
     "hexo-renderer-stylus": "^3.0.1",
     "hexo-server": "^3.0.0"
+  },
+  "devDependencies": {
+    "pagefind": "1.6.0"
   }
 }

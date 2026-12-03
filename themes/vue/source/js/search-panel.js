@@ -191,6 +191,31 @@ function bind() {
     setEmptyState(getInput() ? getInput().value : '');
 }
 
+/*
+ * 헤더 키캡 다듬기
+ * - ⌘ 는 본문 폰트에 없어 대체 폰트로 그려지며 K 보다 위로 떠 보였다. 같은 높이의 SVG 로 바꾼다.
+ * - 'Ctrl K' 처럼 글자 키면 붙여 쓰지 않도록 is-word 를 붙인다(⌘K 는 붙여 쓴다).
+ * 키캡 묶음은 aria-hidden 이고 단축키 이름은 버튼의 aria-keyshortcuts 가 알려 준다.
+ */
+const COMMAND_ICON = '<svg class="pf-trigger-key-icon" viewBox="0 0 24 24" aria-hidden="true">'
+    + '<path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>'
+    + '</svg>';
+
+function polishShortcuts() {
+    document.querySelectorAll('.pf-trigger-shortcut').forEach((shortcut) => {
+        const keys = Array.from(shortcut.querySelectorAll('.pf-trigger-key'));
+        keys.forEach((key) => {
+            if (key.textContent.trim() === '\u2318') {
+                key.classList.add('is-icon');
+                key.innerHTML = COMMAND_ICON;
+            }
+        });
+        const first = keys[0];
+        shortcut.classList.toggle('is-word', !!first && !first.classList.contains('is-icon') && first.textContent.trim().length > 1);
+    });
+}
+customElements.whenDefined('pagefind-modal-trigger').then(() => requestAnimationFrame(polishShortcuts));
+
 if (modal && panel) {
     // pagefind-modal 이 자식 요소를 dialog 안으로 옮긴 뒤에 붙인다
     customElements.whenDefined('pagefind-modal').then(() => requestAnimationFrame(bind));

@@ -54,20 +54,56 @@
     color: inherit;
 }
 
-/* 키캡: 테두리 없이 작고 옅게 */
+/*
+ * 키캡: ⌘K(비 Mac 은 Ctrl K)를 pill 보다 한 단계 진한 작은 칩 하나로 묶는다.
+ * 칩은 박스 기준으로 pill 세로 가운데(높이 18px, 위아래 6px)에 두고,
+ * 칩 앞 간격(6 + 2 = 8px)을 아이콘-글자 간격(6px)보다 조금 넓게 둔다.
+ * 칩은 가장자리가 또렷한 채워진 상자라 같은 12px 이면 아이콘 쪽보다 멀어 보인다.
+ * 7·9·10·12px 를 확대 캡처로 비교해 왼쪽(아이콘 앞 12px)과 같아 보이는 10px 로 둔다.
+ */
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-btn:has(.pf-trigger-shortcut) {
+    padding-inline-end: 10px;
+}
 :is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-shortcut {
+    display: inline-flex;
+    align-items: center;
     gap: 1px;
-    margin-inline-start: 6px;
+    height: 18px;
+    margin-inline-start: 2px;
+    padding: 0 5px;
+    background: #e4e9e9;
+    border-radius: 4px;
+    transition: background-color 0.15s;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-shortcut.is-word {
+    gap: 3px;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-btn:hover .pf-trigger-shortcut {
+    background: #dce2e2;
 }
 :is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-key {
     min-width: 0;
-    height: auto;
-    padding: 0 1px;
+    height: 18px;
+    padding: 0;
     background: transparent;
     border: 0;
     font-size: 11px;
-    font-weight: 400;
-    color: #a9b3b4;
+    font-weight: 500;
+    line-height: 18px;
+    color: #7f8c8d;
+}
+/*
+ * ⌘ 아이콘(js/search-panel.js 가 글자를 SVG 로 바꾼다): K 의 cap height(11px x 0.66 ≈ 7px)에
+ * 획 두께만큼 더한 8px 정사각으로 두고, 칩의 inline-flex 가운데 정렬로 K 와 시각 중심을 맞춘다.
+ */
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-key.is-icon {
+    display: inline-flex;
+    align-items: center;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-key-icon {
+    display: block;
+    width: 8px;
+    height: 8px;
 }
 
 /*
@@ -219,7 +255,8 @@
 
 /*
  * 최근 검색어: 글자를 제목·칩과 같은 시작선에 두고, hover 배경만 양옆으로 8px 넓힌다.
- * x 버튼(24px, 아이콘 10px)은 margin-right 1px 이면 아이콘 오른쪽 끝이 내용 오른쪽 끝과 맞는다.
+ * × 버튼(24px)은 행(36px) 안에서 위아래가 선택 테두리(2px) 안쪽으로 4px 떨어진다.
+ * 오른쪽도 4px 가 되도록 margin-right 6px 로 두어 × 가 선택 행 안에 한 덩어리로 들어가게 한다.
  */
 /* .search-panel li { margin: 0 } 보다 우선하도록 .search-panel 을 붙인다 */
 .search-panel .search-recent-item {
@@ -232,6 +269,17 @@
 .search-panel .search-recent-item:hover,
 .search-panel .search-recent-item:focus-within {
     background: #f4f6f6;
+}
+/*
+ * 키보드로 고른 행은 글자 버튼이 아니라 행 전체(× 포함)에 초록 테두리를 둘러 한 덩어리로 보이게 한다.
+ * × 에 포커스가 있으면 테두리 안에서 × 만 한 단계 진하게 표시한다.
+ */
+.search-panel .search-recent-term:focus-visible,
+.search-panel .search-recent-remove:focus-visible {
+    outline: none;
+}
+.search-panel .search-recent-item:has(:focus-visible) {
+    box-shadow: inset 0 0 0 2px #42b983;
 }
 .search-recent-term {
     flex: 1;
@@ -259,15 +307,16 @@
     justify-content: center;
     width: 24px;
     height: 24px;
-    margin-right: 1px;
+    margin-right: 6px;
     padding: 0;
     background: none;
     border: 0;
     border-radius: 12px;
     color: #a9b3b4;
 }
-.search-recent-remove:hover {
-    background: #e9eded;
+.search-panel .search-recent-remove:hover,
+.search-panel .search-recent-remove:focus-visible {
+    background: #e4e9e9;
     color: #2c3e50;
 }
 
@@ -330,5 +379,9 @@
 @media screen and (max-width: 1100px) {
     :is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-shortcut {
         display: none;
+    }
+    /* 키캡을 숨기면 칩용으로 줄인 오른쪽 여백을 왼쪽과 같게 되돌린다 */
+    :is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-btn:has(.pf-trigger-shortcut) {
+        padding-inline-end: 12px;
     }
 }

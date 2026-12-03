@@ -88,15 +88,7 @@
 
         <!-- 검색: hexo generate 뒤 public/ 을 색인한 Pagefind -->
         <link rel="stylesheet" href="<%- url_for("/pagefind/pagefind-component-ui.css") %>">
-        <style>
-            :root {
-                --pf-border-focus: #42b983;
-                --pf-outline-focus: #42b983;
-            }
-            .search-query-nav-wrapper {
-                vertical-align: middle !important;
-            }
-        </style>
+        <link rel="stylesheet" href="<%- url_for("/css/search.css") %>">
         <pagefind-config lang="ko" bundle-path="<%- url_for("/pagefind/") %>"></pagefind-config>
         <pagefind-modal></pagefind-modal>
         <script type="module" src="<%- url_for("/pagefind/pagefind-component-ui.js") %>"></script>

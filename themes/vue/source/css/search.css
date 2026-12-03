@@ -1,0 +1,115 @@
+/*
+ * Pagefind 검색 버튼·모달을 테마(_settings.styl) 톤에 맞춘다.
+ * pagefind-component-ui.css 가 :is(*, #\#) x3 로 우선순위를 높여 두었으므로
+ * 같은 접두어를 붙이고 이 파일을 그 뒤에 불러 덮어쓴다.
+ */
+:root {
+    --pf-font: 'Source Sans Pro', 'Helvetica Neue', Arial, sans-serif;
+    --pf-text: #2c3e50;           /* $dark */
+    --pf-text-secondary: #34495e; /* $medium */
+    --pf-text-muted: #7f8c8d;     /* $light */
+    --pf-border: #e8e8e8;
+    --pf-border-focus: #42b983;   /* $green */
+    --pf-outline-focus: #42b983;
+    --pf-hover: #f4f6f6;
+    --pf-mark: #42b983;
+    --pf-border-radius: 6px;
+}
+
+/* 헤더·사이드바 검색 버튼: 테두리 없는 연회색 pill */
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-btn {
+    gap: 6px;
+    height: 30px;
+    padding: 0 12px;
+    background: #f3f5f5;
+    border: 0;
+    border-radius: 15px;
+    font-family: var(--pf-font);
+    font-size: 0.9em;
+    line-height: 30px;
+    color: #7f8c8d;
+    transition: background-color 0.15s, color 0.15s;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-btn:hover {
+    background: #e9eded;
+    color: #2c3e50;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-btn:hover .pf-trigger-text,
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-btn:focus-visible .pf-trigger-text {
+    color: #2c3e50;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-btn:hover .pf-trigger-icon,
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-btn:focus-visible .pf-trigger-icon {
+    background: #42b983;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-btn:focus-visible {
+    outline: 2px solid #42b983;
+    outline-offset: 1px;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-icon {
+    width: 13px;
+    height: 13px;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-text {
+    color: inherit;
+}
+
+/* 키캡: 테두리 없이 작고 옅게 */
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-shortcut {
+    gap: 1px;
+    margin-inline-start: 6px;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-key {
+    min-width: 0;
+    height: auto;
+    padding: 0 1px;
+    background: transparent;
+    border: 0;
+    font-size: 11px;
+    font-weight: 400;
+    color: #a9b3b4;
+}
+
+#nav .search-query-nav-wrapper {
+    vertical-align: middle;
+}
+#nav pagefind-modal-trigger {
+    display: inline-block;
+    vertical-align: middle;
+    line-height: normal;
+}
+
+/* 모바일 메뉴(사이드바)·menu 페이지: 한 줄을 다 쓰는 pill */
+.main-menu .search-query-sidebar-wrapper,
+#search-form {
+    margin-bottom: 10px;
+}
+.main-menu pagefind-modal-trigger,
+#search-form pagefind-modal-trigger {
+    display: block;
+    width: 100%;
+}
+:is(*, #\#):is(*, #\#):is(*, #\#) .main-menu .pf-trigger-btn,
+:is(*, #\#):is(*, #\#):is(*, #\#) #search-form .pf-trigger-btn {
+    height: 36px;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: inset 0 0 0 1px #e8e8e8;
+    font-size: 15px;
+}
+
+/* 모달: 결과 카드 hover·선택을 초록 톤으로 */
+:is(*, #\#):is(*, #\#):is(*, #\#) dialog.pf-modal {
+    font-family: var(--pf-font);
+    color: var(--pf-text);
+}
+:is(*, #\#):is(*, #\#):is(*, #\#) .pf-result-title {
+    font-weight: 600;
+}
+
+/* 헤더가 좁아지는 폭에선 키캡을 숨긴다 */
+@media screen and (max-width: 1100px) {
+    :is(*, #\#):is(*, #\#):is(*, #\#) .pf-trigger-shortcut {
+        display: none;
+    }
+}

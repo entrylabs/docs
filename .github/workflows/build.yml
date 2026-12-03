@@ -14,26 +14,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v2
-      - name: Use Node.js 12.x
-        uses: actions/setup-node@v1
+      - name: Use Node.js 24.x
+        uses: actions/setup-node@v5
         with:
-          node-version: '12.x'
+          node-version: '24.x'
       - name: Cache NPM dependencies
         uses: actions/cache@v3
         with:
           path: node_modules
-          key: ${{ runner.OS }}-npm-cache
+          key: ${{ runner.OS }}-node24-npm-cache-${{ hashFiles('package.json') }}
           restore-keys: |
-            ${{ runner.OS }}-npm-cache
+            ${{ runner.OS }}-node24-npm-cache-
       - name: Install Dependencies
         run: npm install
       - name: Build
         run: npm run build
-      # Pagefind npm 래퍼는 Node 14 이상이 필요해 검색 색인만 Node 20 으로 만든다
-      - name: Use Node.js 20.x for search index
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20.x'
       - name: Build search index
         run: npm run search-index
       - name: Deploy

@@ -6,9 +6,9 @@
         <meta charset="utf-8">
         <meta name="description" content="Entry Docs - 엔트리 개발 가이드&위키">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd">
+        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd" />
 
-        <link rel="canonical" href="https://docs.playentry.org/guide/entryjs/2016-05-22-add_new_blocks.html">
+        <link rel="canonical" href="https://docs.playentry.org/guide/entryjs/2016-05-22-add_new_blocks.html"/>
 
         <meta property="og:type" content="article">
         <meta property="og:title" content="블록 명세 작성 — Entry Docs">
@@ -29,7 +29,7 @@
         <link rel="apple-touch-icon" sizes="144x144" href="/images/icons/apple-icon-144x144.png">
         <link rel="apple-touch-icon" sizes="152x152" href="/images/icons/apple-icon-152x152.png">
         <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-icon-180x180.png">
-        <link rel="icon" type="image/png" sizes="192x192" href="/images/icons/android-icon-192x192.png">
+        <link rel="icon" type="image/png" sizes="192x192"  href="/images/icons/android-icon-192x192.png">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="96x96" href="/images/icons/favicon-96x96.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png">
@@ -40,8 +40,8 @@
         <meta name="msapplication-config" content="browserconfig.xml">
         <link rel="manifest" href="/manifest.json">
 
-        <link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono" rel="stylesheet" type="text/css">
-        <link href="//fonts.googleapis.com/css?family=Dosis:500" rel="stylesheet" type="text/css">
+        <link href='//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono' rel='stylesheet' type='text/css'>
+        <link href='//fonts.googleapis.com/css?family=Dosis:500' rel='stylesheet' type='text/css'>
 
         <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
 
@@ -81,7 +81,7 @@
         "dateModified": "2026-12-03",
         "url": "https://docs.playentry.org/guide/entryjs/2016-05-22-add_new_blocks.html",
         "description": "Entry Docs - 엔트리 개발 가이드&위키",
-        "wordCount": "925",
+        "wordCount": "930",
         "publisher": "Entrylabs",
         "mainEntityOfPage": {
             "@type": "WebPage",
@@ -89,9 +89,9 @@
         }
     }
 </script>
-    <meta name="generator" content="Hexo 5.4.2"></head>
+    <meta name="generator" content="Hexo 8.1.2"></head>
     <body class="docs">
-        <div id="mobile-bar">
+        <div id="mobile-bar" >
             <a class="menu-button"></a>
             <a class="logo" href="/"></a>
         </div>
@@ -113,7 +113,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
   </ul>
@@ -139,7 +139,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
         </ul>
@@ -463,8 +463,8 @@
     
     <h2 id="블록-명세-작성"><a href="#블록-명세-작성" class="headerlink" title="블록 명세 작성"></a>블록 명세 작성</h2><h3 id="블록-구현-위치"><a href="#블록-구현-위치" class="headerlink" title="블록 구현 위치"></a>블록 구현 위치</h3><p>블록파일의 위치는 다음과 같습니다.  </p>
 <ul>
-<li>src/playground/block_entry.js : 과거 블럭 (legacy)</li>
-<li>src/playground/blocks ..<ul>
+<li>src&#x2F;playground&#x2F;block_entry.js : 과거 블럭 (legacy)</li>
+<li>src&#x2F;playground&#x2F;blocks ..<ul>
 <li>block_start.js : 시작 블록</li>
 <li>block_flow.js : 흐름 블록</li>
 <li>block_moving.js : 움직임 블록</li>
@@ -480,9 +480,9 @@
 </li>
 </ul>
 <blockquote>
-<p>하드웨어 블록은 <code>src/playground/blocks/hardware/block_(하드웨어명).js</code> 파일에서 관리 됩니다.<br>이에 따른 블록 생성정보는 <a href="/guide/entryjs/2016-07-08-add_new_blocks4.html#하드웨어-블록-개발">하드웨어 블록 개발</a> 문서를 참고해 주세요.</p>
+<p>하드웨어 블록은 <code>src/playground/blocks/hardware/block_(하드웨어명).js</code> 파일에서 관리 됩니다.<br>이에 따른 블록 생성정보는 <a href="/guide/entryjs/2016-07-08-add_new_blocks4.html#%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EB%B8%94%EB%A1%9D-%EA%B0%9C%EB%B0%9C">하드웨어 블록 개발</a> 문서를 참고해 주세요.</p>
 </blockquote>
-<h3 id="블록-생성-위치"><a href="#블록-생성-위치" class="headerlink" title="블록 생성 위치"></a>블록 생성 위치</h3><p>블록은 각 위치에서 만들어지고, Entry.block 오브젝트에 모든 블럭이 합쳐지게 됩니다.<br>Entry.block 은 src/playground/block_entry.js 에서 초기화됩니다.  </p>
+<h3 id="블록-생성-위치"><a href="#블록-생성-위치" class="headerlink" title="블록 생성 위치"></a>블록 생성 위치</h3><p>블록은 각 위치에서 만들어지고, Entry.block 오브젝트에 모든 블럭이 합쳐지게 됩니다.<br>Entry.block 은 src&#x2F;playground&#x2F;block_entry.js 에서 초기화됩니다.  </p>
 <p>block_entry.js 내에서는 과거 블럭과 파일단위로 쪼개진 블럭이 Entry.block 에 할당되는 로직이 포함되어 있습니다.</p>
 <h3 id="블록-생성-방법"><a href="#블록-생성-방법" class="headerlink" title="블록 생성 방법"></a>블록 생성 방법</h3><p>아래의 내용은 블록 구성에 필요한 정보 입니다.</p>
 <figure class="highlight js"><table><tr><td class="code"><pre><span class="line"><span class="title class_">Entry</span>.<span class="property">block</span> = &#123;</span><br><span class="line">    <span class="string">&quot;sample_block&quot;</span>: &#123; <span class="comment">// (1)</span></span><br><span class="line">        <span class="string">&quot;parent&quot;</span>: <span class="string">&quot;&quot;</span>, <span class="comment">// (2)</span></span><br><span class="line">        <span class="string">&quot;color&quot;</span>: <span class="string">&quot;&quot;</span>, <span class="comment">// (3)</span></span><br><span class="line">        <span class="string">&quot;fontColor&quot;</span>: <span class="string">&quot;&quot;</span>, <span class="comment">// (4)</span></span><br><span class="line">        <span class="string">&quot;skeleton&quot;</span>: <span class="string">&quot;&quot;</span>, <span class="comment">// (5)</span></span><br><span class="line">        <span class="string">&quot;statement&quot;</span>: [], <span class="comment">// (6)</span></span><br><span class="line">        <span class="string">&quot;params&quot;</span>: [], <span class="comment">// (7)</span></span><br><span class="line">        <span class="string">&quot;events&quot;</span>: &#123;&#125;, <span class="comment">// (8)</span></span><br><span class="line">        <span class="string">&quot;def&quot;</span>: &#123;&#125;, <span class="comment">// (9)</span></span><br><span class="line">        <span class="string">&quot;paramsKeyMap&quot;</span>: &#123;&#125;, <span class="comment">// (10)</span></span><br><span class="line">        <span class="string">&quot;class&quot;</span>: <span class="string">&quot;&quot;</span>, <span class="comment">// (11)</span></span><br><span class="line">        <span class="string">&quot;isNotFor&quot;</span>: [], <span class="comment">// (12)</span></span><br><span class="line">        <span class="string">&quot;func&quot;</span>: <span class="keyword">function</span>(<span class="params"></span>) &#123;&#125; <span class="comment">// (13)</span></span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
@@ -493,9 +493,12 @@
 <p> 그 예는 다음과 같습니다.  </p>
  <figure class="highlight json"><table><tr><td class="code"><pre><span class="line"><span class="attr">&quot;sample_block&quot;</span><span class="punctuation">:</span> <span class="punctuation">&#123;</span></span><br><span class="line">    <span class="attr">&quot;parent&quot;</span><span class="punctuation">:</span> <span class="string">&quot;sample_mother_block&quot;</span><span class="punctuation">,</span></span><br><span class="line">    <span class="attr">&quot;def&quot;</span><span class="punctuation">:</span> <span class="punctuation">&#123;</span></span><br><span class="line">        <span class="attr">&quot;params&quot;</span><span class="punctuation">:</span> <span class="punctuation">[</span></span><br><span class="line">            <span class="punctuation">&#123;</span></span><br><span class="line">                type<span class="punctuation">:</span> <span class="string">&#x27;number&#x27;</span><span class="punctuation">,</span></span><br><span class="line">                params<span class="punctuation">:</span> <span class="punctuation">[</span><span class="string">&#x27;10&#x27;</span><span class="punctuation">]</span><span class="punctuation">,</span></span><br><span class="line">            <span class="punctuation">&#125;</span><span class="punctuation">,</span></span><br><span class="line">            <span class="literal"><span class="keyword">null</span></span><span class="punctuation">,</span></span><br><span class="line">        <span class="punctuation">]</span><span class="punctuation">,</span></span><br><span class="line">        <span class="attr">&quot;type&quot;</span><span class="punctuation">:</span> <span class="string">&quot;sample_block&quot;</span><span class="punctuation">,</span></span><br><span class="line">    <span class="punctuation">&#125;</span></span><br><span class="line"><span class="punctuation">&#125;</span></span><br></pre></td></tr></table></figure>
 </li>
-<li><p><code>color</code> : 블록의 색상을 RGB 코드로 지정 합니다.<br>하드웨어 블록의 경우 아래와 같은 블록 색상으로 고정입니다.</p>
-<figure class="highlight javascript"><table><tr><td class="code"><pre><span class="line">&#123;</span><br><span class="line">  <span class="attr">color</span>: <span class="title class_">EntryStatic</span>.<span class="property">colorSet</span>.<span class="property">block</span>.<span class="property">default</span>.<span class="property">HARDWARE</span>,</span><br><span class="line">  <span class="attr">outerLine</span>: <span class="title class_">EntryStatic</span>.<span class="property">colorSet</span>.<span class="property">block</span>.<span class="property">darken</span>.<span class="property">HARDWARE</span>, </span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<li><p><code>color</code> : 블록의 색상을 RGB 코드로 지정 합니다.<br>  하드웨어 블록의 경우 아래와 같은 블록 색상으로 고정입니다.</p>
 </li>
+</ol>
+  <figure class="highlight javascript"><table><tr><td class="code"><pre><span class="line">&#123;</span><br><span class="line">  <span class="attr">color</span>: <span class="title class_">EntryStatic</span>.<span class="property">colorSet</span>.<span class="property">block</span>.<span class="property">default</span>.<span class="property">HARDWARE</span>,</span><br><span class="line">  <span class="attr">outerLine</span>: <span class="title class_">EntryStatic</span>.<span class="property">colorSet</span>.<span class="property">block</span>.<span class="property">darken</span>.<span class="property">HARDWARE</span>, </span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<ol start="4">
 <li><p><code>fontColor</code> : 블록의 글자 색상을 지정 합니다. 생략가능합니다.</p>
 </li>
 <li><p><code>skeleton</code> : 블록의 모양을 결정 합니다. 해당블록의 모양은 차후에 생성되는 문서를 참고해 주세요.<br>현재 기본적으로 사용가능한 <code>skeleton</code>은 <code>basic</code>, <code>basic_create</code>, <code>basic_event</code>, <code>basic_loop</code>, <code>basic_define</code>, <code>pebble_event</code>, <code>pebble_loop</code>, <code>pebble_basic</code>, <code>basic_string_field</code>, <code>basic_boolean_field</code>, <code>basic_param</code>, <code>basic_button</code>, <code>basic_without_next</code>, <code>basic_double_loop</code>가 있습니다.  </p>
@@ -530,8 +533,8 @@
     
     <div class="footer">
       Caught a mistake or want to contribute to the documentation?
-      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/guide/entryjs/2016-05-22-add_new_blocks.md" target="_blank"> -->
-      <a href="https://github.com/entrylabs/docs/blob/master/source/guide/entryjs/2016-05-22-add_new_blocks.md" target="_blank" itemprop="url" rel="external nofollow noopener noreferrer">
+      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/guide/entryjs/2016-05-22-add_new_blocks.md" rel="external nofollow noreferrer" target="_blank"> -->
+      <a href="https://github.com/entrylabs/docs/blob/master/source/guide/entryjs/2016-05-22-add_new_blocks.md" rel="external nofollow noreferrer" target="_blank" itemprop="url">
         Edit this page on Github!
       </a>
     </div>
@@ -547,7 +550,7 @@
         <script src="/js/common.js"></script>
 
         <!-- at the end of the HEAD -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
         <style>
             :root {
                 --docsearch-primary-color: #42b983;

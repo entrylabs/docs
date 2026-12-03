@@ -6,9 +6,9 @@
         <meta charset="utf-8">
         <meta name="description" content="Entry Docs - 엔트리 개발 가이드&위키">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd">
+        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd" />
 
-        <link rel="canonical" href="https://docs.playentry.org/guide/entry-offline/2018-01-09-build.html">
+        <link rel="canonical" href="https://docs.playentry.org/guide/entry-offline/2018-01-09-build.html"/>
 
         <meta property="og:type" content="article">
         <meta property="og:title" content="빌드하기 — Entry Docs">
@@ -29,7 +29,7 @@
         <link rel="apple-touch-icon" sizes="144x144" href="/images/icons/apple-icon-144x144.png">
         <link rel="apple-touch-icon" sizes="152x152" href="/images/icons/apple-icon-152x152.png">
         <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-icon-180x180.png">
-        <link rel="icon" type="image/png" sizes="192x192" href="/images/icons/android-icon-192x192.png">
+        <link rel="icon" type="image/png" sizes="192x192"  href="/images/icons/android-icon-192x192.png">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="96x96" href="/images/icons/favicon-96x96.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png">
@@ -40,8 +40,8 @@
         <meta name="msapplication-config" content="browserconfig.xml">
         <link rel="manifest" href="/manifest.json">
 
-        <link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono" rel="stylesheet" type="text/css">
-        <link href="//fonts.googleapis.com/css?family=Dosis:500" rel="stylesheet" type="text/css">
+        <link href='//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono' rel='stylesheet' type='text/css'>
+        <link href='//fonts.googleapis.com/css?family=Dosis:500' rel='stylesheet' type='text/css'>
 
         <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
 
@@ -89,9 +89,9 @@
         }
     }
 </script>
-    <meta name="generator" content="Hexo 5.4.2"></head>
+    <meta name="generator" content="Hexo 8.1.2"></head>
     <body class="docs">
-        <div id="mobile-bar">
+        <div id="mobile-bar" >
             <a class="menu-button"></a>
             <a class="logo" href="/"></a>
         </div>
@@ -113,7 +113,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
   </ul>
@@ -139,7 +139,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
         </ul>
@@ -469,12 +469,12 @@
 <p>resource 파일이 상당히 많기 때문에 빌드 시간이 꽤나 오래 걸리게 됩니다.</p>
 </blockquote>
 <p>일렉트론의 경우 64 비트 환경에서 32 비트로 빌드하고 사운드 파일을 처리할때 크래시가 발생할 수 있어 타겟에 맞는 빌드가 필요합니다. 해당 빌드가 완료되면 <code>out</code> 폴더 밑에 실행파일이 만들어 집니다.</p>
-<h3 id="Windows-설치파일-만들기"><a href="#Windows-설치파일-만들기" class="headerlink" title="Windows 설치파일 만들기"></a>Windows 설치파일 만들기</h3><p>윈도우의 경우, 인스톨러 전 패키징된 파일들로만 만들어지게 됩니다.<br><code>Windows</code>용 설치파일을 만들기 위해선 먼저 <a target="_blank" rel="external nofollow noopener noreferrer" href="http://nsis.sourceforge.net/Download">NSIS</a>설치가 필요합니다. <code>NSIS</code>설치가 완료되고 나면 /build 의 <code>nsi</code>스크립트를 실행시켜 설치파일로 만들수 있습니다.</p>
-<p><code>nsi</code>의 스크립트 내용은 <a target="_blank" rel="external nofollow noopener noreferrer" href="http://nsis.sourceforge.net/Docs/">NSIS Document</a>를 참고하시기 바랍니다.</p>
+<h3 id="Windows-설치파일-만들기"><a href="#Windows-설치파일-만들기" class="headerlink" title="Windows 설치파일 만들기"></a>Windows 설치파일 만들기</h3><p>윈도우의 경우, 인스톨러 전 패키징된 파일들로만 만들어지게 됩니다.<br><code>Windows</code>용 설치파일을 만들기 위해선 먼저 <a target="_blank" rel="noopener external nofollow noreferrer" href="http://nsis.sourceforge.net/Download">NSIS</a>설치가 필요합니다. <code>NSIS</code>설치가 완료되고 나면 &#x2F;build 의 <code>nsi</code>스크립트를 실행시켜 설치파일로 만들수 있습니다.</p>
+<p><code>nsi</code>의 스크립트 내용은 <a target="_blank" rel="noopener external nofollow noreferrer" href="http://nsis.sourceforge.net/Docs/">NSIS Document</a>를 참고하시기 바랍니다.</p>
 <h2 id="OSX-Mac-빌드"><a href="#OSX-Mac-빌드" class="headerlink" title="OSX(Mac) 빌드"></a>OSX(Mac) 빌드</h2><h3 id="OSX-설치파일-만들기"><a href="#OSX-설치파일-만들기" class="headerlink" title="OSX 설치파일 만들기"></a>OSX 설치파일 만들기</h3><p>OSX 의 경우에는 아래의 명령어를 통해 <code>app 패키징</code> 과 <code>dmg 빌드</code> 가 한번에 수행됩니다.</p>
 <figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">yarn dist:mac</span><br></pre></td></tr></table></figure>
 
-<p><code>electron-builder</code>에서 알아서 <code>.app</code>파일과 <code>.dmg</code>파일을 제작하게 됩니다. 결과물은 <code>out</code>폴더에 생성이 되며, <code>.dmg</code>파일로 설치를 진행하면 됩니다. 자세한 설치파일 생성 옵션은 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://electronforge.io/">Electron-Forge 문서</a> 사이트와 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/electron-userland/electron-forge">README.md</a>를 읽어 보시기 바랍니다.</p>
+<p><code>electron-builder</code>에서 알아서 <code>.app</code>파일과 <code>.dmg</code>파일을 제작하게 됩니다. 결과물은 <code>out</code>폴더에 생성이 되며, <code>.dmg</code>파일로 설치를 진행하면 됩니다. 자세한 설치파일 생성 옵션은 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://electronforge.io/">Electron-Forge 문서</a> 사이트와 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/electron-userland/electron-forge">README.md</a>를 읽어 보시기 바랍니다.</p>
 <h2 id="Codesign-서명"><a href="#Codesign-서명" class="headerlink" title="Codesign(서명)"></a>Codesign(서명)</h2><p>서명이란, 해당 프로그램이 자신이 만든 파일이라는 것을 입증하는 절차입니다. 실제 사용자에게 문제없이 프로그램을 전달하고 실행되기 위해선 이 과정이 필요합니다.<br>서명이 없다면 불법 프로그램으로 인식되거나, Windows 의 경우 매번 <code>Windows Smart Screen</code> 이 뜨는 번거로움이 있을 수 있습니다.</p>
 <p>하지만 개발용으로 사용시 따로 서명이 필요하지 않기 때문에, 이 문서에서는 <code>Codesign</code>에 대해서는 다루지 않습니다.</p>
 
@@ -488,8 +488,8 @@
     
     <div class="footer">
       Caught a mistake or want to contribute to the documentation?
-      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/guide/entry-offline/2018-01-09-build.md" target="_blank"> -->
-      <a href="https://github.com/entrylabs/docs/blob/master/source/guide/entry-offline/2018-01-09-build.md" target="_blank" itemprop="url" rel="external nofollow noopener noreferrer">
+      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/guide/entry-offline/2018-01-09-build.md" rel="external nofollow noreferrer" target="_blank"> -->
+      <a href="https://github.com/entrylabs/docs/blob/master/source/guide/entry-offline/2018-01-09-build.md" rel="external nofollow noreferrer" target="_blank" itemprop="url">
         Edit this page on Github!
       </a>
     </div>
@@ -505,7 +505,7 @@
         <script src="/js/common.js"></script>
 
         <!-- at the end of the HEAD -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
         <style>
             :root {
                 --docsearch-primary-color: #42b983;

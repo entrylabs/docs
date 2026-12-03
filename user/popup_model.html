@@ -6,9 +6,9 @@
         <meta charset="utf-8">
         <meta name="description" content="Entry Docs - 엔트리 개발 가이드&위키">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd">
+        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd" />
 
-        <link rel="canonical" href="https://docs.playentry.org/user/popup_model.html">
+        <link rel="canonical" href="https://docs.playentry.org/user/popup_model.html"/>
 
         <meta property="og:type" content="article">
         <meta property="og:title" content="인공지능 모델 학습하기 — Entry Docs">
@@ -29,7 +29,7 @@
         <link rel="apple-touch-icon" sizes="144x144" href="/images/icons/apple-icon-144x144.png">
         <link rel="apple-touch-icon" sizes="152x152" href="/images/icons/apple-icon-152x152.png">
         <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-icon-180x180.png">
-        <link rel="icon" type="image/png" sizes="192x192" href="/images/icons/android-icon-192x192.png">
+        <link rel="icon" type="image/png" sizes="192x192"  href="/images/icons/android-icon-192x192.png">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="96x96" href="/images/icons/favicon-96x96.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png">
@@ -40,8 +40,8 @@
         <meta name="msapplication-config" content="browserconfig.xml">
         <link rel="manifest" href="/manifest.json">
 
-        <link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono" rel="stylesheet" type="text/css">
-        <link href="//fonts.googleapis.com/css?family=Dosis:500" rel="stylesheet" type="text/css">
+        <link href='//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono' rel='stylesheet' type='text/css'>
+        <link href='//fonts.googleapis.com/css?family=Dosis:500' rel='stylesheet' type='text/css'>
 
         <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
 
@@ -89,9 +89,9 @@
         }
     }
 </script>
-    <meta name="generator" content="Hexo 5.4.2"></head>
+    <meta name="generator" content="Hexo 8.1.2"></head>
     <body class="docs">
-        <div id="mobile-bar">
+        <div id="mobile-bar" >
             <a class="menu-button"></a>
             <a class="logo" href="/"></a>
         </div>
@@ -113,7 +113,7 @@
     <a href="/user/" class="nav-link current" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
   </ul>
@@ -139,7 +139,7 @@
     <a href="/user/" class="nav-link current" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
         </ul>
@@ -577,7 +577,7 @@
     
       <h1>인공지능 모델 학습하기</h1>
     
-    <h2 id="인공지능-모델-학습하기-팝업"><a href="#인공지능-모델-학습하기-팝업" class="headerlink" title="인공지능 모델 학습하기 팝업"></a>인공지능 모델 학습하기 팝업</h2><img src="images/popup/button-train-model.png" alt="button-train-model" style="zoom:40%;">
+    <h2 id="인공지능-모델-학습하기-팝업"><a href="#인공지능-모델-학습하기-팝업" class="headerlink" title="인공지능 모델 학습하기 팝업"></a>인공지능 모델 학습하기 팝업</h2><img src="images/popup/button-train-model.png" alt="button-train-model" style="zoom:40%;" />
 
 
 <p>인공지능 블록 꾸러미에서 ‘인공지능 모델 학습하기’ 버튼을 누르면 인공지능 모델 학습하기 팝업이 표시됩니다. (새 탭에서 열립니다.)<br>새로운 모델을 학습하거나, 이미 학습한 모델을 선택하고 ‘추가하기’ 버튼을 누르면 해당 모델의 블록이 블록 꾸러미에 표시됩니다.</p>
@@ -591,7 +591,7 @@
 <li><strong>분류: 숫자 (kNN)</strong><br>테이블의 숫자 데이터를 가장 가까운 이웃(K개)을 기준으로 각각의 클래스로 분류하는 모델을 학습합니다.</li>
 <li><strong>분류: 숫자 (SVM, 서포트 벡터 머신)</strong><br>테이블의 숫자 데이터를 서포트 벡터 알고리즘을 활용해 각각의 클래스로 분류하는 모델을 학습합니다.<ul>
 <li><strong>분류: 숫자 (로지스틱 회귀)</strong><br>테이블의 숫자 데이터를 로지스틱 회귀를 활용해 각각의 클래스로 분류하는 모델을 학습합니다.</li>
-<li><strong>분류: 숫자 (결정 트리, 의사 결정 나무)</strong><br>테이블의 숫자 데이터를 예/아니오로 나누는 트리를 만들어 각각의 클래스로 분류하는 모델을 학습합니다.</li>
+<li><strong>분류: 숫자 (결정 트리, 의사 결정 나무)</strong><br>테이블의 숫자 데이터를 예&#x2F;아니오로 나누는 트리를 만들어 각각의 클래스로 분류하는 모델을 학습합니다.</li>
 </ul>
 </li>
 <li><strong>예측: 숫자 (선형 회귀)</strong><br>테이블의 숫자 데이터를 핵심 속성으로 삼아 예측 속성을 찾아내는 선형 회귀 모델을 학습합니다.</li>
@@ -605,14 +605,14 @@
 <p>‘나의 모델’ 탭에서는 이미 학습한 모델을 다시 학습하거나 바로 추가할 수 있습니다. </p>
 <p>오른쪽의 ‘모든 모델 표시’ 토글 버튼을 클릭하면 활성화한 모델만 표시할지, 비활성화한 모델 및 다른 작품에 적용한 모델을 포함한 모든 모델을 표시할지를 정할 수 있습니다.</p>
 <p><img src="images/popup/train-model-my.png" alt="train-model-my"><br><img src="images/popup/train-model-my-all.png" alt="train-model-my-all"></p>
-<p>‘모든 모델 표시’ 상태에서는 모델의 왼쪽 위에서 표시되는 체크박스를 눌러, 학습한 모델을 활성화/비활성화할 수 있습니다.</p>
+<p>‘모든 모델 표시’ 상태에서는 모델의 왼쪽 위에서 표시되는 체크박스를 눌러, 학습한 모델을 활성화&#x2F;비활성화할 수 있습니다.</p>
 <p>비활성화한 각 모델은 오른쪽 위의 [X] 버튼을 눌러 모델과 학습 데이터를 모두 삭제할 수 있어요.<br>이렇게 모델을 삭제하면 해당 모델을 적용한 작품은 더 이상 제대로 동작하지 않게 됩니다.<br>모델을 비활성화하고 삭제할 때는 이미 공유한 작품에 적용되어 있지는 않은지 꼭 확인해 주세요.</p>
 
     
     <div class="footer">
       Caught a mistake or want to contribute to the documentation?
-      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/user/popup_model.md" target="_blank"> -->
-      <a href="https://github.com/entrylabs/docs/blob/master/source/user/popup_model.md" target="_blank" itemprop="url" rel="external nofollow noopener noreferrer">
+      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/user/popup_model.md" rel="external nofollow noreferrer" target="_blank"> -->
+      <a href="https://github.com/entrylabs/docs/blob/master/source/user/popup_model.md" rel="external nofollow noreferrer" target="_blank" itemprop="url">
         Edit this page on Github!
       </a>
     </div>
@@ -628,7 +628,7 @@
         <script src="/js/common.js"></script>
 
         <!-- at the end of the HEAD -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
         <style>
             :root {
                 --docsearch-primary-color: #42b983;

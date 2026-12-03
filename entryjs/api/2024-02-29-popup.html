@@ -6,9 +6,9 @@
         <meta charset="utf-8">
         <meta name="description" content="Entry Docs - 엔트리 개발 가이드&위키">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd">
+        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd" />
 
-        <link rel="canonical" href="https://docs.playentry.org/entryjs/api/2024-02-29-popup.html">
+        <link rel="canonical" href="https://docs.playentry.org/entryjs/api/2024-02-29-popup.html"/>
 
         <meta property="og:type" content="article">
         <meta property="og:title" content="팝업 관리 — Entry Docs">
@@ -29,7 +29,7 @@
         <link rel="apple-touch-icon" sizes="144x144" href="/images/icons/apple-icon-144x144.png">
         <link rel="apple-touch-icon" sizes="152x152" href="/images/icons/apple-icon-152x152.png">
         <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-icon-180x180.png">
-        <link rel="icon" type="image/png" sizes="192x192" href="/images/icons/android-icon-192x192.png">
+        <link rel="icon" type="image/png" sizes="192x192"  href="/images/icons/android-icon-192x192.png">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="96x96" href="/images/icons/favicon-96x96.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png">
@@ -40,8 +40,8 @@
         <meta name="msapplication-config" content="browserconfig.xml">
         <link rel="manifest" href="/manifest.json">
 
-        <link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono" rel="stylesheet" type="text/css">
-        <link href="//fonts.googleapis.com/css?family=Dosis:500" rel="stylesheet" type="text/css">
+        <link href='//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono' rel='stylesheet' type='text/css'>
+        <link href='//fonts.googleapis.com/css?family=Dosis:500' rel='stylesheet' type='text/css'>
 
         <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
 
@@ -89,9 +89,9 @@
         }
     }
 </script>
-    <meta name="generator" content="Hexo 5.4.2"></head>
+    <meta name="generator" content="Hexo 8.1.2"></head>
     <body class="docs">
-        <div id="mobile-bar">
+        <div id="mobile-bar" >
             <a class="menu-button"></a>
             <a class="logo" href="/"></a>
         </div>
@@ -113,7 +113,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
   </ul>
@@ -139,7 +139,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
         </ul>
@@ -231,7 +231,7 @@
                     
                 
                 <li>
-                    <a href="/entryjs/api/2024-02-29-data.html" class="sidebar-link" itemprop="url">Entry Event 사용법</a>
+                    <a href="/entryjs/api/2024-02-29-api.html" class="sidebar-link" itemprop="url">핵심 API</a>
                 </li>
             
                 
@@ -239,7 +239,7 @@
                     
                 
                 <li>
-                    <a href="/entryjs/api/2024-02-29-api.html" class="sidebar-link" itemprop="url">핵심 API</a>
+                    <a href="/entryjs/api/2024-02-29-data.html" class="sidebar-link" itemprop="url">Entry Event 사용법</a>
                 </li>
             
                 
@@ -421,21 +421,21 @@
     
       <h1>팝업 관리</h1>
     
-    <p>이 문서에서는 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entry-tool">entry-tool</a>의 팝업과 기타 툴들을 사용하는 방법을 소개합니다.</p>
+    <p>이 문서에서는 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entry-tool">entry-tool</a>의 팝업과 기타 툴들을 사용하는 방법을 소개합니다.</p>
 <br>
 
 <h4 id="목록"><a href="#목록" class="headerlink" title="목록"></a>목록</h4><ul>
-<li><a href="#설치-및-세팅">설치 및 세팅</a><ul>
-<li><a href="#패키지-매니저로-가져오기">패키지 매니저로 가져오기</a></li>
-<li><a href="#External-JavaScript로-가져오기">External JavaScript로 가져오기</a></li>
+<li><a href="#%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%84%B8%ED%8C%85">설치 및 세팅</a><ul>
+<li><a href="#%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%A7%A4%EB%8B%88%EC%A0%80%EB%A1%9C-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0">패키지 매니저로 가져오기</a></li>
+<li><a href="#External-JavaScript%EB%A1%9C-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0">External JavaScript로 가져오기</a></li>
 </ul>
 </li>
 </ul>
 <br>
 
 <ul>
-<li><a href="#공통">공통</a><ul>
-<li><a href="#get-set-함수">get set 함수</a></li>
+<li><a href="#%EA%B3%B5%ED%86%B5">공통</a><ul>
+<li><a href="#get-set-%ED%95%A8%EC%88%98">get set 함수</a></li>
 <li><a href="#show">show</a></li>
 <li><a href="#hide">hide</a></li>
 <li><a href="#setData">setData</a></li>
@@ -462,8 +462,8 @@
 <li><a href="#hardwareLite">hardwareLite</a></li>
 <li><a href="#projects">projects</a></li>
 <li><a href="#table">table</a></li>
-<li><a href="#이벤트">이벤트</a></li>
-<li><a href="#openManager-이벤트">openManager 이벤트</a></li>
+<li><a href="#%EC%9D%B4%EB%B2%A4%ED%8A%B8">이벤트</a></li>
+<li><a href="#openManager-%EC%9D%B4%EB%B2%A4%ED%8A%B8">openManager 이벤트</a></li>
 </ul>
 </li>
 </ul>
@@ -493,7 +493,7 @@
 <br>
 
 <ul>
-<li><a href="#Entry제공-함수">Entry제공 함수</a><ul>
+<li><a href="#Entry%EC%A0%9C%EA%B3%B5-%ED%95%A8%EC%88%98">Entry제공 함수</a><ul>
 <li><a href="#Entry-generateHash">Entry.generateHash</a></li>
 <li><a href="#Entry-container-addObject">Entry.container.addObject</a></li>
 <li><a href="#Entry-playground-addPicture">Entry.playground.addPicture</a></li>
@@ -507,7 +507,7 @@
 <br>
 
 <ul>
-<li><a href="#기타">기타</a><ul>
+<li><a href="#%EA%B8%B0%ED%83%80">기타</a><ul>
 <li><a href="#ListTool">ListTool</a></li>
 <li><a href="#DataAnalytics">DataAnalytics</a></li>
 </ul>
@@ -516,7 +516,7 @@
 <br>
 
 <ul>
-<li><a href="#React-컴포넌트">React 컴포넌트</a><ul>
+<li><a href="#React-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8">React 컴포넌트</a><ul>
 <li><a href="#Component.Dropdown">Component.Dropdown</a></li>
 <li><a href="#Component.ModalProgress">Component.ModalProgress</a></li>
 <li><a href="#Component.ColorPicker">Component.ColorPicker</a></li>
@@ -559,7 +559,7 @@
 
 <p>인스턴스 생성에 필요한 파라미터는 아래와 같습니다.</p>
 <p>각 파라미터는 js get, set 기능이나 show, hide 함수를 통해 변경이 가능합니다.</p>
-<p>상세한 구현내용은 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entry-tool/blob/3e6cc0c7c99a158078f6e68a7df6a4451dcf1cdf/src/hoc/withWrapper.jsx#L17">withWrapper</a> 에서 확인하실 수 있습니다.</p>
+<p>상세한 구현내용은 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entry-tool/blob/3e6cc0c7c99a158078f6e68a7df6a4451dcf1cdf/src/hoc/withWrapper.jsx#L17">withWrapper</a> 에서 확인하실 수 있습니다.</p>
 <ul>
 <li>Returns: entry-tool 인스턴스(object)</li>
 </ul>
@@ -747,7 +747,7 @@
 <h2 id="Popup"><a href="#Popup" class="headerlink" title="Popup"></a>Popup</h2><p>엔트리에서 사용하는 다양한 팝업을 제공합니다.</p>
 <p>팝업의 종류는 type 프로퍼티를 통해 지정할 수 있습니다.</p>
 <p>type은 단독 기능을 위해 만들어진 type과, 해당 기능들을 조합하여 특정 페이지를 구현한 type으로 나뉩니다.</p>
-<p>페이지 구현 type들은 entry-tool 소스에서는 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entry-tool/blob/3e6cc0c7c99a158078f6e68a7df6a4451dcf1cdf/src/constants/index.js#L234">constants/index.js</a>에서 확인 가능합니다.</p>
+<p>페이지 구현 type들은 entry-tool 소스에서는 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entry-tool/blob/3e6cc0c7c99a158078f6e68a7df6a4451dcf1cdf/src/constants/index.js#L234">constants&#x2F;index.js</a>에서 확인 가능합니다.</p>
 <p>navigations 프로퍼티에서 어떤 단독기능 type을 사용중인지 확인할 수 있으며, 실제 화면에서는 상단 네비게이션바에 각 팝업기능 바로가기가 할당됩니다.</p>
 <h4 id="단독-기능-type"><a href="#단독-기능-type" class="headerlink" title="단독 기능 type"></a>단독 기능 type</h4><table>
 <thead>
@@ -838,7 +838,7 @@
 <p>페이지 구현 type들은 자신이 사용하는 단독type에서 사용하는 이벤트를 핸들링하여 setData로 적절히 데이터 처리를 해야 합니다.</p>
 <p>페이지 구현 type들은 tool.data.data.data의 데이터들이 조금씩 다릅니다.</p>
 <p><strong>submit 이벤트로 제출시 entryjs를 사용해서 어떻게 WS화면에 추가하는지를 기술합니다.</strong></p>
-<p>좀 더 구체적인 사용 예시는 entry-offline의 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entry-offline/blob/master/src/renderer/helper/entry/entryModalHelper.ts">entryModalHelper.ts</a>파일에서도 확인이 가능합니다.</p>
+<p>좀 더 구체적인 사용 예시는 entry-offline의 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entry-offline/blob/master/src/renderer/helper/entry/entryModalHelper.ts">entryModalHelper.ts</a>파일에서도 확인이 가능합니다.</p>
 <br>
 
 <h3 id="select"><a href="#select" class="headerlink" title="select"></a>select</h3><p><img src="/images/entry-tool/popup_select_main.png" alt="select_main"></p>
@@ -905,7 +905,7 @@
 <tr>
 <td>label</td>
 <td>object</td>
-<td>오브젝트의 이름을 국가별로 구분하기 위해 사용하는 값입니다.<br>WS에 반영할때는 최종적으로 name 프로퍼티를 갱신해야 합니다.</td>
+<td>오브젝트의 이름을 국가별로 구분하기 위해 사용하는 값입니다.<br />WS에 반영할때는 최종적으로 name 프로퍼티를 갱신해야 합니다.</td>
 </tr>
 <tr>
 <td>category</td>
@@ -953,17 +953,17 @@
 <tr>
 <td>label</td>
 <td>object</td>
-<td>모양의 이름을 국가별로 구분하기 위해 사용하는 값입니다.<br>WS에 반영할때는 최종적으로 name 프로퍼티를 갱신해야 합니다.</td>
+<td>모양의 이름을 국가별로 구분하기 위해 사용하는 값입니다.<br />WS에 반영할때는 최종적으로 name 프로퍼티를 갱신해야 합니다.</td>
 </tr>
 <tr>
 <td>fileurl</td>
 <td>string</td>
-<td>모양이 사용하는 실제 이미지파일의 위치입니다.<br>파일명과 확장자를 포함한 전체경로를 작성해야 합니다.</td>
+<td>모양이 사용하는 실제 이미지파일의 위치입니다.<br />파일명과 확장자를 포함한 전체경로를 작성해야 합니다.</td>
 </tr>
 <tr>
 <td>filename</td>
 <td>string</td>
-<td>모양이 사용하는 실제 이미지의파일의 파일명입니다.<br>fileurl프로퍼티가 없는 경우 아래 경로에서 이미지와 썸네일을 불러옵니다.<br><code><code>$&#123;Entry.defaultPath&#125;/uploads/$&#123;filename.substr(0,2)&#125;/$&#123;filename.substr(2,4)&#125;/image/$&#123;filename&#125;.$&#123;imageType&#125;</code></code><br><code><code>$&#123;Entry.defaultPath&#125;/uploads/$&#123;filename.substr(0,2)&#125;/$&#123;filename.substr(2,4)&#125;/thumb/$&#123;filename&#125;.$&#123;imageType&#125;</code></code><br>ex) <code><code>/uploads/3k/82/image/3k82q167kxy3iswl000q75c06dfpkz5z.png</code></code><br>코드 원본은 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/7e3390ec0190447a07d3b3f36b15a2fdc176b430/src/class/painter.js#L187">entry-js/painter.js</a>에서 확인 가능합니다.</td>
+<td>모양이 사용하는 실제 이미지의파일의 파일명입니다.<br />fileurl프로퍼티가 없는 경우 아래 경로에서 이미지와 썸네일을 불러옵니다.<br /><code><code>${Entry.defaultPath}/uploads/${filename.substr(0,2)}/${filename.substr(2,4)}/image/${filename}.${imageType}</code></code><br /><code><code>${Entry.defaultPath}/uploads/${filename.substr(0,2)}/${filename.substr(2,4)}/thumb/${filename}.${imageType}</code></code><br />ex) <code><code>/uploads/3k/82/image/3k82q167kxy3iswl000q75c06dfpkz5z.png</code></code><br />코드 원본은 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/7e3390ec0190447a07d3b3f36b15a2fdc176b430/src/class/painter.js#L187">entry-js&#x2F;painter.js</a>에서 확인 가능합니다.</td>
 </tr>
 <tr>
 <td>imageType</td>
@@ -1022,7 +1022,7 @@
 <tr>
 <td>label</td>
 <td>object</td>
-<td>소리의 이름을 국가별로 구분하기 위해 사용하는 값입니다.<br>WS에 반영할때는 최종적으로 name 프로퍼티를 갱신해야 합니다.</td>
+<td>소리의 이름을 국가별로 구분하기 위해 사용하는 값입니다.<br />WS에 반영할때는 최종적으로 name 프로퍼티를 갱신해야 합니다.</td>
 </tr>
 <tr>
 <td>fileurl</td>
@@ -1032,7 +1032,7 @@
 <tr>
 <td>filename</td>
 <td>string</td>
-<td>소리가 사용하는 실제 사운드파일의 파일명입니다.<br>fileurl이 없을 경우 filename값을 사용해 아래의 경로로 파일을 로드합니다.<br><code><code>$&#123;Entry.defaultPath&#125;/uploads/$&#123;sound.filename.substring(0, 2)&#125;/$&#123;sound.filename.substring(2,4)&#125;/$&#123;Entry.soundPath&#125;$&#123;sound.filename&#125;$&#123;sound.ext&#125;</code></code><br>코드 원본은 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/d3259173a334a7f4c81a534a614c82c5563ead4d/src/util/init.js#L627">entry-js/init</a>에서 확인 가능합니다.</td>
+<td>소리가 사용하는 실제 사운드파일의 파일명입니다.<br />fileurl이 없을 경우 filename값을 사용해 아래의 경로로 파일을 로드합니다.<br /><code><code>${Entry.defaultPath}/uploads/${sound.filename.substring(0, 2)}/${sound.filename.substring(2,4)}/${Entry.soundPath}${sound.filename}${sound.ext}</code></code><br />코드 원본은 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/d3259173a334a7f4c81a534a614c82c5563ead4d/src/util/init.js#L627">entry-js&#x2F;init</a>에서 확인 가능합니다.</td>
 </tr>
 <tr>
 <td>ext</td>
@@ -1108,7 +1108,7 @@
 
 <h3 id="이벤트"><a href="#이벤트" class="headerlink" title="이벤트"></a>이벤트</h3><p>팝업 인스턴스는 특정 상황에서 커스텀 이벤트를 발생시킵니다.</p>
 <p>개발자는 각 커스텀 이벤트를 핸들링할 핸들러 함수를 인스턴스에 할당할 수 있습니다.</p>
-<p>이벤트의 종류는 entry-tool 소스에서는 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entry-tool/blob/3e6cc0c7c99a158078f6e68a7df6a4451dcf1cdf/src/constants/index.js#L6">constants/index.js</a> 에서 확인 가능합니다.</p>
+<p>이벤트의 종류는 entry-tool 소스에서는 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entry-tool/blob/3e6cc0c7c99a158078f6e68a7df6a4451dcf1cdf/src/constants/index.js#L6">constants&#x2F;index.js</a> 에서 확인 가능합니다.</p>
 <figure class="highlight js"><table><tr><td class="code"><pre><span class="line">popup</span><br><span class="line">  .<span class="title function_">on</span>(<span class="string">&#x27;fetch&#x27;</span>, <span class="title function_">async</span> (data) =&gt; &#123;</span><br><span class="line">      <span class="comment">// fetch핸들링 로직</span></span><br><span class="line">  &#125;)</span><br><span class="line">  .<span class="title function_">on</span>(<span class="string">&#x27;search&#x27;</span>, <span class="title function_">async</span> (data) =&gt; &#123;</span><br><span class="line">     <span class="comment">// search핸들링 로직</span></span><br><span class="line">  &#125;)</span><br><span class="line">  .<span class="title function_">on</span>(<span class="string">&#x27;dummyUploads&#x27;</span>, <span class="title function_">async</span> (&#123; formData, objectData &#125;) =&gt; &#123;</span><br><span class="line">    <span class="comment">// dummyUploads핸들링 로직</span></span><br><span class="line">  &#125;);</span><br></pre></td></tr></table></figure>
 
 <br>
@@ -1475,7 +1475,7 @@
 <h2 id="Entry제공-함수"><a href="#Entry제공-함수" class="headerlink" title="Entry제공 함수"></a>Entry제공 함수</h2><p>이 문서의 예시코드에서 사용중인 Entry객체 하위 함수에 대해 기술합니다.<br>이 단원에 작성된 내용은 추후 별도의 페이지로 통합 될 수 있습니다.</p>
 <br>
 
-<h3 id="Entry-generateHash"><a href="#Entry-generateHash" class="headerlink" title="Entry.generateHash"></a>Entry.generateHash</h3><p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/cd630e9b9fa41a5c7bfd76752d507d5b02be78cf/src/util/utils.js#L927">소스원본</a></p>
+<h3 id="Entry-generateHash"><a href="#Entry-generateHash" class="headerlink" title="Entry.generateHash"></a>Entry.generateHash</h3><p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/cd630e9b9fa41a5c7bfd76752d507d5b02be78cf/src/util/utils.js#L927">소스원본</a></p>
 <p>숫자와 알파벳으로 구성된 n자리 랜덤 해시값을 리턴합니다.</p>
 <table>
 <thead>
@@ -1498,7 +1498,7 @@
 <p>Return : String</p>
 <br>
 
-<h3 id="Entry-container-addObject"><a href="#Entry-container-addObject" class="headerlink" title="Entry.container.addObject"></a>Entry.container.addObject</h3><p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/cd630e9b9fa41a5c7bfd76752d507d5b02be78cf/src/class/container.js#L368">소스원본</a></p>
+<h3 id="Entry-container-addObject"><a href="#Entry-container-addObject" class="headerlink" title="Entry.container.addObject"></a>Entry.container.addObject</h3><p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/cd630e9b9fa41a5c7bfd76752d507d5b02be78cf/src/class/container.js#L368">소스원본</a></p>
 <p>엔트리 WS에 오브젝트를 추가합니다.</p>
 <table>
 <thead>
@@ -1528,7 +1528,7 @@
 <p>Return : void</p>
 <br>
 
-<h3 id="Entry-playground-addPicture"><a href="#Entry-playground-addPicture" class="headerlink" title="Entry.playground.addPicture"></a>Entry.playground.addPicture</h3><p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/015d78d3ec88c0b048088d4093fcffa00bb556cb/src/class/playground.js#L1245">소스원본</a></p>
+<h3 id="Entry-playground-addPicture"><a href="#Entry-playground-addPicture" class="headerlink" title="Entry.playground.addPicture"></a>Entry.playground.addPicture</h3><p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/015d78d3ec88c0b048088d4093fcffa00bb556cb/src/class/playground.js#L1245">소스원본</a></p>
 <p>엔트리WS에 모양(picture)을 추가합니다.</p>
 <table>
 <thead>
@@ -1552,20 +1552,20 @@
 <td>boolean</td>
 <td>✔️</td>
 <td>false</td>
-<td>추가할 모양이 신규인지 여부를 나타냅니다.<br>이 값에따라 picture파라미터의 id값을 재사용할지 판단합니다.</td>
+<td>추가할 모양이 신규인지 여부를 나타냅니다.<br />이 값에따라 picture파라미터의 id값을 재사용할지 판단합니다.</td>
 </tr>
 <tr>
 <td>isSelect</td>
 <td>boolean</td>
 <td>✔️</td>
 <td>true</td>
-<td>이 모양을 포함하는 오브젝트에서 이 모양을 선택하고 있는지 여부를 나타냅니다.<br>선택된 이미지는 오브젝트의 대표썸네일이 되며, 모양 탭에서 선택된 상태가 됩니다.</td>
+<td>이 모양을 포함하는 오브젝트에서 이 모양을 선택하고 있는지 여부를 나타냅니다.<br />선택된 이미지는 오브젝트의 대표썸네일이 되며, 모양 탭에서 선택된 상태가 됩니다.</td>
 </tr>
 </tbody></table>
 <p>Return : void</p>
 <br>
 
-<h3 id="Entry-playground-addSound"><a href="#Entry-playground-addSound" class="headerlink" title="Entry.playground.addSound"></a>Entry.playground.addSound</h3><p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/015d78d3ec88c0b048088d4093fcffa00bb556cb/src/class/playground.js#L1500">소스원본</a></p>
+<h3 id="Entry-playground-addSound"><a href="#Entry-playground-addSound" class="headerlink" title="Entry.playground.addSound"></a>Entry.playground.addSound</h3><p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/015d78d3ec88c0b048088d4093fcffa00bb556cb/src/class/playground.js#L1500">소스원본</a></p>
 <p>엔트리 WS에 소리(sound)를 추가합니다.</p>
 <table>
 <thead>
@@ -1596,7 +1596,7 @@
 <td>boolean</td>
 <td>✔️</td>
 <td>false</td>
-<td>추가할 소리가 신규인지 여부를 나타냅니다.<br>이 값에따라 sound파라미터의 id값을 재사용할지 판단합니다.</td>
+<td>추가할 소리가 신규인지 여부를 나타냅니다.<br />이 값에따라 sound파라미터의 id값을 재사용할지 판단합니다.</td>
 </tr>
 <tr>
 <td>isSelect</td>
@@ -1611,7 +1611,7 @@
 
 <br>
 
-<h3 id="Entry-playground-addExpansionBlocks"><a href="#Entry-playground-addExpansionBlocks" class="headerlink" title="Entry.playground.addExpansionBlocks"></a>Entry.playground.addExpansionBlocks</h3><p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/015d78d3ec88c0b048088d4093fcffa00bb556cb/src/class/playground.js#L1475">소스원본1</a> <a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/015d78d3ec88c0b048088d4093fcffa00bb556cb/src/command/commands/object.js#L221">소스원본2</a></p>
+<h3 id="Entry-playground-addExpansionBlocks"><a href="#Entry-playground-addExpansionBlocks" class="headerlink" title="Entry.playground.addExpansionBlocks"></a>Entry.playground.addExpansionBlocks</h3><p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/015d78d3ec88c0b048088d4093fcffa00bb556cb/src/class/playground.js#L1475">소스원본1</a> <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/015d78d3ec88c0b048088d4093fcffa00bb556cb/src/command/commands/object.js#L221">소스원본2</a></p>
 <p>파라미터로 넘겨준 block들의 name값이 Entry.EXPANSION_BLOCK에 포함된 경우, 해당 블럭들을 초기화하고 WS에 노출시킵니다.</p>
 <table>
 <thead>
@@ -1634,7 +1634,7 @@
 <p>Return : void</p>
 <br>
 
-<h3 id="Entry-playground-removeExpansionBlocks"><a href="#Entry-playground-removeExpansionBlocks" class="headerlink" title="Entry.playground.removeExpansionBlocks"></a>Entry.playground.removeExpansionBlocks</h3><p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/015d78d3ec88c0b048088d4093fcffa00bb556cb/src/class/playground.js#L1478">소스원본1</a> <a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/015d78d3ec88c0b048088d4093fcffa00bb556cb/src/command/commands/object.js#L250">소스원본2</a></p>
+<h3 id="Entry-playground-removeExpansionBlocks"><a href="#Entry-playground-removeExpansionBlocks" class="headerlink" title="Entry.playground.removeExpansionBlocks"></a>Entry.playground.removeExpansionBlocks</h3><p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/015d78d3ec88c0b048088d4093fcffa00bb556cb/src/class/playground.js#L1478">소스원본1</a> <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/015d78d3ec88c0b048088d4093fcffa00bb556cb/src/command/commands/object.js#L250">소스원본2</a></p>
 <p>파라미터로 넘겨준 block들의 name값들을 기반으로 Entry.expansionBlocks에서 제거하고 해당 블럭들을 WS에서 미노출시킵니다.</p>
 <table>
 <thead>
@@ -1657,7 +1657,7 @@
 <p>Return : void</p>
 <br>
 
-<h3 id="Entry-playground-dataTable-addSources"><a href="#Entry-playground-dataTable-addSources" class="headerlink" title="Entry.playground.dataTable.addSources"></a>Entry.playground.dataTable.addSources</h3><p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/015d78d3ec88c0b048088d4093fcffa00bb556cb/src/class/DataTable.js#L119">소스원본</a></p>
+<h3 id="Entry-playground-dataTable-addSources"><a href="#Entry-playground-dataTable-addSources" class="headerlink" title="Entry.playground.dataTable.addSources"></a>Entry.playground.dataTable.addSources</h3><p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/015d78d3ec88c0b048088d4093fcffa00bb556cb/src/class/DataTable.js#L119">소스원본</a></p>
 <p>엔트리 WS에 테이블 정보를 추가합니다.</p>
 <table>
 <thead>
@@ -1802,8 +1802,8 @@
     
     <div class="footer">
       Caught a mistake or want to contribute to the documentation?
-      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/entryjs/api/2024-02-29-popup.md" target="_blank"> -->
-      <a href="https://github.com/entrylabs/docs/blob/master/source/entryjs/api/2024-02-29-popup.md" target="_blank" itemprop="url" rel="external nofollow noopener noreferrer">
+      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/entryjs/api/2024-02-29-popup.md" rel="external nofollow noreferrer" target="_blank"> -->
+      <a href="https://github.com/entrylabs/docs/blob/master/source/entryjs/api/2024-02-29-popup.md" rel="external nofollow noreferrer" target="_blank" itemprop="url">
         Edit this page on Github!
       </a>
     </div>
@@ -1819,7 +1819,7 @@
         <script src="/js/common.js"></script>
 
         <!-- at the end of the HEAD -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
         <style>
             :root {
                 --docsearch-primary-color: #42b983;

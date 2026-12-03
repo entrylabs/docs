@@ -6,9 +6,9 @@
         <meta charset="utf-8">
         <meta name="description" content="Entry Docs - 엔트리 개발 가이드&위키">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd">
+        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd" />
 
-        <link rel="canonical" href="https://docs.playentry.org/entryjs/blocks/2024-04-17-ai-block.html">
+        <link rel="canonical" href="https://docs.playentry.org/entryjs/blocks/2024-04-17-ai-block.html"/>
 
         <meta property="og:type" content="article">
         <meta property="og:title" content="인공지능 블록 — Entry Docs">
@@ -29,7 +29,7 @@
         <link rel="apple-touch-icon" sizes="144x144" href="/images/icons/apple-icon-144x144.png">
         <link rel="apple-touch-icon" sizes="152x152" href="/images/icons/apple-icon-152x152.png">
         <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-icon-180x180.png">
-        <link rel="icon" type="image/png" sizes="192x192" href="/images/icons/android-icon-192x192.png">
+        <link rel="icon" type="image/png" sizes="192x192"  href="/images/icons/android-icon-192x192.png">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="96x96" href="/images/icons/favicon-96x96.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png">
@@ -40,8 +40,8 @@
         <meta name="msapplication-config" content="browserconfig.xml">
         <link rel="manifest" href="/manifest.json">
 
-        <link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono" rel="stylesheet" type="text/css">
-        <link href="//fonts.googleapis.com/css?family=Dosis:500" rel="stylesheet" type="text/css">
+        <link href='//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono' rel='stylesheet' type='text/css'>
+        <link href='//fonts.googleapis.com/css?family=Dosis:500' rel='stylesheet' type='text/css'>
 
         <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
 
@@ -89,9 +89,9 @@
         }
     }
 </script>
-    <meta name="generator" content="Hexo 5.4.2"></head>
+    <meta name="generator" content="Hexo 8.1.2"></head>
     <body class="docs">
-        <div id="mobile-bar">
+        <div id="mobile-bar" >
             <a class="menu-button"></a>
             <a class="logo" href="/"></a>
         </div>
@@ -113,7 +113,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
   </ul>
@@ -139,7 +139,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
         </ul>
@@ -231,7 +231,7 @@
                     
                 
                 <li>
-                    <a href="/entryjs/api/2024-02-29-data.html" class="sidebar-link" itemprop="url">Entry Event 사용법</a>
+                    <a href="/entryjs/api/2024-02-29-api.html" class="sidebar-link" itemprop="url">핵심 API</a>
                 </li>
             
                 
@@ -239,7 +239,7 @@
                     
                 
                 <li>
-                    <a href="/entryjs/api/2024-02-29-api.html" class="sidebar-link" itemprop="url">핵심 API</a>
+                    <a href="/entryjs/api/2024-02-29-data.html" class="sidebar-link" itemprop="url">Entry Event 사용법</a>
                 </li>
             
                 
@@ -429,7 +429,7 @@
 <h2 id="공통"><a href="#공통" class="headerlink" title="공통"></a>공통</h2><p><a href="/entryjs/typedef/2024-03-11-init-options.html">initOption</a>으로 <code>aiUtilizeDisable</code> 값을 <code>true</code>로 전달하면 인공지능 블록 기능이 동작하지 않습니다.</p>
 <figure class="highlight js"><table><tr><td class="code"><pre><span class="line"><span class="title class_">Entry</span>.<span class="title function_">init</span>(container, &#123;</span><br><span class="line">    <span class="comment">//... options</span></span><br><span class="line">    <span class="attr">aiUtilizeDisable</span>: <span class="literal">true</span>, <span class="comment">//인공지능 블록 기능 off</span></span><br><span class="line">&#125;);</span><br></pre></td></tr></table></figure>
 
-<p>또는 인공지능 블록을 추가 및 제거하려면 아래의 소스코드를 수정한 후 빌드해야 합니다.<br><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/src/class/AIUtilize.js">src/class/AIUtilize.js</a></p>
+<p>또는 인공지능 블록을 추가 및 제거하려면 아래의 소스코드를 수정한 후 빌드해야 합니다.<br><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/src/class/AIUtilize.js">src&#x2F;class&#x2F;AIUtilize.js</a></p>
 <figure class="highlight js"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> <span class="string">&#x27;../playground/blocks/block_ai_utilize_audio&#x27;</span>;</span><br><span class="line"><span class="keyword">import</span> <span class="string">&#x27;../playground/blocks/block_ai_utilize_tts&#x27;</span>;</span><br><span class="line"><span class="keyword">import</span> <span class="string">&#x27;../playground/blocks/block_ai_utilize_translate&#x27;</span>;</span><br><span class="line"><span class="keyword">import</span> <span class="string">&#x27;../playground/blocks/block_ai_utilize_video&#x27;</span>;</span><br><span class="line"><span class="keyword">import</span> <span class="string">&#x27;../playground/blocks/block_ai_utilize_gesture_recognition&#x27;</span>;</span><br><span class="line"><span class="keyword">import</span> <span class="string">&#x27;../playground/blocks/block_ai_utilize_pose_landmarker&#x27;</span>;</span><br><span class="line"><span class="keyword">import</span> <span class="string">&#x27;../playground/blocks/block_ai_utilize_face_landmarker&#x27;</span>;</span><br><span class="line"><span class="keyword">import</span> <span class="string">&#x27;../playground/blocks/block_ai_utilize_object_detector&#x27;</span>;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 음성인식, 읽어주기 제거 하고 싶은경우</span></span><br><span class="line"><span class="keyword">import</span> <span class="string">&#x27;../playground/blocks/block_ai_utilize_translate&#x27;</span>;</span><br><span class="line"><span class="keyword">import</span> <span class="string">&#x27;../playground/blocks/block_ai_utilize_video&#x27;</span>;</span><br><span class="line"><span class="keyword">import</span> <span class="string">&#x27;../playground/blocks/block_ai_utilize_gesture_recognition&#x27;</span>;</span><br><span class="line"><span class="keyword">import</span> <span class="string">&#x27;../playground/blocks/block_ai_utilize_pose_landmarker&#x27;</span>;</span><br><span class="line"><span class="keyword">import</span> <span class="string">&#x27;../playground/blocks/block_ai_utilize_face_landmarker&#x27;</span>;</span><br><span class="line"><span class="keyword">import</span> <span class="string">&#x27;../playground/blocks/block_ai_utilize_object_detector&#x27;</span>;</span><br></pre></td></tr></table></figure>
 
 <p>인공지능 카테고리까지 제거하고 싶은경우 <a href="/entryjs/api/2024-03-05-static.html">static.js</a>에서 <code>getAllBlocks</code>의 <code>ai_utilize</code>항목을 제거하면 됩 합니다. </p>
@@ -456,7 +456,7 @@
 <tr>
 <td>category</td>
 <td>‘general’|’video’|’audio’</td>
-<td>general=기본<br>video=비디오 감지<br>audio=오디오 감지</td>
+<td>general&#x3D;기본<br />video&#x3D;비디오 감지<br />audio&#x3D;오디오 감지</td>
 </tr>
 <tr>
 <td>title</td>
@@ -466,7 +466,7 @@
 <tr>
 <td>titleKey</td>
 <td>string</td>
-<td>인공지능 블록의 다국어 키<br>예) template.voice_title_text = window.Lang.template.voice_title_text</td>
+<td>인공지능 블록의 다국어 키<br />예) template.voice_title_text &#x3D; window.Lang.template.voice_title_text</td>
 </tr>
 <tr>
 <td>descriptionKey</td>
@@ -482,7 +482,7 @@
 <h3 id="팝업-관리"><a href="#팝업-관리" class="headerlink" title="팝업 관리"></a>팝업 관리</h3><p>기본적으로는 <a href="/entryjs/api/2024-02-29-popup.html#aiUtilize">팝업 aiUtilize</a>의 기능으로 인공지능 블록을 팝업에 띄울수 있습니다.<br>블록 메뉴에서 <code>인공지능 블록 불러오기</code>버튼 클릭시 <code>openAIUtilizeBlockManager</code>이벤트가 발생하고 이때 <a href="/entryjs/api/2024-02-29-popup.html#show">popup.show</a> 를 이용해 팝업을 띄울수 있습니다.</p>
 <figure class="highlight js"><table><tr><td class="code"><pre><span class="line"><span class="title class_">Entry</span>.<span class="title function_">addEventListener</span>(<span class="string">&#x27;openAIUtilizeBlockManager&#x27;</span>, <span class="function">() =&gt;</span> &#123;</span><br><span class="line">    <span class="comment">// EntryJS load가 정상적이라면</span></span><br><span class="line">    <span class="comment">// 전역 Entry의 AI_UTILIZE_BLOCK_LIST 확장 블록 리스트가 들어 있습니다.</span></span><br><span class="line">    tool.<span class="property">popup</span>.<span class="title function_">show</span>(<span class="string">&#x27;aiUtilize&#x27;</span>, <span class="title class_">Object</span>.<span class="title function_">values</span>(<span class="title class_">Entry</span>.<span class="property">AI_UTILIZE_BLOCK_LIST</span>));</span><br><span class="line">&#125;);</span><br></pre></td></tr></table></figure>
 
-<h2 id="번역"><a href="#번역" class="headerlink" title="번역"></a>번역</h2><p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/src/playground/blocks/block_ai_utilize_translate.js">소스</a></p>
+<h2 id="번역"><a href="#번역" class="headerlink" title="번역"></a>번역</h2><p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/src/playground/blocks/block_ai_utilize_translate.js">소스</a></p>
 <p>파파고를 이용하여 다른 언어로 번역할 수 있는 블록 모음입니다.</p>
 <p>해당 블록을 사용하기 위해선 AI API 서버 구축이 필요합니다.</p>
 <blockquote>
@@ -494,7 +494,7 @@
 <h3 id="check-language"><a href="#check-language" class="headerlink" title="check_language"></a>check_language</h3><p>입력된 문자값의 언어를 감지 블록.</p>
 <figure class="highlight js"><table><tr><td class="code"><pre><span class="line"><span class="title function_">func</span>(<span class="params">sprite, script</span>) &#123;</span><br><span class="line">    <span class="keyword">const</span> text = script.<span class="title function_">getStringValue</span>(<span class="string">&#x27;TEXT&#x27;</span>, script);</span><br><span class="line">    <span class="keyword">const</span> textObj = <span class="title function_">checkText</span>(text);</span><br><span class="line">    <span class="keyword">if</span> (!textObj.<span class="property">result</span>) &#123;</span><br><span class="line">        <span class="keyword">return</span> textObj.<span class="property">message</span>;</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">return</span> <span class="title function_">checkLang</span>(textObj.<span class="property">message</span>, <span class="title class_">Lang</span>.<span class="property">Blocks</span>.<span class="property">unknown_sentence</span>);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
-<h2 id="읽어주기"><a href="#읽어주기" class="headerlink" title="읽어주기"></a>읽어주기</h2><p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/src/playground/blocks/block_ai_utilize_tts.js">소스</a></p>
+<h2 id="읽어주기"><a href="#읽어주기" class="headerlink" title="읽어주기"></a>읽어주기</h2><p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/src/playground/blocks/block_ai_utilize_tts.js">소스</a></p>
 <p>nVoice 음성합성 기술로 다양한 목소리로 문장을 읽는 블록모음 입니다.</p>
 <p>해당 블록을 사용하기 위해선 AI API 서버 구축이 필요합니다.</p>
 <blockquote>
@@ -506,7 +506,7 @@
 <figure class="highlight js"><table><tr><td class="code"><pre><span class="line"><span class="keyword">async</span> <span class="title function_">func</span>(<span class="params">sprite, script</span>) &#123;</span><br><span class="line">    <span class="keyword">const</span> &#123; result, message, hash &#125; = <span class="title function_">checkText</span>(script.<span class="title function_">getStringValue</span>(<span class="string">&#x27;TEXT&#x27;</span>, script));</span><br><span class="line">    <span class="keyword">const</span> prop = sprite.<span class="title function_">getVoiceProp</span>();</span><br><span class="line">    <span class="keyword">if</span> (result) &#123;</span><br><span class="line">        <span class="keyword">await</span> <span class="title function_">read</span>(&#123;</span><br><span class="line">            message,</span><br><span class="line">            hash,</span><br><span class="line">            prop,</span><br><span class="line">        &#125;);</span><br><span class="line">        <span class="keyword">return</span> script.<span class="title function_">callReturn</span>();</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 <h3 id="set-tts-property"><a href="#set-tts-property" class="headerlink" title="set_tts_property"></a>set_tts_property</h3><p>선택한 목소리가 선택한 속도와 선택한 음높이로 설정하는 블록.</p>
 <figure class="highlight js"><table><tr><td class="code"><pre><span class="line"><span class="title function_">func</span>(<span class="params">sprite, script</span>) &#123;</span><br><span class="line">    <span class="keyword">const</span> speaker = script.<span class="title function_">getField</span>(<span class="string">&#x27;SPEAKER&#x27;</span>, script);</span><br><span class="line">    <span class="keyword">const</span> speed = script.<span class="title function_">getField</span>(<span class="string">&#x27;SPEED&#x27;</span>, script);</span><br><span class="line">    <span class="keyword">const</span> pitch = script.<span class="title function_">getField</span>(<span class="string">&#x27;PITCH&#x27;</span>, script);</span><br><span class="line">    <span class="keyword">const</span> volume = <span class="number">1</span>;</span><br><span class="line">    sprite.<span class="title function_">setVoiceProp</span>(&#123; speaker, speed, pitch, volume &#125;);</span><br><span class="line">    <span class="keyword">return</span> script.<span class="title function_">callReturn</span>();</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<h2 id="사람-인식"><a href="#사람-인식" class="headerlink" title="사람 인식"></a>사람 인식</h2><p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/src/playground/blocks/block_ai_utilize_pose_landmarker.js">소스</a></p>
+<h2 id="사람-인식"><a href="#사람-인식" class="headerlink" title="사람 인식"></a>사람 인식</h2><p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/src/playground/blocks/block_ai_utilize_pose_landmarker.js">소스</a></p>
 <p>카메라를 이용하여 사람의 신체를 인식하는 블록들의 모음입니다.</p>
 <p>해당 블록은 API 구축이 필요하지 않습니다.</p>
 <h3 id="when-pose-landmarker"><a href="#when-pose-landmarker" class="headerlink" title="when_pose_landmarker"></a>when_pose_landmarker</h3><p>사람을 인식하면 아래에 연결된 블록들을 실행하는 블록.</p>
@@ -517,7 +517,7 @@
 <h3 id="locate-to-pose"><a href="#locate-to-pose" class="headerlink" title="locate_to_pose"></a>locate_to_pose</h3><p>오브젝트가 선택한 사람의 신체 부위로 이동하는 블록.</p>
 <h3 id="locate-time-to-pose"><a href="#locate-time-to-pose" class="headerlink" title="locate_time_to_pose"></a>locate_time_to_pose</h3><p>오브젝트가 입력한 시간에 걸쳐 선택한 사람의 신체 부위로 이동하는 블록.</p>
 <h3 id="axis-detected-pose"><a href="#axis-detected-pose" class="headerlink" title="axis_detected_pose"></a>axis_detected_pose</h3><p>입력한 순서의 사람의 선택한 신체 부위의 위치 블록.</p>
-<h2 id="사물-인식"><a href="#사물-인식" class="headerlink" title="사물 인식"></a>사물 인식</h2><p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/src/playground/blocks/block_ai_utilize_object_detector.js">소스</a></p>
+<h2 id="사물-인식"><a href="#사물-인식" class="headerlink" title="사물 인식"></a>사물 인식</h2><p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/src/playground/blocks/block_ai_utilize_object_detector.js">소스</a></p>
 <p>카메라를 이용하여 사물을 인식하는 블록들의 모음입니다.</p>
 <p>해당 블록은 API 구축이 필요하지 않습니다.</p>
 <h3 id="when-object-detector"><a href="#when-object-detector" class="headerlink" title="when_object_detector"></a>when_object_detector</h3><p>사물을 인식하면 아래에 연결된 블록들을 실행하는 블록.</p>
@@ -526,7 +526,7 @@
 <h3 id="check-detected-object"><a href="#check-detected-object" class="headerlink" title="check_detected_object"></a>check_detected_object</h3><p>사물이 인식된 경우 ‘참’으로 판단하는 블록.</p>
 <h3 id="count-detected-object"><a href="#count-detected-object" class="headerlink" title="count_detected_object"></a>count_detected_object</h3><p>인식한 사물의 수 블록.</p>
 <h3 id="is-detected-among-objects"><a href="#is-detected-among-objects" class="headerlink" title="is_detected_among_objects"></a>is_detected_among_objects</h3><p>선택한 사물이 인식된 경우 ‘참’으로 판단하는 블록.</p>
-<h2 id="손-인식"><a href="#손-인식" class="headerlink" title="손 인식"></a>손 인식</h2><p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/src/playground/blocks/block_ai_utilize_gesture_recognition.js">소스</a></p>
+<h2 id="손-인식"><a href="#손-인식" class="headerlink" title="손 인식"></a>손 인식</h2><p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/src/playground/blocks/block_ai_utilize_gesture_recognition.js">소스</a></p>
 <p>카메라를 이용하여 손을 인식하는 블록들의 모음입니다.</p>
 <p>해당 블록은 API 구축이 필요하지 않습니다.</p>
 <h3 id="when-hand-detection"><a href="#when-hand-detection" class="headerlink" title="when_hand_detection"></a>when_hand_detection</h3><p>손을 인식하면 아래에 연결된 블록들을 실행하는 블록.</p>
@@ -541,7 +541,7 @@
 <h3 id="get-which-hand"><a href="#get-which-hand" class="headerlink" title="get_which_hand"></a>get_which_hand</h3><p>입력한 순서의 손이 오른손인지, 왼손인지를 반환하는 블록.</p>
 <h3 id="is-which-gesture"><a href="#is-which-gesture" class="headerlink" title="is_which_gesture"></a>is_which_gesture</h3><p>입력한 순서의 손이 선택한 모양이라면 ‘참’으로 판단하는 블록.</p>
 <h3 id="get-which-gesture"><a href="#get-which-gesture" class="headerlink" title="get_which_gesture"></a>get_which_gesture</h3><p>입력한 순서의 손이 어떤 모양인지를 반환하는 블록.</p>
-<h2 id="얼굴-인식"><a href="#얼굴-인식" class="headerlink" title="얼굴 인식"></a>얼굴 인식</h2><p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/src/playground/blocks/block_ai_utilize_face_landmarker.js">소스</a></p>
+<h2 id="얼굴-인식"><a href="#얼굴-인식" class="headerlink" title="얼굴 인식"></a>얼굴 인식</h2><p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/src/playground/blocks/block_ai_utilize_face_landmarker.js">소스</a></p>
 <p>카메라를 이용하여 얼굴을 인식하는 블록들의 모음입니다.</p>
 <p>해당 블록은 API 구축이 필요하지 않습니다.</p>
 <h3 id="when-face-landmarker"><a href="#when-face-landmarker" class="headerlink" title="when_face_landmarker"></a>when_face_landmarker</h3><p>얼굴을 인식하면 아래에 연결된 블록들을 실행하는 블록.</p>
@@ -555,8 +555,8 @@
 <h3 id="check-compare-age"><a href="#check-compare-age" class="headerlink" title="check_compare_age"></a>check_compare_age</h3><p>선택한 얼굴의 나이가 입력한 수식에 해당한다면 ‘참’으로 판단하는 블록.</p>
 <h3 id="check-detected-emotion"><a href="#check-detected-emotion" class="headerlink" title="check_detected_emotion"></a>check_detected_emotion</h3><p>선택한 얼굴이 선택한 감정이면 ‘참’으로 판단하는 블록.</p>
 <h3 id="axis-detected-face"><a href="#axis-detected-face" class="headerlink" title="axis_detected_face"></a>axis_detected_face</h3><p>입력한 순서의 얼굴 중 선택된 얼굴 부위의 위치값 블록.</p>
-<h3 id="get-detected-face-value"><a href="#get-detected-face-value" class="headerlink" title="get_detected_face_value"></a>get_detected_face_value</h3><p>입력한 순서의 얼굴의 성별/나이/감정의 추정값 블록.</p>
-<h2 id="음성-인식"><a href="#음성-인식" class="headerlink" title="음성 인식"></a>음성 인식</h2><p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/src/playground/blocks/block_ai_utilize_audio.js">소스</a></p>
+<h3 id="get-detected-face-value"><a href="#get-detected-face-value" class="headerlink" title="get_detected_face_value"></a>get_detected_face_value</h3><p>입력한 순서의 얼굴의 성별&#x2F;나이&#x2F;감정의 추정값 블록.</p>
+<h2 id="음성-인식"><a href="#음성-인식" class="headerlink" title="음성 인식"></a>음성 인식</h2><p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/src/playground/blocks/block_ai_utilize_audio.js">소스</a></p>
 <p>마이크를 이용하여 음성을 인식하는 블록들의 모음입니다.</p>
 <p>해당 블록을 사용하기 위해선 AI API 서버 구축이 필요합니다.</p>
 <blockquote>
@@ -579,8 +579,8 @@
     
     <div class="footer">
       Caught a mistake or want to contribute to the documentation?
-      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/entryjs/blocks/2024-04-17-ai-block.md" target="_blank"> -->
-      <a href="https://github.com/entrylabs/docs/blob/master/source/entryjs/blocks/2024-04-17-ai-block.md" target="_blank" itemprop="url" rel="external nofollow noopener noreferrer">
+      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/entryjs/blocks/2024-04-17-ai-block.md" rel="external nofollow noreferrer" target="_blank"> -->
+      <a href="https://github.com/entrylabs/docs/blob/master/source/entryjs/blocks/2024-04-17-ai-block.md" rel="external nofollow noreferrer" target="_blank" itemprop="url">
         Edit this page on Github!
       </a>
     </div>
@@ -596,7 +596,7 @@
         <script src="/js/common.js"></script>
 
         <!-- at the end of the HEAD -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
         <style>
             :root {
                 --docsearch-primary-color: #42b983;

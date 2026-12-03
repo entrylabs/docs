@@ -6,9 +6,9 @@
         <meta charset="utf-8">
         <meta name="description" content="Entry Docs - 엔트리 개발 가이드&위키">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd">
+        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd" />
 
-        <link rel="canonical" href="https://docs.playentry.org/guide/entry-hw/cli_test_hardware.html">
+        <link rel="canonical" href="https://docs.playentry.org/guide/entry-hw/cli_test_hardware.html"/>
 
         <meta property="og:type" content="article">
         <meta property="og:title" content="하드웨어 연결 테스트하기 — Entry Docs">
@@ -29,7 +29,7 @@
         <link rel="apple-touch-icon" sizes="144x144" href="/images/icons/apple-icon-144x144.png">
         <link rel="apple-touch-icon" sizes="152x152" href="/images/icons/apple-icon-152x152.png">
         <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-icon-180x180.png">
-        <link rel="icon" type="image/png" sizes="192x192" href="/images/icons/android-icon-192x192.png">
+        <link rel="icon" type="image/png" sizes="192x192"  href="/images/icons/android-icon-192x192.png">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="96x96" href="/images/icons/favicon-96x96.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png">
@@ -40,8 +40,8 @@
         <meta name="msapplication-config" content="browserconfig.xml">
         <link rel="manifest" href="/manifest.json">
 
-        <link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono" rel="stylesheet" type="text/css">
-        <link href="//fonts.googleapis.com/css?family=Dosis:500" rel="stylesheet" type="text/css">
+        <link href='//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono' rel='stylesheet' type='text/css'>
+        <link href='//fonts.googleapis.com/css?family=Dosis:500' rel='stylesheet' type='text/css'>
 
         <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
 
@@ -81,7 +81,7 @@
         "dateModified": "2026-12-03",
         "url": "https://docs.playentry.org/guide/entry-hw/cli_test_hardware.html",
         "description": "Entry Docs - 엔트리 개발 가이드&위키",
-        "wordCount": "159",
+        "wordCount": "163",
         "publisher": "Entrylabs",
         "mainEntityOfPage": {
             "@type": "WebPage",
@@ -89,9 +89,9 @@
         }
     }
 </script>
-    <meta name="generator" content="Hexo 5.4.2"></head>
+    <meta name="generator" content="Hexo 8.1.2"></head>
     <body class="docs">
-        <div id="mobile-bar">
+        <div id="mobile-bar" >
             <a class="menu-button"></a>
             <a class="logo" href="/"></a>
         </div>
@@ -113,7 +113,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
   </ul>
@@ -139,7 +139,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
         </ul>
@@ -462,7 +462,7 @@
       <h1>하드웨어 연결 테스트하기</h1>
     
     <p>하드웨어 모듈시 제공되는 테스트코드는, 직접 엔트리 하드웨어 프로그램을 실행하기 전에 앞서 <strong>약식</strong>으로나마 연결 프로세스를 점검해볼 수 있도록 제공되는 도구입니다.</p>
-<p>테스트는 프로그램을 실행하지 않은 상태의 콘솔에서 이루어지며, 기본적인 시리얼포트 탐색 / 연결 완료까지의 로직을 수행할 수 있습니다.</p>
+<p>테스트는 프로그램을 실행하지 않은 상태의 콘솔에서 이루어지며, 기본적인 시리얼포트 탐색 &#x2F; 연결 완료까지의 로직을 수행할 수 있습니다.</p>
 <h3 id="실행-방법"><a href="#실행-방법" class="headerlink" title="실행 방법"></a>실행 방법</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ yarn <span class="built_in">test</span> <span class="comment"># yarn 패키지매니저를 사용하고 있는 경우</span></span><br><span class="line">$ npm run <span class="built_in">test</span> <span class="comment"># npm 패키지매니저를 사용하고 있는 경우</span></span><br></pre></td></tr></table></figure>
 
 <h3 id="테스트-순서"><a href="#테스트-순서" class="headerlink" title="테스트 순서"></a>테스트 순서</h3><p><img src="/images/entry-hw/cli_test_01.png" alt="CLI test 01"></p>
@@ -471,7 +471,7 @@
 </ol>
 <p><img src="/images/entry-hw/cli_test_02.png" alt="CLI test 02"></p>
 <ol start="2">
-<li>시리얼포트 스캔 결과에서 연결하고자 하는 포트를 선택합니다.<br>만약 해당 모듈이 자동연결 기능을 사용하고 있다면, 실제 엔트리 하드웨어에서 자동연결 탐색 시 연결될 포트명도 출력됩니다.<br>또한 rescan 을 선택하는 경우, 다시 포트목록을 스캔합니다.</li>
+<li>시리얼포트 스캔 결과에서 연결하고자 하는 포트를 선택합니다.<br>  만약 해당 모듈이 자동연결 기능을 사용하고 있다면, 실제 엔트리 하드웨어에서 자동연결 탐색 시 연결될 포트명도 출력됩니다.<br>  또한 rescan 을 선택하는 경우, 다시 포트목록을 스캔합니다.</li>
 </ol>
 <p><img src="/images/entry-hw/cli_test_03.png" alt="CLI test 03"></p>
 <ol start="3">
@@ -491,8 +491,8 @@
     
     <div class="footer">
       Caught a mistake or want to contribute to the documentation?
-      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/guide/entry-hw/cli_test_hardware.md" target="_blank"> -->
-      <a href="https://github.com/entrylabs/docs/blob/master/source/guide/entry-hw/cli_test_hardware.md" target="_blank" itemprop="url" rel="external nofollow noopener noreferrer">
+      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/guide/entry-hw/cli_test_hardware.md" rel="external nofollow noreferrer" target="_blank"> -->
+      <a href="https://github.com/entrylabs/docs/blob/master/source/guide/entry-hw/cli_test_hardware.md" rel="external nofollow noreferrer" target="_blank" itemprop="url">
         Edit this page on Github!
       </a>
     </div>
@@ -508,7 +508,7 @@
         <script src="/js/common.js"></script>
 
         <!-- at the end of the HEAD -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
         <style>
             :root {
                 --docsearch-primary-color: #42b983;

@@ -6,9 +6,9 @@
         <meta charset="utf-8">
         <meta name="description" content="Entry Docs - 엔트리 개발 가이드&위키">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd">
+        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd" />
 
-        <link rel="canonical" href="https://docs.playentry.org/guide/entry-hw/2016-05-03-add_module.html">
+        <link rel="canonical" href="https://docs.playentry.org/guide/entry-hw/2016-05-03-add_module.html"/>
 
         <meta property="og:type" content="article">
         <meta property="og:title" content="하드웨어 모듈 추가하기 — Entry Docs">
@@ -29,7 +29,7 @@
         <link rel="apple-touch-icon" sizes="144x144" href="/images/icons/apple-icon-144x144.png">
         <link rel="apple-touch-icon" sizes="152x152" href="/images/icons/apple-icon-152x152.png">
         <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-icon-180x180.png">
-        <link rel="icon" type="image/png" sizes="192x192" href="/images/icons/android-icon-192x192.png">
+        <link rel="icon" type="image/png" sizes="192x192"  href="/images/icons/android-icon-192x192.png">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="96x96" href="/images/icons/favicon-96x96.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png">
@@ -40,8 +40,8 @@
         <meta name="msapplication-config" content="browserconfig.xml">
         <link rel="manifest" href="/manifest.json">
 
-        <link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono" rel="stylesheet" type="text/css">
-        <link href="//fonts.googleapis.com/css?family=Dosis:500" rel="stylesheet" type="text/css">
+        <link href='//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono' rel='stylesheet' type='text/css'>
+        <link href='//fonts.googleapis.com/css?family=Dosis:500' rel='stylesheet' type='text/css'>
 
         <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
 
@@ -81,7 +81,7 @@
         "dateModified": "2026-12-03",
         "url": "https://docs.playentry.org/guide/entry-hw/2016-05-03-add_module.html",
         "description": "Entry Docs - 엔트리 개발 가이드&위키",
-        "wordCount": "2178",
+        "wordCount": "2181",
         "publisher": "Entrylabs",
         "mainEntityOfPage": {
             "@type": "WebPage",
@@ -89,9 +89,9 @@
         }
     }
 </script>
-    <meta name="generator" content="Hexo 5.4.2"></head>
+    <meta name="generator" content="Hexo 8.1.2"></head>
     <body class="docs">
-        <div id="mobile-bar">
+        <div id="mobile-bar" >
             <a class="menu-button"></a>
             <a class="logo" href="/"></a>
         </div>
@@ -113,7 +113,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
   </ul>
@@ -139,7 +139,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
         </ul>
@@ -478,9 +478,9 @@
 <li>이미지 삽입</li>
 <li>필요에 따라 드라이버 및 펌웨어 추가</li>
 </ul>
-<p>알맞게 파일이 생성되면 실제 하드웨어 화면에 추가한 하드웨어가 표시되어 테스트가능 상태가 됩니다.<br>개발시 현재 엔트리에 등록되어있는 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entry-hw/tree/master/app/modules">하드웨어 모듈 목록</a>를 참고하시는 것을 추천합니다.</p>
+<p>알맞게 파일이 생성되면 실제 하드웨어 화면에 추가한 하드웨어가 표시되어 테스트가능 상태가 됩니다.<br>개발시 현재 엔트리에 등록되어있는 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entry-hw/tree/master/app/modules">하드웨어 모듈 목록</a>를 참고하시는 것을 추천합니다.</p>
 <h3 id="js-파일생성"><a href="#js-파일생성" class="headerlink" title=".js 파일생성"></a><code>.js</code> 파일생성</h3><blockquote>
-<p>기존 자바스크립트 모듈화 기법에서, <a target="_blank" rel="external nofollow noopener noreferrer" href="https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Classes">ES6 문법인 class</a> 를 활용하는 방법으로 개선되었습니다.<br>타 모듈의 과거 방식으로 개발하여도 무방하지만, 아래의 방법을 추천드립니다.<br>아래의 방식은 기존에 필수적으로 구현해야했던 함수들이 상단에 구현되어있으므로, 생략시 초기값을 따르게 됩니다.<br>초기값은 BaseModule 을 참고해주세요. </p>
+<p>기존 자바스크립트 모듈화 기법에서, <a target="_blank" rel="noopener external nofollow noreferrer" href="https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Classes">ES6 문법인 class</a> 를 활용하는 방법으로 개선되었습니다.<br>타 모듈의 과거 방식으로 개발하여도 무방하지만, 아래의 방법을 추천드립니다.<br>아래의 방식은 기존에 필수적으로 구현해야했던 함수들이 상단에 구현되어있으므로, 생략시 초기값을 따르게 됩니다.<br>초기값은 BaseModule 을 참고해주세요. </p>
 </blockquote>
 <blockquote>
 <p>실제 적용되어있는 모듈의 예시로는 ev3 를 참고해주세요.</p>
@@ -491,10 +491,8 @@
 
 <p>몇가지 속성에 대해 추가 설명 드립니다.</p>
 <ul>
-<li><p>comName, vendor, pnpId : COMPort 스캔시 사용되는 속성입니다. 해당 속성과 매치되는 경우 바로 해당 COMPort 를 선택합니다.</p>
-</li>
-<li><p>control : slave, master 중 하나를 선택해야 합니다. 이 둘은 통신방식이 다릅니다.  </p>
-<ul>
+<li>comName, vendor, pnpId : COMPort 스캔시 사용되는 속성입니다. 해당 속성과 매치되는 경우 바로 해당 COMPort 를 선택합니다.</li>
+<li>control : slave, master 중 하나를 선택해야 합니다. 이 둘은 통신방식이 다릅니다.  <ul>
 <li>최초 checkInitialData &amp; requestInitialData (HandShake) 시<ul>
 <li>master : 마스터 속성인 경우 기기쪽에서 먼저 데이터가 올때까지 기다립니다.</li>
 <li>slave : duration 속성만큼의 간격으로 기기쪽으로 먼저 데이터를 보냅니다.</li>
@@ -505,33 +503,33 @@
 <li>slave : requestLocalData 를 duration 속성만큼 주기적으로 전송</li>
 </ul>
 </li>
+</ul>
+</li>
 <li>advertise : 연결 성사 후 마지막으로 handler 에 작성한 데이터(엔트리로 전송할 데이터) 를 변경없이 advertise 속성 만큼의 간격으로 서버에 전송합니다.</li>
 <li>softwareReset : true 인 경우, 최초 연결 후 시리얼포트에 dtr 플래그를 1초간 off 합니다. 그 후 다시 flag on 합니다.</li>
 </ul>
-<p>SerialPort 관련</p>
+<p> SerialPort 관련</p>
 <ul>
-<li>baudRate ~ bufferSize : 시리얼포트 라이브러리 오픈시 필요한 옵션입니다. 자세한 사항은 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://serialport.io/docs/en/api-stream#openoptions">Serialport Docs</a> 를 참고해주세요.  </li>
-<li>flowControl : hardware, software 로 나뉩니다. hardware 선택시 rtscts 플래그 / software 시 xon, xoff 플래그가 on 입니다.</li>
-<li>delimiter | byteDelimiter : 둘중 한 프로퍼티만 적용됩니다. 기기에서 전달받는 데이터의 파서를 선택합니다.<br>delimiter 인 경우 결과값을 string 으로, byteDelimiter 의 경우 byteArray(ex. [255, 83, 13, 10]) 로 전달받습니다.<br>byteDelimiter 는 해당 delimiter 를 포함한 결과값을 받게 됩니다.</li>
-</ul>
-</li>
+<li>baudRate ~ bufferSize : 시리얼포트 라이브러리 오픈시 필요한 옵션입니다. 자세한 사항은 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://serialport.io/docs/en/api-stream#openoptions">Serialport Docs</a> 를 참고해주세요.  </li>
+<li>flowControl : hardware, software 로 나뉩니다. hardware 선택시 rtscts 플래그 &#x2F; software 시 xon, xoff 플래그가 on 입니다.</li>
+<li>delimiter | byteDelimiter : 둘중 한 프로퍼티만 적용됩니다. 기기에서 전달받는 데이터의 파서를 선택합니다.<br> delimiter 인 경우 결과값을 string 으로, byteDelimiter 의 경우 byteArray(ex. [255, 83, 13, 10]) 로 전달받습니다.<br> byteDelimiter 는 해당 delimiter 를 포함한 결과값을 받게 됩니다.</li>
 </ul>
 <h3 id="이미지-삽입"><a href="#이미지-삽입" class="headerlink" title="이미지 삽입"></a>이미지 삽입</h3><p>이미지는 찌그러짐을 방지하기 위해 정사각형의 이미지를 추천드립니다. (100px * 100px)<br>또한 배경색이 투명색한 <code>.png</code> 파일이어야 합니다.<br>용량문제 때문에 너무 큰 이미지는 사용을 자제해 주시고, 적당한 크기의 이미지를 최대한 압축 및 최적화 후 넣어 주시면 됩니다.<br>용량이 너무 크다고 판단되는 경우 임의로 리사이징을 할 수 있습니다.</p>
 <blockquote>
-<p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://tinypng.com/">https://tinypng.com/</a> 사이트 에서 간단하게 무료로 <code>.png</code>파일을 최적화 할 수 있습니다.</p>
+<p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://tinypng.com/">https://tinypng.com/</a> 사이트 에서 간단하게 무료로 <code>.png</code>파일을 최적화 할 수 있습니다.</p>
 </blockquote>
 <h3 id="펌웨어-추가"><a href="#펌웨어-추가" class="headerlink" title="펌웨어 추가"></a>펌웨어 추가</h3><p><code>모듈.json</code> 파일의 firmware 프로퍼티에 작성한 값을 통해 펌웨어를 찾습니다.<br><code>[펌웨어명].hex</code>파일을 <code>app/firmwares/</code> 위치에 넣어 주면 이후에 하드웨어 프로그램에서 자동적으로 해당 펌웨어를 업로드 합니다.<br>현재 펌웨어는 업로드는 아두이노 계열인 <code>Uno</code>와 <code>Nano</code> 보드만 지원하고 있습니다. <code>Nano</code> 보드에 펌웨어를 올리기 위해선 <code>firmwareBaudRate</code> 속성의 값을 <code>57600</code>으로 설정해야 정상적으로 업로드가 가능합니다.</p>
 <h3 id="드라이버-추가"><a href="#드라이버-추가" class="headerlink" title="드라이버 추가"></a>드라이버 추가</h3><p>드라이버는 기본적으로 운영체제 별로 따로 설정하도록 되어 있으며, 해당 운영체제에 맞는 드라이버가 없는경우 드라이버 설치 버튼이 표시되지 않습니다. 드라이버 옵션에 작성한 경로에 맞추어 <code>app/drivers/</code>폴더에 드라이버를 넣어 주면 됩니다.</p>
 <h3 id="커스텀-버튼-추가"><a href="#커스텀-버튼-추가" class="headerlink" title="커스텀 버튼 추가"></a>커스텀 버튼 추가</h3><p>하드웨어 프로그램과 하드웨어 기기가 연결되었을 때, 사용자가 클릭 할 수 있는 ‘커스텀 버튼’을 제공할 수 있습니다.<br>커스텀 버튼을 제공하기 위해선, <code>app/modules/모듈.json</code>에서 <code>customButton</code> 속성을 정의해야 합니다.</p>
 <p>버튼은 여러개 있을 수 있으므로 <code>customButton</code>속성은 각 버튼에 대한 내용이 정의된 객체를 배열로 가집니다. 버튼에 대한 객체는 각 버튼을 구분하기 위한 <code>key</code> 속성과 버튼에 표시될 텍스트인 <code>translate</code>로 구성되어 있습니다.</p>
-<p>예) app/modules/모듈.json</p>
+<p>예) app&#x2F;modules&#x2F;모듈.json</p>
 <figure class="highlight typescript"><table><tr><td class="code"><pre><span class="line">&#123;</span><br><span class="line">...</span><br><span class="line">  <span class="string">&quot;customButton&quot;</span>: [</span><br><span class="line">    &#123;</span><br><span class="line">      <span class="string">&quot;key&quot;</span>: <span class="string">&quot;case1&quot;</span>,</span><br><span class="line">      <span class="comment">// 버튼에 출력될 텍스트를 언어별로 정의</span></span><br><span class="line">      <span class="string">&quot;translate&quot;</span>: &#123;</span><br><span class="line">        <span class="string">&quot;en&quot;</span>: <span class="string">&quot;button1&quot;</span>,</span><br><span class="line">        <span class="string">&quot;ko&quot;</span>: <span class="string">&quot;버튼1&quot;</span>,</span><br><span class="line">        <span class="string">&quot;jp&quot;</span>: <span class="string">&quot;ボタン1&quot;</span></span><br><span class="line">      &#125;,</span><br><span class="line">    &#125;,</span><br><span class="line">    &#123;</span><br><span class="line">      <span class="string">&quot;key&quot;</span>: <span class="string">&quot;case2&quot;</span>,</span><br><span class="line">      <span class="comment">// 아래와 같이 단일 string으로도 정의 가능</span></span><br><span class="line">      <span class="string">&quot;translate&quot;</span> : <span class="string">&quot;버튼2&quot;</span>,</span><br><span class="line">    &#125;</span><br><span class="line">  ]</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
 
 
 <p>다음으로 <code>app/modules/모듈.js</code> 에서 커스텀 버튼을 사용자에게 보여줄지 여부를 boolean으로 return하는 <code>canShowCustomButton()</code> 함수를 구현합니다.</p>
 <p>마지막으로, 버튼 클릭시 실제 동작로직이 정의된 <code>customButtonClicked(key)</code> 함수를 구현합니다. <code>customButtonClicked(key)</code> 함수는, <code>app/modules/모듈.json</code>의 <code>key</code>속성값을 인자로 받아옵니다. 버튼이 여러개 있다면, <code>key</code>를 통해 버튼별 로직을 분기하여 구현하시는 것을 추천드립니다. </p>
-<p>예) app/modules/모듈.js</p>
+<p>예) app&#x2F;modules&#x2F;모듈.js</p>
 <figure class="highlight typescript"><table><tr><td class="code"><pre><span class="line"><span class="comment">// 커스텀 버튼을 사용자에게 보여줄지 여부</span></span><br><span class="line"><span class="title function_">canShowCustomButton</span>(<span class="params"></span>) &#123;</span><br><span class="line">  <span class="keyword">return</span> <span class="literal">true</span>;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="comment">// 커스텀 버튼 클릭시 동작할 로직</span></span><br><span class="line"><span class="title function_">customButtonClicked</span>(<span class="params">key</span>) &#123;</span><br><span class="line">  <span class="keyword">switch</span> (key) &#123;</span><br><span class="line">    <span class="keyword">case</span> <span class="string">&quot;case1&quot;</span>:</span><br><span class="line">      <span class="comment">//버튼 1 로직</span></span><br><span class="line">      <span class="keyword">break</span>;</span><br><span class="line">    <span class="keyword">case</span> <span class="string">&quot;case2&quot;</span>:</span><br><span class="line">      <span class="comment">//버튼 2 로직</span></span><br><span class="line">      <span class="keyword">break</span>;</span><br><span class="line">    <span class="attr">default</span>:</span><br><span class="line">      <span class="variable language_">console</span>.<span class="title function_">log</span>(key);</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
 
@@ -551,8 +549,8 @@
     
     <div class="footer">
       Caught a mistake or want to contribute to the documentation?
-      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/guide/entry-hw/2016-05-03-add_module.md" target="_blank"> -->
-      <a href="https://github.com/entrylabs/docs/blob/master/source/guide/entry-hw/2016-05-03-add_module.md" target="_blank" itemprop="url" rel="external nofollow noopener noreferrer">
+      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/guide/entry-hw/2016-05-03-add_module.md" rel="external nofollow noreferrer" target="_blank"> -->
+      <a href="https://github.com/entrylabs/docs/blob/master/source/guide/entry-hw/2016-05-03-add_module.md" rel="external nofollow noreferrer" target="_blank" itemprop="url">
         Edit this page on Github!
       </a>
     </div>
@@ -568,7 +566,7 @@
         <script src="/js/common.js"></script>
 
         <!-- at the end of the HEAD -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
         <style>
             :root {
                 --docsearch-primary-color: #42b983;

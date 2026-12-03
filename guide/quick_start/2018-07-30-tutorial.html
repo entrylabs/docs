@@ -6,9 +6,9 @@
         <meta charset="utf-8">
         <meta name="description" content="Entry Docs - 엔트리 개발 가이드&위키">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd">
+        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd" />
 
-        <link rel="canonical" href="https://docs.playentry.org/guide/quick_start/2018-07-30-tutorial.html">
+        <link rel="canonical" href="https://docs.playentry.org/guide/quick_start/2018-07-30-tutorial.html"/>
 
         <meta property="og:type" content="article">
         <meta property="og:title" content="엔트리 하드웨어 개발 튜토리얼 — Entry Docs">
@@ -29,7 +29,7 @@
         <link rel="apple-touch-icon" sizes="144x144" href="/images/icons/apple-icon-144x144.png">
         <link rel="apple-touch-icon" sizes="152x152" href="/images/icons/apple-icon-152x152.png">
         <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-icon-180x180.png">
-        <link rel="icon" type="image/png" sizes="192x192" href="/images/icons/android-icon-192x192.png">
+        <link rel="icon" type="image/png" sizes="192x192"  href="/images/icons/android-icon-192x192.png">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="96x96" href="/images/icons/favicon-96x96.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png">
@@ -40,8 +40,8 @@
         <meta name="msapplication-config" content="browserconfig.xml">
         <link rel="manifest" href="/manifest.json">
 
-        <link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono" rel="stylesheet" type="text/css">
-        <link href="//fonts.googleapis.com/css?family=Dosis:500" rel="stylesheet" type="text/css">
+        <link href='//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono' rel='stylesheet' type='text/css'>
+        <link href='//fonts.googleapis.com/css?family=Dosis:500' rel='stylesheet' type='text/css'>
 
         <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
 
@@ -89,9 +89,9 @@
         }
     }
 </script>
-    <meta name="generator" content="Hexo 5.4.2"></head>
+    <meta name="generator" content="Hexo 8.1.2"></head>
     <body class="docs">
-        <div id="mobile-bar">
+        <div id="mobile-bar" >
             <a class="menu-button"></a>
             <a class="logo" href="/"></a>
         </div>
@@ -113,7 +113,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
   </ul>
@@ -139,7 +139,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
         </ul>
@@ -491,13 +491,13 @@
 <h2 id="블록-개발"><a href="#블록-개발" class="headerlink" title="블록 개발"></a>블록 개발</h2><blockquote>
 <p>연관 페이지: <a href="/guide/entryjs/2016-05-22-add_new_blocks.html">블록 명세 작성</a>, <a href="/guide/entryjs/2018-03-09-translate.html">하드웨어 블록 번역작업</a></p>
 </blockquote>
-<p>이 튜토리얼에서는 ‘Testino’라는 하드웨어의 특정 디지털 포트의 값을 on/off 설정하는 ‘testino_on_digital_value’라는 블록을 개발합니다.</p>
-<p><strong>편리한 개발을 위해 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://code.visualstudio.com/">Visual Studio Code</a> 편집기 사용을 추천합니다.</strong></p>
+<p>이 튜토리얼에서는 ‘Testino’라는 하드웨어의 특정 디지털 포트의 값을 on&#x2F;off 설정하는 ‘testino_on_digital_value’라는 블록을 개발합니다.</p>
+<p><strong>편리한 개발을 위해 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://code.visualstudio.com/">Visual Studio Code</a> 편집기 사용을 추천합니다.</strong></p>
 <h3 id="블록-작성하기"><a href="#블록-작성하기" class="headerlink" title="블록 작성하기"></a>블록 작성하기</h3><blockquote>
 <p>연관 페이지: <a href="/guide/entryjs/2016-07-08-add_new_blocks4.html#%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EC%97%B0%EA%B2%B0%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EC%97%90-%EA%B0%92-%EC%9D%BD%EA%B3%A0-%EC%93%B0%EA%B8%B0">하드웨어 블록 만들기 - 값 읽고 쓰기</a></p>
 <p>Entry.hw.sendQueue: 하드웨어에 보낼 값<br>Entry.hw.portData: 하드웨어에서 보낸 값<br>Entry.hw.update(): 하드웨어로 데이터를 바로 보냄</p>
 </blockquote>
-<p>하드웨어를 사용하는 블록은 [entryjs 경로]/src/playground/blocks/hardware/ 디렉터리에 block_하드웨어명.js 파일로 작성해야 합니다. 여기에서는 block_testino.js 파일에 작성합니다.</p>
+<p>하드웨어를 사용하는 블록은 [entryjs 경로]&#x2F;src&#x2F;playground&#x2F;blocks&#x2F;hardware&#x2F; 디렉터리에 block_하드웨어명.js 파일로 작성해야 합니다. 여기에서는 block_testino.js 파일에 작성합니다.</p>
 <hr>
 <h4 id="기본-명세"><a href="#기본-명세" class="headerlink" title="기본 명세"></a>기본 명세</h4><p>블록 모듈파일은 기본적인 프로퍼티와 메소드명을 준수하여 개발하셔야 합니다.<br>엔트리는 정해진 프로퍼티를 읽어와 로직을 수행합니다.<br>기본적인 프로퍼티는 아래와 같습니다.<br>id 프로퍼티의 경우, 엔트리에서 하드웨어 고유번호를 발급받아야 하지만 여기서는 테스트용으로 더미 ID 를 사용하였습니다.</p>
 <p>blockMenuBlocks 프로퍼티에 대한 자세한 설명은 <a href="/guide/entryjs/2016-05-26-add_new_blocks2.html">블록 사용 등록</a> 을 참고해주세요.</p>
@@ -512,7 +512,7 @@
 <p>연관 페이지: <a href="/guide/entryjs/2018-03-09-translate.html">하드웨어 블록 번역작업</a></p>
 </blockquote>
 <p>블록이 다국어를 지원하도록 <code>setLanguage</code> 함수를 작성해야 합니다. 한국어(ko)와 영어(en)는 반드시 작성해야 합니다. 블록에 표시될 문구를 언어별로 작성합니다.</p>
-<p>파라미터값을 문구에 넣으려면 <code>%1</code>, <code>%2</code>와 같은 값을 사용합니다. 파라미터값이 다국어를 지원하게 하려면 <code>template:&#123;&#125;</code>과 동일한 수준의 <code>Blocks:&#123;&#125;</code> 안에 파라미터값과 해당하는 문구를 작성합니다. 여기에서는 파라미터값으로 숫자만 사용하기 때문에 <code>Blocks:&#123;&#125;</code>는 작성하지 않았습니다.</p>
+<p>파라미터값을 문구에 넣으려면 <code>%1</code>, <code>%2</code>와 같은 값을 사용합니다. 파라미터값이 다국어를 지원하게 하려면 <code>template:{}</code>과 동일한 수준의 <code>Blocks:{}</code> 안에 파라미터값과 해당하는 문구를 작성합니다. 여기에서는 파라미터값으로 숫자만 사용하기 때문에 <code>Blocks:{}</code>는 작성하지 않았습니다.</p>
 <figure class="highlight javascript"><table><tr><td class="code"><pre><span class="line"><span class="keyword">class</span> <span class="title class_">Testino</span> &#123;</span><br><span class="line">    <span class="title function_">constructor</span>(<span class="params"></span>) &#123; <span class="comment">/* ... */</span>&#125;</span><br><span class="line">    <span class="title function_">setZero</span>(<span class="params"></span>) &#123; <span class="comment">/* ... */</span> &#125;</span><br><span class="line">    <span class="title function_">setLanguage</span>(<span class="params"></span>) &#123;</span><br><span class="line">        <span class="keyword">return</span> &#123;</span><br><span class="line">            <span class="attr">ko</span>: &#123;</span><br><span class="line">                <span class="attr">template</span>: &#123;</span><br><span class="line">                    <span class="attr">testino_on_digital_value</span>: <span class="string">&#x27;디지털 핀 %1 번을 켜기 %2&#x27;</span>,</span><br><span class="line">                    <span class="attr">testino_off_digital_value</span>: <span class="string">&#x27;디지털 핀 %1 번을 끄기 %2&#x27;</span>,</span><br><span class="line">                &#125;,</span><br><span class="line">            &#125;,</span><br><span class="line">            <span class="attr">en</span>: &#123;</span><br><span class="line">                <span class="attr">template</span>: &#123;</span><br><span class="line">                    <span class="attr">testino_on_digital_value</span>: <span class="string">&#x27;turn on digital pin %1 %2&#x27;</span>,</span><br><span class="line">                    <span class="attr">testino_off_digital_value</span>: <span class="string">&#x27;turn off digital pin %1 %2&#x27;</span>,</span><br><span class="line">                &#125;,</span><br><span class="line">            &#125;,</span><br><span class="line">        &#125;;</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
 <hr>
@@ -520,12 +520,12 @@
 <p>연관 페이지: <a href="/guide/entryjs/2016-05-22-add_new_blocks.html">블록 명세 작성</a>, <a href="/guide/entryjs/2016-05-26-add_new_blocks3.html">블록 모양별 개발 방법</a></p>
 </blockquote>
 <p>실제 블록을 작성하는 부분입니다. <code>getBlocks</code> 함수를 템플릿에 맞춰 작성합니다.</p>
-<p>여기에서는 가장 기초적인 부분만을 설명하므로 실제 개발 시에는 기존에 개발된 블록 코드를 참고하시는 것이 좋습니다. arduino_ext, EV3 등 블록 관련 기존 코드는 [entryjs 경로]/src/playground/blocks 디렉터리에 있습니다.</p>
+<p>여기에서는 가장 기초적인 부분만을 설명하므로 실제 개발 시에는 기존에 개발된 블록 코드를 참고하시는 것이 좋습니다. arduino_ext, EV3 등 블록 관련 기존 코드는 [entryjs 경로]&#x2F;src&#x2F;playground&#x2F;blocks 디렉터리에 있습니다.</p>
 <ul>
 <li><code>isNotFor</code> 속성은 해당 하드웨어가 연결된 경우에만 블록을 표시한다는 의미입니다. <code>isNotFor</code> 속성값은 기본 명세의 <code>name</code> 속성값과 같아야 합니다. 이 값이 다르면 코드가 승인되지 않습니다.</li>
 <li><code>color</code> 속성값은 하드웨어 블록의 경우 <code>EntryStatic.colorSet.block.default.HARDWARE</code>만을 사용해야 합니다. 다른 색상을 사용하면 규정상 승인되지 않습니다.</li>
 <li><code>skeleton</code> 속성값은 블록 모양을 나타냅니다. 사용할 수 있는 값은 <a href="/guide/entryjs/2016-05-22-add_new_blocks.html">블록 명세 작성</a>을 참고하세요.</li>
-<li><code>func</code>의 <code>async</code>/<code>await</code> 키워드 관련 자세한 설명은 <a href="/guide/entryjs/2016-05-26-add_new_blocks3.html">블록 모양별 개발 방법</a>을 참고하세요.</li>
+<li><code>func</code>의 <code>async</code>&#x2F;<code>await</code> 키워드 관련 자세한 설명은 <a href="/guide/entryjs/2016-05-26-add_new_blocks3.html">블록 모양별 개발 방법</a>을 참고하세요.</li>
 </ul>
 <figure class="highlight javascript"><table><tr><td class="code"><pre><span class="line"><span class="keyword">class</span> <span class="title class_">Testino</span> &#123;</span><br><span class="line">    <span class="title function_">constructor</span>(<span class="params"></span>) &#123; <span class="comment">/* ... */</span>&#125;</span><br><span class="line">    <span class="title function_">setZero</span>(<span class="params"></span>) &#123; <span class="comment">/* ... */</span> &#125;</span><br><span class="line">    <span class="title function_">setLanguage</span>(<span class="params"></span>) &#123; <span class="comment">/* ... */</span> &#125;</span><br><span class="line">    <span class="title function_">getBlocks</span>(<span class="params"></span>) &#123;</span><br><span class="line">        <span class="keyword">return</span> &#123;</span><br><span class="line">            <span class="attr">testino_on_digital_value</span>: &#123;</span><br><span class="line">                <span class="attr">color</span>: <span class="title class_">EntryStatic</span>.<span class="property">colorSet</span>.<span class="property">block</span>.<span class="property">default</span>.<span class="property">HARDWARE</span>,</span><br><span class="line">                <span class="attr">outerLine</span>: <span class="title class_">EntryStatic</span>.<span class="property">colorSet</span>.<span class="property">block</span>.<span class="property">darken</span>.<span class="property">HARDWARE</span>,</span><br><span class="line">                <span class="attr">fontColor</span>: <span class="string">&#x27;#ffffff&#x27;</span>,</span><br><span class="line">                <span class="attr">skeleton</span>: <span class="string">&#x27;basic&#x27;</span>, <span class="comment">// 블록 모양 템플릿. 자세한 목록은 docs 를 참고해주세요</span></span><br><span class="line">                <span class="attr">statements</span>: [],</span><br><span class="line">                <span class="attr">params</span>: [</span><br><span class="line">                    <span class="comment">//입력될 파라미터들의 속성을 정의</span></span><br><span class="line">                    &#123;</span><br><span class="line">                        <span class="attr">type</span>: <span class="string">&#x27;Block&#x27;</span>,</span><br><span class="line">                        <span class="attr">accept</span>: <span class="string">&#x27;string&#x27;</span>, <span class="comment">//숫자만 들어가도 string 입니다. 엔트리엔 이를 구분하지 않습니다.</span></span><br><span class="line">                    &#125;,</span><br><span class="line">                    <span class="comment">// basic skeleton 의 마지막엔 인디케이터를 추가해주셔야 합니다.</span></span><br><span class="line">                    &#123; <span class="attr">type</span>: <span class="string">&#x27;Indicator&#x27;</span>, <span class="attr">img</span>: <span class="string">&#x27;block_icon/hardware_icon.svg&#x27;</span>, <span class="attr">size</span>: <span class="number">12</span> &#125;,</span><br><span class="line">                ],</span><br><span class="line">                <span class="attr">def</span>: &#123;</span><br><span class="line">                    <span class="attr">params</span>: [</span><br><span class="line">                        <span class="comment">//파라미터에 들어갈 기본 값.</span></span><br><span class="line">                        &#123;</span><br><span class="line">                            <span class="attr">type</span>: <span class="string">&#x27;number&#x27;</span>,</span><br><span class="line">                            <span class="attr">params</span>: [<span class="number">2</span>],</span><br><span class="line">                        &#125;,</span><br><span class="line">                    ],</span><br><span class="line">                    <span class="attr">type</span>: <span class="string">&#x27;testino_on_digital_value&#x27;</span>, <span class="comment">// 블록 상속과 관련된 값입니다. 블록명과 동일하게 해주면 됩니다.</span></span><br><span class="line">                &#125;,</span><br><span class="line">                <span class="attr">paramsKeyMap</span>: &#123;</span><br><span class="line">                    <span class="comment">// 실제 블록의 로직인 func 에서 해당 인덱스의 파라미터를 가져올때 쓸 key 값</span></span><br><span class="line">                    <span class="attr">PORT</span>: <span class="number">0</span>,</span><br><span class="line">                &#125;,</span><br><span class="line">                <span class="attr">events</span>: &#123;&#125;,</span><br><span class="line">                <span class="attr">class</span>: <span class="string">&#x27;TestinoBlock&#x27;</span>, <span class="comment">// 블록을 묶어서 보여줄 단위값. 이 값이 바뀌면 사이에 가로줄이 생깁니다.</span></span><br><span class="line">                <span class="attr">isNotFor</span>: [<span class="string">&#x27;Testino&#x27;</span>], <span class="comment">// 하드웨어가 연결되었을 경우만 블록을 보여주겠다는 판단값입니다. name 과 동일해야 합니다.</span></span><br><span class="line">                <span class="attr">func</span>: <span class="function">(<span class="params">sprite, script</span>) =&gt;</span> &#123;</span><br><span class="line">                    <span class="comment">// paramsKeyMap 에서 PORT 는 파라미터의 0번 인덱스 값이었습니다.</span></span><br><span class="line">                    <span class="keyword">const</span> portNumber = script.<span class="title function_">getNumberValue</span>(<span class="string">&#x27;PORT&#x27;</span>);</span><br><span class="line">                    <span class="title class_">Entry</span>.<span class="property">hw</span>.<span class="property">sendQueue</span>[portNumber] = <span class="number">1</span>;</span><br><span class="line">                    <span class="comment">// 값을 반환해야하는 경우는 return 할 수 있습니다.</span></span><br><span class="line">                &#125;,</span><br><span class="line">                <span class="attr">syntax</span>: &#123;</span><br><span class="line">                    <span class="comment">// 파이썬 문법 변환에 사용되고 있습니다.</span></span><br><span class="line">                    <span class="attr">js</span>: [],</span><br><span class="line">                    <span class="attr">py</span>: [</span><br><span class="line">                        &#123;</span><br><span class="line">                            <span class="attr">syntax</span>: <span class="string">&#x27;Testino.turnOnDigitalPort(%1)&#x27;</span>,</span><br><span class="line">                            <span class="attr">blockType</span>: <span class="string">&#x27;param&#x27;</span>,</span><br><span class="line">                            <span class="attr">textParams</span>: [</span><br><span class="line">                                &#123;</span><br><span class="line">                                    <span class="attr">type</span>: <span class="string">&#x27;Block&#x27;</span>,</span><br><span class="line">                                    <span class="attr">accept</span>: <span class="string">&#x27;string&#x27;</span>,</span><br><span class="line">                                &#125;,</span><br><span class="line">                            ],</span><br><span class="line">                        &#125;,</span><br><span class="line">                    ],</span><br><span class="line">                &#125;,</span><br><span class="line">            &#125;,</span><br><span class="line">            <span class="attr">testino_off_digital_value</span>: &#123;</span><br><span class="line">                <span class="attr">color</span>: <span class="title class_">EntryStatic</span>.<span class="property">colorSet</span>.<span class="property">block</span>.<span class="property">default</span>.<span class="property">HARDWARE</span>,</span><br><span class="line">                <span class="attr">outerLine</span>: <span class="title class_">EntryStatic</span>.<span class="property">colorSet</span>.<span class="property">block</span>.<span class="property">darken</span>.<span class="property">HARDWARE</span>,</span><br><span class="line">                <span class="attr">fontColor</span>: <span class="string">&#x27;#ffffff&#x27;</span>,</span><br><span class="line">                <span class="attr">skeleton</span>: <span class="string">&#x27;basic&#x27;</span>,</span><br><span class="line">                <span class="attr">statements</span>: [],</span><br><span class="line">                <span class="attr">params</span>: [</span><br><span class="line">                    &#123;</span><br><span class="line">                        <span class="attr">type</span>: <span class="string">&#x27;Block&#x27;</span>,</span><br><span class="line">                        <span class="attr">accept</span>: <span class="string">&#x27;string&#x27;</span>,</span><br><span class="line">                    &#125;,</span><br><span class="line">                    &#123; <span class="attr">type</span>: <span class="string">&#x27;Indicator&#x27;</span>, <span class="attr">img</span>: <span class="string">&#x27;block_icon/hardware_icon.svg&#x27;</span>, <span class="attr">size</span>: <span class="number">12</span> &#125;,</span><br><span class="line">                ],</span><br><span class="line">                <span class="attr">def</span>: &#123;</span><br><span class="line">                    <span class="attr">params</span>: [</span><br><span class="line">                        &#123;</span><br><span class="line">                            <span class="attr">type</span>: <span class="string">&#x27;number&#x27;</span>,</span><br><span class="line">                            <span class="attr">params</span>: [<span class="number">2</span>],</span><br><span class="line">                        &#125;,</span><br><span class="line">                    ],</span><br><span class="line">                    <span class="attr">type</span>: <span class="string">&#x27;testino_off_digital_value&#x27;</span>,</span><br><span class="line">                &#125;,</span><br><span class="line">                <span class="attr">paramsKeyMap</span>: &#123;</span><br><span class="line">                    <span class="attr">PORT</span>: <span class="number">0</span>,</span><br><span class="line">                &#125;,</span><br><span class="line">                <span class="attr">events</span>: &#123;&#125;,</span><br><span class="line">                <span class="attr">class</span>: <span class="string">&#x27;TestinoBlock&#x27;</span>,</span><br><span class="line">                <span class="attr">isNotFor</span>: [<span class="string">&#x27;Testino&#x27;</span>],</span><br><span class="line">                <span class="attr">func</span>: <span class="function">(<span class="params">sprite, script</span>) =&gt;</span> &#123;</span><br><span class="line">                    <span class="keyword">const</span> portNumber = script.<span class="title function_">getNumberValue</span>(<span class="string">&#x27;PORT&#x27;</span>);</span><br><span class="line">                    <span class="title class_">Entry</span>.<span class="property">hw</span>.<span class="property">sendQueue</span>[portNumber] = <span class="number">0</span>;</span><br><span class="line">                &#125;,</span><br><span class="line">                <span class="attr">syntax</span>: &#123;</span><br><span class="line">                    <span class="attr">js</span>: [],</span><br><span class="line">                    <span class="attr">py</span>: [</span><br><span class="line">                        &#123;</span><br><span class="line">                            <span class="attr">syntax</span>: <span class="string">&#x27;Testino.turnOffDigitalPort(%1)&#x27;</span>,</span><br><span class="line">                            <span class="attr">blockType</span>: <span class="string">&#x27;param&#x27;</span>,</span><br><span class="line">                            <span class="attr">textParams</span>: [</span><br><span class="line">                                &#123;</span><br><span class="line">                                    <span class="attr">type</span>: <span class="string">&#x27;Block&#x27;</span>,</span><br><span class="line">                                    <span class="attr">accept</span>: <span class="string">&#x27;string&#x27;</span>,</span><br><span class="line">                                &#125;,</span><br><span class="line">                            ],</span><br><span class="line">                        &#125;,</span><br><span class="line">                    ],</span><br><span class="line">                &#125;,</span><br><span class="line">            &#125;,</span><br><span class="line">        &#125;;</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 
@@ -545,7 +545,7 @@
 <h3 id="하드웨어-모듈-구성"><a href="#하드웨어-모듈-구성" class="headerlink" title="하드웨어 모듈 구성"></a>하드웨어 모듈 구성</h3><blockquote>
 <p>연관 페이지: <a href="/guide/entry-hw/2016-05-03-add_module.html">하드웨어 모듈 추가하기</a></p>
 </blockquote>
-<p>하드웨어 모듈에는 파일이 세 개 필요합니다. 세 파일은 모두 이름이 같아야 합니다. 여기에서는 testino라고 하겠습니다. 다음과 같은 세 파일을 [entry-hw 경로]/app/modules 디렉터리에 작성합니다.</p>
+<p>하드웨어 모듈에는 파일이 세 개 필요합니다. 세 파일은 모두 이름이 같아야 합니다. 여기에서는 testino라고 하겠습니다. 다음과 같은 세 파일을 [entry-hw 경로]&#x2F;app&#x2F;modules 디렉터리에 작성합니다.</p>
 <ul>
 <li>testino.js: 실제 동작 로직이 들어있는 파일</li>
 <li>testino.json: 하드웨어 동작 방식과 이름 등의 명세 파일</li>
@@ -596,15 +596,13 @@
 <li>entryjs &gt; <a href="/files/block_testino.js">block_testino.js</a></li>
 <li>entry-hw &gt; <a href="/files/testino_module.zip">testino.js, testino.json, testino.png</a></li>
 </ul>
-<h2 id="코드-기록하기"><a href="#코드-기록하기" class="headerlink" title="코드 기록하기"></a>코드 기록하기</h2><p>작업이 완료되면 해당 작업을 Git에 기록(commit)하고, 기록한 작업을 원격 저장소에 업로드(push)합니다.<br>Git 사용에 익숙한 사용자는 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://www.sourcetreeapp.com/">Sourcetree</a>나 IDE의 버전 관리 기능을 활용할 수 있습니다.<br>익숙하지 않은 경우 다음 명령어를 실행하면 코드를 자신의 컴퓨터에 기록하고 자신의 원격 저장소에 업로드할 수 있습니다.</p>
+<h2 id="코드-기록하기"><a href="#코드-기록하기" class="headerlink" title="코드 기록하기"></a>코드 기록하기</h2><p>작업이 완료되면 해당 작업을 Git에 기록(commit)하고, 기록한 작업을 원격 저장소에 업로드(push)합니다.<br>Git 사용에 익숙한 사용자는 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://www.sourcetreeapp.com/">Sourcetree</a>나 IDE의 버전 관리 기능을 활용할 수 있습니다.<br>익숙하지 않은 경우 다음 명령어를 실행하면 코드를 자신의 컴퓨터에 기록하고 자신의 원격 저장소에 업로드할 수 있습니다.</p>
 <ul>
 <li><p>entryjs 디렉터리에서 다음 명령어 실행</p>
   <figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">git pull</span><br><span class="line">git add src/playground/blocks/hardware/block_[하드웨어명].js</span><br><span class="line"><span class="comment"># 최초 커밋시에는 imageName 에 작성한 이미지 포함</span></span><br><span class="line"><span class="comment"># git add images/hardware/[imageName].png</span></span><br><span class="line">git commit -m <span class="string">&quot;[커밋 메시지]&quot;</span></span><br><span class="line">git push</span><br></pre></td></tr></table></figure>
 </li>
 <li><p>entry-hw 디렉터리에서 다음 명령어 실행</p>
-  <figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">git pull</span><br><span class="line">git add app/modules/[하드웨어명].js</span><br><span class="line">git add app/modules/[하드웨어명].json</span><br><span class="line">git add app/modules/[하드웨어명].png</span><br><span class="line">git commit -m <span class="string">&quot;[커밋 메시지]&quot;</span></span><br><span class="line">git push</span><br></pre></td></tr></table></figure>
-
-</li>
+  <figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">git pull</span><br><span class="line">git add app/modules/[하드웨어명].js</span><br><span class="line">git add app/modules/[하드웨어명].json</span><br><span class="line">git add app/modules/[하드웨어명].png</span><br><span class="line">git commit -m <span class="string">&quot;[커밋 메시지]&quot;</span></span><br><span class="line">git push</span><br></pre></td></tr></table></figure></li>
 </ul>
 <h2 id="반영하기"><a href="#반영하기" class="headerlink" title="반영하기"></a>반영하기</h2><p>이 튜토리얼에서 작성한 코드는 실제로 반영하지 않으므로 이 페이지에서는 반영 방법을 설명하지 않습니다.<br>반영 방법은 <a href="/guide/basic/pull_request.html">반영하기</a>를 참고하세요.</p>
 
@@ -618,8 +616,8 @@
     
     <div class="footer">
       Caught a mistake or want to contribute to the documentation?
-      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/guide/quick_start/2018-07-30-tutorial.md" target="_blank"> -->
-      <a href="https://github.com/entrylabs/docs/blob/master/source/guide/quick_start/2018-07-30-tutorial.md" target="_blank" itemprop="url" rel="external nofollow noopener noreferrer">
+      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/guide/quick_start/2018-07-30-tutorial.md" rel="external nofollow noreferrer" target="_blank"> -->
+      <a href="https://github.com/entrylabs/docs/blob/master/source/guide/quick_start/2018-07-30-tutorial.md" rel="external nofollow noreferrer" target="_blank" itemprop="url">
         Edit this page on Github!
       </a>
     </div>
@@ -635,7 +633,7 @@
         <script src="/js/common.js"></script>
 
         <!-- at the end of the HEAD -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
         <style>
             :root {
                 --docsearch-primary-color: #42b983;

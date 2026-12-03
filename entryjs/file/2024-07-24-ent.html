@@ -6,9 +6,9 @@
         <meta charset="utf-8">
         <meta name="description" content="Entry Docs - 엔트리 개발 가이드&위키">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd">
+        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd" />
 
-        <link rel="canonical" href="https://docs.playentry.org/entryjs/file/2024-07-24-ent.html">
+        <link rel="canonical" href="https://docs.playentry.org/entryjs/file/2024-07-24-ent.html"/>
 
         <meta property="og:type" content="article">
         <meta property="og:title" content="ENT파일 관리 — Entry Docs">
@@ -29,7 +29,7 @@
         <link rel="apple-touch-icon" sizes="144x144" href="/images/icons/apple-icon-144x144.png">
         <link rel="apple-touch-icon" sizes="152x152" href="/images/icons/apple-icon-152x152.png">
         <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-icon-180x180.png">
-        <link rel="icon" type="image/png" sizes="192x192" href="/images/icons/android-icon-192x192.png">
+        <link rel="icon" type="image/png" sizes="192x192"  href="/images/icons/android-icon-192x192.png">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="96x96" href="/images/icons/favicon-96x96.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png">
@@ -40,8 +40,8 @@
         <meta name="msapplication-config" content="browserconfig.xml">
         <link rel="manifest" href="/manifest.json">
 
-        <link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono" rel="stylesheet" type="text/css">
-        <link href="//fonts.googleapis.com/css?family=Dosis:500" rel="stylesheet" type="text/css">
+        <link href='//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono' rel='stylesheet' type='text/css'>
+        <link href='//fonts.googleapis.com/css?family=Dosis:500' rel='stylesheet' type='text/css'>
 
         <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
 
@@ -89,9 +89,9 @@
         }
     }
 </script>
-    <meta name="generator" content="Hexo 5.4.2"></head>
+    <meta name="generator" content="Hexo 8.1.2"></head>
     <body class="docs">
-        <div id="mobile-bar">
+        <div id="mobile-bar" >
             <a class="menu-button"></a>
             <a class="logo" href="/"></a>
         </div>
@@ -113,7 +113,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
   </ul>
@@ -139,7 +139,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
         </ul>
@@ -231,7 +231,7 @@
                     
                 
                 <li>
-                    <a href="/entryjs/api/2024-02-29-data.html" class="sidebar-link" itemprop="url">Entry Event 사용법</a>
+                    <a href="/entryjs/api/2024-02-29-api.html" class="sidebar-link" itemprop="url">핵심 API</a>
                 </li>
             
                 
@@ -239,7 +239,7 @@
                     
                 
                 <li>
-                    <a href="/entryjs/api/2024-02-29-api.html" class="sidebar-link" itemprop="url">핵심 API</a>
+                    <a href="/entryjs/api/2024-02-29-data.html" class="sidebar-link" itemprop="url">Entry Event 사용법</a>
                 </li>
             
                 
@@ -429,7 +429,7 @@
 <h3 id="프로젝트-에셋"><a href="#프로젝트-에셋" class="headerlink" title="프로젝트 에셋"></a>프로젝트 에셋</h3><p>프로젝트 JSON에 에셋의 경로가 포함되어 있으며, 해당 경로의 에셋들을 모아 압축 파일로 만들게 됩니다.</p>
 <h2 id="ent"><a href="#ent" class="headerlink" title=".ent"></a>.ent</h2><p>현재 <code>.ent</code>파일은 <code>tar</code>를 사용하여 압축을 진행하여 만들고 있으며 <code>memLevel</code>은 6을 사용하고 있습니다.</p>
 <blockquote>
-<p>엔트리에서는 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://www.npmjs.com/package/tar">tar</a> 패키지를 사용하고 있습니다.</p>
+<p>엔트리에서는 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://www.npmjs.com/package/tar">tar</a> 패키지를 사용하고 있습니다.</p>
 </blockquote>
 <h3 id="파일의-구조"><a href="#파일의-구조" class="headerlink" title="파일의 구조"></a>파일의 구조</h3><figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line"><span class="keyword">project</span>.ent</span><br><span class="line">│</span><br><span class="line">└── temp                    <span class="comment"># 프로젝트에 사용된 모든 에셋 파일들이 포함된 디렉토리</span></span><br><span class="line">    │</span><br><span class="line">    ├── <span class="keyword">project</span>.json        <span class="comment"># 프로젝트의 전체 데이터를 포함하는 JSON 파일</span></span><br><span class="line">    │</span><br><span class="line">    ├── 0a                  <span class="comment"># assets의 폴더</span></span><br><span class="line">    ...                     <span class="comment"># ...</span></span><br><span class="line">    └── fd                  <span class="comment"># assets의 폴더</span></span><br></pre></td></tr></table></figure>
 
@@ -444,7 +444,7 @@
 <figure class="highlight js"><table><tr><td class="code"><pre><span class="line"><span class="keyword">await</span> tar.<span class="title function_">x</span>(&#123;</span><br><span class="line">    <span class="attr">file</span>: target, <span class="comment">/* .ent파일 경로 */</span></span><br><span class="line">    <span class="attr">cwd</span>: destination, <span class="comment">/* 압축해제 경로 */</span></span><br><span class="line">    <span class="attr">filter</span>: <span class="function">(<span class="params">path, entry</span>) =&gt;</span> &#123;</span><br><span class="line">        <span class="keyword">const</span> &#123; type, size &#125; = entry;</span><br><span class="line">        <span class="keyword">return</span> type !== <span class="string">&#x27;SymbolicLink&#x27;</span> &amp;&amp; maxSize &gt; size &amp;&amp; <span class="title function_">checkExtName</span>(entry);</span><br><span class="line">    &#125;,</span><br><span class="line">&#125;)</span><br></pre></td></tr></table></figure>
 
 <h2 id="주의사항"><a href="#주의사항" class="headerlink" title="주의사항"></a>주의사항</h2><p><code>.ent</code>파일로 만드시고 <code>playentry.org</code>사이트에도 동일하게 사용을 하기 원하신다면 폴더 구조를 맞춰 주셔야 합니다.<br>현재 엔트리에서는 기본적으로 <code>assets</code>을 아래과 같은 형식으로 관리하고 있습니다.</p>
-<h3 id="에셋의-파일이름"><a href="#에셋의-파일이름" class="headerlink" title="에셋의 파일이름"></a>에셋의 파일이름</h3><p>모든파일의 이름은 난수값의 이름으로 만들고 있습니다. 이때 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://www.npmjs.com/package/uid">uid</a>와 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://www.npmjs.com/package/puid">puid</a>를 혼합해서 생성하고 있습니다.</p>
+<h3 id="에셋의-파일이름"><a href="#에셋의-파일이름" class="headerlink" title="에셋의 파일이름"></a>에셋의 파일이름</h3><p>모든파일의 이름은 난수값의 이름으로 만들고 있습니다. 이때 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://www.npmjs.com/package/uid">uid</a>와 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://www.npmjs.com/package/puid">puid</a>를 혼합해서 생성하고 있습니다.</p>
 <figure class="highlight js"><table><tr><td class="code"><pre><span class="line"><span class="keyword">const</span> &#123; uid &#125; = <span class="built_in">require</span>(<span class="string">&#x27;uid&#x27;</span>);</span><br><span class="line"><span class="keyword">const</span> <span class="title class_">Puid</span> = <span class="built_in">require</span>(<span class="string">&#x27;puid&#x27;</span>);</span><br><span class="line"><span class="keyword">const</span> puid = <span class="keyword">new</span> <span class="title class_">Puid</span>();</span><br><span class="line"><span class="keyword">const</span> <span class="title function_">createFileId</span> = (<span class="params"></span>) =&gt; <span class="title function_">uid</span>(<span class="number">8</span>) + puid.<span class="title function_">generate</span>();</span><br></pre></td></tr></table></figure>
 
 <p>기본적으로 만들어진 <code>fileId</code>에서 앞의 4자를 이용해서 하위 폴더를 생성하는 방식입니다.<br>만들어진 <code>fileId</code>가 <code>e49448cdlyy4s42e0013f820158i7nqj</code>인 경우<br><code>/e4/94/</code> 으로 앞의 2자 그 뒤의 2자로 폴더를 생성하고 <code>assets</code>을 그 안에 넣습니다.</p>
@@ -479,8 +479,8 @@
     
     <div class="footer">
       Caught a mistake or want to contribute to the documentation?
-      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/entryjs/file/2024-07-24-ent.md" target="_blank"> -->
-      <a href="https://github.com/entrylabs/docs/blob/master/source/entryjs/file/2024-07-24-ent.md" target="_blank" itemprop="url" rel="external nofollow noopener noreferrer">
+      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/entryjs/file/2024-07-24-ent.md" rel="external nofollow noreferrer" target="_blank"> -->
+      <a href="https://github.com/entrylabs/docs/blob/master/source/entryjs/file/2024-07-24-ent.md" rel="external nofollow noreferrer" target="_blank" itemprop="url">
         Edit this page on Github!
       </a>
     </div>
@@ -496,7 +496,7 @@
         <script src="/js/common.js"></script>
 
         <!-- at the end of the HEAD -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
         <style>
             :root {
                 --docsearch-primary-color: #42b983;

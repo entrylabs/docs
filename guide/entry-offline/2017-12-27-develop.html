@@ -6,9 +6,9 @@
         <meta charset="utf-8">
         <meta name="description" content="Entry Docs - 엔트리 개발 가이드&위키">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd">
+        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd" />
 
-        <link rel="canonical" href="https://docs.playentry.org/guide/entry-offline/2017-12-27-develop.html">
+        <link rel="canonical" href="https://docs.playentry.org/guide/entry-offline/2017-12-27-develop.html"/>
 
         <meta property="og:type" content="article">
         <meta property="og:title" content="개발하기 — Entry Docs">
@@ -29,7 +29,7 @@
         <link rel="apple-touch-icon" sizes="144x144" href="/images/icons/apple-icon-144x144.png">
         <link rel="apple-touch-icon" sizes="152x152" href="/images/icons/apple-icon-152x152.png">
         <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-icon-180x180.png">
-        <link rel="icon" type="image/png" sizes="192x192" href="/images/icons/android-icon-192x192.png">
+        <link rel="icon" type="image/png" sizes="192x192"  href="/images/icons/android-icon-192x192.png">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="96x96" href="/images/icons/favicon-96x96.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png">
@@ -40,8 +40,8 @@
         <meta name="msapplication-config" content="browserconfig.xml">
         <link rel="manifest" href="/manifest.json">
 
-        <link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono" rel="stylesheet" type="text/css">
-        <link href="//fonts.googleapis.com/css?family=Dosis:500" rel="stylesheet" type="text/css">
+        <link href='//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono' rel='stylesheet' type='text/css'>
+        <link href='//fonts.googleapis.com/css?family=Dosis:500' rel='stylesheet' type='text/css'>
 
         <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
 
@@ -81,7 +81,7 @@
         "dateModified": "2026-12-03",
         "url": "https://docs.playentry.org/guide/entry-offline/2017-12-27-develop.html",
         "description": "Entry Docs - 엔트리 개발 가이드&위키",
-        "wordCount": "364",
+        "wordCount": "362",
         "publisher": "Entrylabs",
         "mainEntityOfPage": {
             "@type": "WebPage",
@@ -89,9 +89,9 @@
         }
     }
 </script>
-    <meta name="generator" content="Hexo 5.4.2"></head>
+    <meta name="generator" content="Hexo 8.1.2"></head>
     <body class="docs">
-        <div id="mobile-bar">
+        <div id="mobile-bar" >
             <a class="menu-button"></a>
             <a class="logo" href="/"></a>
         </div>
@@ -113,7 +113,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
   </ul>
@@ -139,7 +139,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
         </ul>
@@ -464,21 +464,21 @@
     <h2 id="개발하기"><a href="#개발하기" class="headerlink" title="개발하기"></a>개발하기</h2><p>Electron 는 Node.js 기반이기 때문에, Node.js 에서 사용했던 대부분의 라이브러리를 사용하실 수 있습니다. (메인 프로세스 한정)<br>또한 메인 프로세스, 렌더러 프로세스 각각 웹팩으로 빌드된 결과를 사용하기 때문에, <code>es6</code>, <code>less</code>, <code>sass</code> 등을 상황에 맞춰 빌드할 수 있습니다.</p>
 <h3 id="IPC-통신"><a href="#IPC-통신" class="headerlink" title="IPC 통신"></a>IPC 통신</h3><p>ipc 통신은 일렉트론에서 제공하는 라이브러리로, 메인 프로세스와 렌더러 프로세스간 통신하는 방법중 하나 입니다.<br>Event Emitter 방식을 차용하고 있으며, 앱의 종료나 하드웨어 프로그램의 기동등에 사용되고 있습니다.</p>
 <h3 id="메인-프로세스-개발하기"><a href="#메인-프로세스-개발하기" class="headerlink" title="메인 프로세스 개발하기"></a>메인 프로세스 개발하기</h3><blockquote>
-<p>src/main</p>
+<p>src&#x2F;main</p>
 </blockquote>
 <p>Electron 에서 메인 프로세스는 일종의 back-end 의 기능을 수행하도록 되어 있습니다.<br>소스는 <code>watch</code> 상태인 경우, 소스 수정 후 페이지 새로고침을 하면 수정한 사항이 바로 반영되도록 되어 있습니다.<br>사용자의 눈에 보이지 않는 작업이나 앱의 일반적인 이벤트등을 관리하도록 되어 있습니다.<br>현재 엔트리 오프라인은 메인 프로세스에서 앱의 초기 설정 엔트리 하드웨어 기동과 ipc 통신을 수행하는 기능이 들어 있습니다.</p>
 <h3 id="렌더러-프로세스-개발하기"><a href="#렌더러-프로세스-개발하기" class="headerlink" title="렌더러 프로세스 개발하기"></a>렌더러 프로세스 개발하기</h3><blockquote>
-<p>src/renderer</p>
+<p>src&#x2F;renderer</p>
 </blockquote>
 <p>렌더러 프로세스는 front-end 개발과 동일하다고 생각하면 됩니다.<br>소스는 <code>watch</code> 상태인 경우, 소스 수정 후 페이지 새로고침을 하면 수정한 사항이 바로 반영되도록 되어 있습니다.<br>아래 개발의 핵심이 되는 몇가지 위치를 기술해두었습니다.</p>
 <ul>
 <li><strong>workspace.jsx</strong> : 워크스페이스를 담당하는 리액트 컴포넌트입니다. Entry 의 실질적인 initializing 및 기타 모든 동작이 포함되어 있습니다.</li>
 <li><strong>header.jsx</strong> : 메인 페이지 상단 헤더부분의 소스가 작성되어 있습니다.</li>
 <li><strong>rendererUtils.js</strong> : 렌더러 프로세스 전반적인 위치에서 사용될 수 있는 로직이 기술되어 있습니다.</li>
-<li><strong>ipcRendererHelper.js</strong> : 렌더러 프로세스에서 메인 프로세스로 ipc 이벤트를 보낼때 사용되는 파일입니다.<br>주로 Node.js 에서만 사용되는 라이브러리(fs, path 등)을 사용할 때 호출합니다.  </li>
+<li><strong>ipcRendererHelper.js</strong> : 렌더러 프로세스에서 메인 프로세스로 ipc 이벤트를 보낼때 사용되는 파일입니다.<br>주로 Node.js 에서만 사용되는 라이브러리(fs, path 등)을 사용할 때 호출합니다.</li>
 </ul>
 <h2 id="디버깅-하기"><a href="#디버깅-하기" class="headerlink" title="디버깅 하기"></a>디버깅 하기</h2><p>Electron 디버깅은 크게 메인 프로세스 디버깅과, 렌더러 프로세스 디버깅 이렇게 2 가지로 구분할수 있습니다.</p>
-<h3 id="메인-프로세스-디버깅"><a href="#메인-프로세스-디버깅" class="headerlink" title="메인 프로세스 디버깅"></a>메인 프로세스 디버깅</h3><p>메인 프로세스는 <code>npm run debug || yarn debug</code> 명령으로 실행하면 inspection 모드로 실행됩니다.<br>Node.js 의 인스펙터 관련은 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://nodejs.org/ko/docs/guides/debugging-getting-started/">공식 문서</a> 를 참고해주세요.</p>
+<h3 id="메인-프로세스-디버깅"><a href="#메인-프로세스-디버깅" class="headerlink" title="메인 프로세스 디버깅"></a>메인 프로세스 디버깅</h3><p>메인 프로세스는 <code>npm run debug || yarn debug</code> 명령으로 실행하면 inspection 모드로 실행됩니다.<br>Node.js 의 인스펙터 관련은 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://nodejs.org/ko/docs/guides/debugging-getting-started/">공식 문서</a> 를 참고해주세요.</p>
 <p>렌더러 프로세스의 디버깅 방식과 동일한 방식(Chrome Devtools) 를 활용할 수도 있습니다.</p>
 <ul>
 <li>크로미움 기반 브라우저에서 <code>chrome://inspect</code>를 엽니다.</li>
@@ -502,8 +502,8 @@
     
     <div class="footer">
       Caught a mistake or want to contribute to the documentation?
-      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/guide/entry-offline/2017-12-27-develop.md" target="_blank"> -->
-      <a href="https://github.com/entrylabs/docs/blob/master/source/guide/entry-offline/2017-12-27-develop.md" target="_blank" itemprop="url" rel="external nofollow noopener noreferrer">
+      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/guide/entry-offline/2017-12-27-develop.md" rel="external nofollow noreferrer" target="_blank"> -->
+      <a href="https://github.com/entrylabs/docs/blob/master/source/guide/entry-offline/2017-12-27-develop.md" rel="external nofollow noreferrer" target="_blank" itemprop="url">
         Edit this page on Github!
       </a>
     </div>
@@ -519,7 +519,7 @@
         <script src="/js/common.js"></script>
 
         <!-- at the end of the HEAD -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
         <style>
             :root {
                 --docsearch-primary-color: #42b983;

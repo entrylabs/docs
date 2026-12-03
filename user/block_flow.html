@@ -6,9 +6,9 @@
         <meta charset="utf-8">
         <meta name="description" content="Entry Docs - 엔트리 개발 가이드&위키">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd">
+        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd" />
 
-        <link rel="canonical" href="https://docs.playentry.org/user/block_flow.html">
+        <link rel="canonical" href="https://docs.playentry.org/user/block_flow.html"/>
 
         <meta property="og:type" content="article">
         <meta property="og:title" content="흐름 블록 — Entry Docs">
@@ -29,7 +29,7 @@
         <link rel="apple-touch-icon" sizes="144x144" href="/images/icons/apple-icon-144x144.png">
         <link rel="apple-touch-icon" sizes="152x152" href="/images/icons/apple-icon-152x152.png">
         <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-icon-180x180.png">
-        <link rel="icon" type="image/png" sizes="192x192" href="/images/icons/android-icon-192x192.png">
+        <link rel="icon" type="image/png" sizes="192x192"  href="/images/icons/android-icon-192x192.png">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="96x96" href="/images/icons/favicon-96x96.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png">
@@ -40,8 +40,8 @@
         <meta name="msapplication-config" content="browserconfig.xml">
         <link rel="manifest" href="/manifest.json">
 
-        <link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono" rel="stylesheet" type="text/css">
-        <link href="//fonts.googleapis.com/css?family=Dosis:500" rel="stylesheet" type="text/css">
+        <link href='//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono' rel='stylesheet' type='text/css'>
+        <link href='//fonts.googleapis.com/css?family=Dosis:500' rel='stylesheet' type='text/css'>
 
         <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
 
@@ -89,9 +89,9 @@
         }
     }
 </script>
-    <meta name="generator" content="Hexo 5.4.2"></head>
+    <meta name="generator" content="Hexo 8.1.2"></head>
     <body class="docs">
-        <div id="mobile-bar">
+        <div id="mobile-bar" >
             <a class="menu-button"></a>
             <a class="logo" href="/"></a>
         </div>
@@ -113,7 +113,7 @@
     <a href="/user/" class="nav-link current" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
   </ul>
@@ -139,7 +139,7 @@
     <a href="/user/" class="nav-link current" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
         </ul>
@@ -578,21 +578,21 @@
       <h1>흐름 블록</h1>
     
     <h2 id="1-2-초-기다리기"><a href="#1-2-초-기다리기" class="headerlink" title="1. (2) 초 기다리기"></a>1. <code>(2)</code> 초 기다리기</h2><p><img src="images/block-flow-01.png" alt="block-flow"></p>
-<p>입력한 시간(<img src="images/icon/value.png" alt="value" style="zoom:50%;">)만큼 기다린 후에 다음 블록이 동작합니다.</p>
+<p>입력한 시간(<img src="images/icon/value.png" alt="value" style="zoom:50%;" />)만큼 기다린 후에 다음 블록이 동작합니다.</p>
 <p>시간이 0 이하이면 동작을 건너뛰는 대신에 아주 짧은 시간을 기다려요.</p>
 <h2 id="2-10-번-반복하기"><a href="#2-10-번-반복하기" class="headerlink" title="2. (10) 번 반복하기"></a>2. <code>(10)</code> 번 반복하기</h2><p><img src="images/block-flow-02.png" alt="block-flow"></p>
-<p>입력한 횟수(<img src="images/icon/value.png" alt="value" style="zoom:50%;">)만큼 감싸인 블록이 반복 동작합니다.</p>
+<p>입력한 횟수(<img src="images/icon/value.png" alt="value" style="zoom:50%;" />)만큼 감싸인 블록이 반복 동작합니다.</p>
 <p>횟수가 0 이면 감싸인 블록은 동작하지 않아요.</p>
 <h2 id="3-계속-반복하기"><a href="#3-계속-반복하기" class="headerlink" title="3. 계속 반복하기"></a>3. 계속 반복하기</h2><p><img src="images/block-flow-03.png" alt="block-flow"></p>
 <p>감싸인 블록이 계속해서 반복 동작합니다.</p>
-<p>‘반복 중단하기’ 블록(<img src="images/block-flow-05.png" alt="block-flow" style="zoom:50%;">)으로 멈출 수 있어요.</p>
-<h2 id="4-lt-참-gt-이-될-때까지-반복하기"><a href="#4-lt-참-gt-이-될-때까지-반복하기" class="headerlink" title="4. &lt;참&gt; [이 될 때까지] 반복하기"></a>4. <code>&lt;참&gt;</code> <code>[이 될 때까지]</code> 반복하기</h2><p><img src="images/block-flow-04.png" alt="block-flow"></p>
-<p>판단 블록(<img src="images/icon/decision.png" style="zoom:50%;">)에 따라 감싸인 블록이 반복 동작할지 결정합니다.</p>
-<p>목록 상자(<img src="images/icon/dropdown-flow.png" style="zoom:50%;">)를 클릭하면 반복을 멈추는 시점을 바꿀 수 있어요.</p>
+<p>‘반복 중단하기’ 블록(<img src="images/block-flow-05.png" alt="block-flow" style="zoom:50%;" />)으로 멈출 수 있어요.</p>
+<h2 id="4-이-될-때까지-반복하기"><a href="#4-이-될-때까지-반복하기" class="headerlink" title="4. &lt;참&gt; [이 될 때까지] 반복하기"></a>4. <code>&lt;참&gt;</code> <code>[이 될 때까지]</code> 반복하기</h2><p><img src="images/block-flow-04.png" alt="block-flow"></p>
+<p>판단 블록(<img src="images/icon/decision.png" style="zoom:50%;" />)에 따라 감싸인 블록이 반복 동작할지 결정합니다.</p>
+<p>목록 상자(<img src="images/icon/dropdown-flow.png" style="zoom:50%;" />)를 클릭하면 반복을 멈추는 시점을 바꿀 수 있어요.</p>
 <ul>
 <li><strong>선택할 수 있는 시점</strong><ul>
-<li><code>이 될 때까지</code> : 판단 블록(<img src="images/icon/decision.png" style="zoom:50%;">)이 참이 될 때까지(거짓인 동안) 반복합니다.</li>
-<li><code>인 동안</code> : 판단 블록(<img src="images/icon/decision.png" style="zoom:50%;">)이 참인 동안(거짓이 될 때까지) 반복합니다.</li>
+<li><code>이 될 때까지</code> : 판단 블록(<img src="images/icon/decision.png" style="zoom:50%;" />)이 참이 될 때까지(거짓인 동안) 반복합니다.</li>
+<li><code>인 동안</code> : 판단 블록(<img src="images/icon/decision.png" style="zoom:50%;" />)이 참인 동안(거짓이 될 때까지) 반복합니다.</li>
 </ul>
 </li>
 </ul>
@@ -602,16 +602,16 @@
 <h2 id="6-이번-반복-건너뛰기"><a href="#6-이번-반복-건너뛰기" class="headerlink" title="6. 이번 반복 건너뛰기"></a>6. 이번 반복 건너뛰기</h2><p><img src="images/block-flow-06.png" alt="block-flow"></p>
 <p>이 블록을 감싼 가장 가까운 반복 블록의 이번 반복을 건너뛰고, 다음 반복의 처음부터 실행합니다.</p>
 <p>‘반복 중단하기’와 달리 반복 중의 이번 시행만 건너뛰어요.</p>
-<h2 id="7-만일-lt-참-gt-이라면"><a href="#7-만일-lt-참-gt-이라면" class="headerlink" title="7. 만일 &lt;참&gt; 이라면"></a>7. 만일 <code>&lt;참&gt;</code> 이라면</h2><p><img src="images/block-flow-07.png" alt="block-flow"></p>
-<p>만일 판단 블록(<img src="images/icon/decision.png" style="zoom:50%;">)이 참이라면, 감싸인 블록이 동작합니다. 거짓이라면, 감싸인 블록이 동작하지 않고 다음 블록이 동작합니다.</p>
-<h2 id="8-만일-lt-참-gt-이-라면-아니면"><a href="#8-만일-lt-참-gt-이-라면-아니면" class="headerlink" title="8. 만일 &lt;참&gt; (이)라면 아니면"></a>8. 만일 <code>&lt;참&gt;</code> (이)라면 아니면</h2><p><img src="images/block-flow-08.png" alt="block-flow"></p>
-<p>만일 판단 블록(<img src="images/icon/decision.png" style="zoom:50%;">)이 참이라면, 위의 감싸인 블록이 동작합니다. 거짓이라면, 아래의 감싸인 블록이 동작합니다.</p>
-<p>‘만일 <code>&lt;참&gt;</code> 이라면’ 블록을 두 개 조립하는 것보다 판단 블록(<img src="images/icon/decision.png" style="zoom:50%;">)이 덜 필요하겠죠!</p>
-<h2 id="9-lt-참-gt-이-가-될-때까지-기다리기"><a href="#9-lt-참-gt-이-가-될-때까지-기다리기" class="headerlink" title="9. &lt;참&gt; 이(가) 될 때까지 기다리기"></a>9. <code>&lt;참&gt;</code> 이(가) 될 때까지 기다리기</h2><p><img src="images/block-flow-09.png" alt="block-flow"></p>
-<p>판단 블록(<img src="images/icon/decision.png" style="zoom:50%;">)이 참이 될 때까지 기다렸다가, 참이 되면 다음 블록이 동작합니다.</p>
+<h2 id="7-만일-이라면"><a href="#7-만일-이라면" class="headerlink" title="7. 만일 &lt;참&gt; 이라면"></a>7. 만일 <code>&lt;참&gt;</code> 이라면</h2><p><img src="images/block-flow-07.png" alt="block-flow"></p>
+<p>만일 판단 블록(<img src="images/icon/decision.png" style="zoom:50%;" />)이 참이라면, 감싸인 블록이 동작합니다. 거짓이라면, 감싸인 블록이 동작하지 않고 다음 블록이 동작합니다.</p>
+<h2 id="8-만일-이-라면-아니면"><a href="#8-만일-이-라면-아니면" class="headerlink" title="8. 만일 &lt;참&gt; (이)라면 아니면"></a>8. 만일 <code>&lt;참&gt;</code> (이)라면 아니면</h2><p><img src="images/block-flow-08.png" alt="block-flow"></p>
+<p>만일 판단 블록(<img src="images/icon/decision.png" style="zoom:50%;" />)이 참이라면, 위의 감싸인 블록이 동작합니다. 거짓이라면, 아래의 감싸인 블록이 동작합니다.</p>
+<p>‘만일 <code>&lt;참&gt;</code> 이라면’ 블록을 두 개 조립하는 것보다 판단 블록(<img src="images/icon/decision.png" style="zoom:50%;" />)이 덜 필요하겠죠!</p>
+<h2 id="9-이-가-될-때까지-기다리기"><a href="#9-이-가-될-때까지-기다리기" class="headerlink" title="9. &lt;참&gt; 이(가) 될 때까지 기다리기"></a>9. <code>&lt;참&gt;</code> 이(가) 될 때까지 기다리기</h2><p><img src="images/block-flow-09.png" alt="block-flow"></p>
+<p>판단 블록(<img src="images/icon/decision.png" style="zoom:50%;" />)이 참이 될 때까지 기다렸다가, 참이 되면 다음 블록이 동작합니다.</p>
 <h2 id="10-모든-코드-멈추기"><a href="#10-모든-코드-멈추기" class="headerlink" title="10. [모든] 코드 멈추기"></a>10. <code>[모든]</code> 코드 멈추기</h2><p><img src="images/block-flow-10.png" alt="block-flow"></p>
 <p>선택한 블록이 <strong>즉시</strong> 멈춥니다.</p>
-<p>목록 상자(<img src="images/icon/dropdown-flow.png" style="zoom:50%;">)를 클릭하면 멈출 블록을 선택할 수 있어요.</p>
+<p>목록 상자(<img src="images/icon/dropdown-flow.png" style="zoom:50%;" />)를 클릭하면 멈출 블록을 선택할 수 있어요.</p>
 <ul>
 <li><strong>선택할 수 있는 블록</strong><ul>
 <li><code>모든</code> : 작품의 모든 블록이 동작을 멈춥니다.</li>
@@ -631,7 +631,7 @@
 <p>다른 복제본과 원본 오브젝트는 이 시작 블록이 동작하지 않아요.</p>
 <h2 id="13-자신-의-복제본-만들기"><a href="#13-자신-의-복제본-만들기" class="headerlink" title="13. [자신] 의 복제본 만들기"></a>13. <code>[자신]</code> 의 복제본 만들기</h2><p><img src="images/block-flow-13.png" alt="block-flow"></p>
 <p>오브젝트의 복제본을 생성합니다.</p>
-<p>목록 상자(<img src="images/icon/dropdown-flow.png" style="zoom:50%;">)를 클릭하면 자신(이 오브젝트) 또는 다른 오브젝트를 선택할 수 있어요.</p>
+<p>목록 상자(<img src="images/icon/dropdown-flow.png" style="zoom:50%;" />)를 클릭하면 자신(이 오브젝트) 또는 다른 오브젝트를 선택할 수 있어요.</p>
 <h2 id="14-이-복제본-삭제하기"><a href="#14-이-복제본-삭제하기" class="headerlink" title="14. 이 복제본 삭제하기"></a>14. 이 복제본 삭제하기</h2><p><img src="images/block-flow-14.png" alt="block-flow"></p>
 <p>이 블록이 동작하는 해당 복제본을 삭제합니다.</p>
 <h2 id="15-모든-복제본-삭제하기"><a href="#15-모든-복제본-삭제하기" class="headerlink" title="15. 모든 복제본 삭제하기"></a>15. 모든 복제본 삭제하기</h2><p><img src="images/block-flow-15.png" alt="block-flow"></p>
@@ -641,8 +641,8 @@
     
     <div class="footer">
       Caught a mistake or want to contribute to the documentation?
-      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/user/block_flow.md" target="_blank"> -->
-      <a href="https://github.com/entrylabs/docs/blob/master/source/user/block_flow.md" target="_blank" itemprop="url" rel="external nofollow noopener noreferrer">
+      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/user/block_flow.md" rel="external nofollow noreferrer" target="_blank"> -->
+      <a href="https://github.com/entrylabs/docs/blob/master/source/user/block_flow.md" rel="external nofollow noreferrer" target="_blank" itemprop="url">
         Edit this page on Github!
       </a>
     </div>
@@ -658,7 +658,7 @@
         <script src="/js/common.js"></script>
 
         <!-- at the end of the HEAD -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
         <style>
             :root {
                 --docsearch-primary-color: #42b983;

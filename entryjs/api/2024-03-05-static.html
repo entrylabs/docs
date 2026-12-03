@@ -6,9 +6,9 @@
         <meta charset="utf-8">
         <meta name="description" content="Entry Docs - 엔트리 개발 가이드&위키">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd">
+        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd" />
 
-        <link rel="canonical" href="https://docs.playentry.org/entryjs/api/2024-03-05-static.html">
+        <link rel="canonical" href="https://docs.playentry.org/entryjs/api/2024-03-05-static.html"/>
 
         <meta property="og:type" content="article">
         <meta property="og:title" content="STATIC JS — Entry Docs">
@@ -29,7 +29,7 @@
         <link rel="apple-touch-icon" sizes="144x144" href="/images/icons/apple-icon-144x144.png">
         <link rel="apple-touch-icon" sizes="152x152" href="/images/icons/apple-icon-152x152.png">
         <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-icon-180x180.png">
-        <link rel="icon" type="image/png" sizes="192x192" href="/images/icons/android-icon-192x192.png">
+        <link rel="icon" type="image/png" sizes="192x192"  href="/images/icons/android-icon-192x192.png">
         <link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png">
         <link rel="icon" type="image/png" sizes="96x96" href="/images/icons/favicon-96x96.png">
         <link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png">
@@ -40,8 +40,8 @@
         <meta name="msapplication-config" content="browserconfig.xml">
         <link rel="manifest" href="/manifest.json">
 
-        <link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono" rel="stylesheet" type="text/css">
-        <link href="//fonts.googleapis.com/css?family=Dosis:500" rel="stylesheet" type="text/css">
+        <link href='//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono' rel='stylesheet' type='text/css'>
+        <link href='//fonts.googleapis.com/css?family=Dosis:500' rel='stylesheet' type='text/css'>
 
         <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
 
@@ -89,9 +89,9 @@
         }
     }
 </script>
-    <meta name="generator" content="Hexo 5.4.2"></head>
+    <meta name="generator" content="Hexo 8.1.2"></head>
     <body class="docs">
-        <div id="mobile-bar">
+        <div id="mobile-bar" >
             <a class="menu-button"></a>
             <a class="logo" href="/"></a>
         </div>
@@ -113,7 +113,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
   </ul>
@@ -139,7 +139,7 @@
     <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
 </li>
 <li>
-  <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url" rel="external nofollow noopener noreferrer">GitHub</a>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
 
         </ul>
@@ -231,7 +231,7 @@
                     
                 
                 <li>
-                    <a href="/entryjs/api/2024-02-29-data.html" class="sidebar-link" itemprop="url">Entry Event 사용법</a>
+                    <a href="/entryjs/api/2024-02-29-api.html" class="sidebar-link" itemprop="url">핵심 API</a>
                 </li>
             
                 
@@ -239,7 +239,7 @@
                     
                 
                 <li>
-                    <a href="/entryjs/api/2024-02-29-api.html" class="sidebar-link" itemprop="url">핵심 API</a>
+                    <a href="/entryjs/api/2024-02-29-data.html" class="sidebar-link" itemprop="url">Entry Event 사용법</a>
                 </li>
             
                 
@@ -423,7 +423,7 @@
     
     <p><code>static.js</code>는 EntryJS 환경에서 사용되는 중요한 설정 파일로, <code>window.EntryStatic</code> 변수에 다양한 옵션과 환경 설정 값을 할당하여 Entry의 워크스페이스 및 기타 환경을 구성하는 데 사용됩니다. 이 파일은 EntryJS의 사용성, 확장성, 그리고 커스터마이징을 용이하게 하기 위해 설계된 다양한 정적(static) 값들을 정의합니다.</p>
 <blockquote>
-<p>실제로 엔트리에서 사용중인 <code>static.js</code>는 EntryJS 프로젝트 구조 내의 <a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/extern/util/static.js">extern/util/static.js</a> 경로에서 찾을 수 있습니다. </p>
+<p>실제로 엔트리에서 사용중인 <code>static.js</code>는 EntryJS 프로젝트 구조 내의 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/develop/extern/util/static.js">extern&#x2F;util&#x2F;static.js</a> 경로에서 찾을 수 있습니다. </p>
 </blockquote>
 <h4 id="목록"><a href="#목록" class="headerlink" title="목록"></a>목록</h4><ul>
 <li><a href="#fontFamily">fontFamily</a></li>
@@ -457,17 +457,17 @@
 <figure class="highlight js"><table><tr><td class="code"><pre><span class="line"><span class="comment">// 기본값</span></span><br><span class="line"><span class="title class_">EntryStatic</span>.<span class="property">messageBlockList</span> = [<span class="string">&#x27;when_message_cast&#x27;</span>, <span class="string">&#x27;message_cast&#x27;</span>, <span class="string">&#x27;message_cast_wait&#x27;</span>];</span><br></pre></td></tr></table></figure>
 
 <h3 id="getAllBlocks"><a href="#getAllBlocks" class="headerlink" title="getAllBlocks"></a>getAllBlocks</h3><p>EntryJS에서 사용할 수 있는 블록 및 그 블록이 속한 카테고리를 지정하는 데 사용됩니다. 이 설정을 통해 개발자는 워크스페이스 내에서 사용자에게 제공될 블록의 종류와 그룹핑을 결정할 수 있으며, 특정 카테고리 또는 블록을 숨기거나 추가할 수 있습니다. getAllBlocks 값이 지정되지 않으면, 어떤 블록이나 카테고리도 워크스페이스에 나타나지 않게 됩니다.</p>
-<p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/b69246f0581b62794128a736f52c08cb2a13b423/extern/util/static.js#L180-L642">소스참조</a></p>
+<p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/b69246f0581b62794128a736f52c08cb2a13b423/extern/util/static.js#L180-L642">소스참조</a></p>
 <h3 id="fonts"><a href="#fonts" class="headerlink" title="fonts"></a>fonts</h3><p>EntryJS 워크스페이스 내에서 사용될 폰트들을 설정하는 옵션입니다. 이 설정을 통해 개발자는 워크스페이스의 다양한 컴포넌트(예: 그림판, 텍스트 상자 등)에서 사용자가 활용할 수 있는 폰트 목록을 지정할 수 있습니다.</p>
-<p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/b69246f0581b62794128a736f52c08cb2a13b423/extern/util/static.js#L843-L1007">소스참조</a></p>
+<p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/b69246f0581b62794128a736f52c08cb2a13b423/extern/util/static.js#L843-L1007">소스참조</a></p>
 <h3 id="colorSet"><a href="#colorSet" class="headerlink" title="colorSet"></a>colorSet</h3><p>EntryJS 워크스페이스 내에서 사용되는 블록들의 색상을 지정하는 일종의 테마(theme) 설정입니다. 이 옵션을 통해 개발자는 워크스페이스의 블록 색상을 커스터마이즈할 수 있으며, 이를 통해 사용자에게 시각적으로 일관성 있는 환경을 제공하거나 특정 학습 목적에 맞게 블록의 색상을 조정할 수 있습니다.</p>
-<p><a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/entrylabs/entryjs/blob/b69246f0581b62794128a736f52c08cb2a13b423/extern/util/static.js#L1009-L1113">소스참조</a></p>
+<p><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/blob/b69246f0581b62794128a736f52c08cb2a13b423/extern/util/static.js#L1009-L1113">소스참조</a></p>
 <h3 id="getDefaultFontFamily"><a href="#getDefaultFontFamily" class="headerlink" title="getDefaultFontFamily"></a>getDefaultFontFamily</h3><figure class="highlight js"><table><tr><td class="code"><pre><span class="line"><span class="comment">// 기본값</span></span><br><span class="line"><span class="title class_">EntryStatic</span>.<span class="property">getDefaultFontFamily</span> = <span class="keyword">function</span>(<span class="params"></span>) &#123;</span><br><span class="line">    <span class="keyword">const</span> localLang = <span class="title class_">Lang</span> || &#123;&#125;;</span><br><span class="line">    <span class="keyword">const</span> type = localLang.<span class="property">type</span>;</span><br><span class="line">    <span class="keyword">const</span> fallbackType = localLang.<span class="property">fallbackType</span>;</span><br><span class="line">    <span class="keyword">const</span> langType = type || fallbackType || <span class="string">&#x27;en&#x27;</span>;</span><br><span class="line">    <span class="keyword">switch</span> (langType) &#123;</span><br><span class="line">        <span class="attr">default</span>:</span><br><span class="line">            <span class="keyword">return</span> <span class="string">&quot;NanumGothic, &#x27;Nanum Gothic&#x27;, 나눔고딕, NanumGothicWeb, &#x27;맑은 고딕&#x27;, &#x27;Malgun Gothic&#x27;, Dotum&quot;</span>;</span><br><span class="line">    &#125;</span><br><span class="line">&#125;;</span><br></pre></td></tr></table></figure>
     
     <div class="footer">
       Caught a mistake or want to contribute to the documentation?
-      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/entryjs/api/2024-03-05-static.md" target="_blank"> -->
-      <a href="https://github.com/entrylabs/docs/blob/master/source/entryjs/api/2024-03-05-static.md" target="_blank" itemprop="url" rel="external nofollow noopener noreferrer">
+      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/entryjs/api/2024-03-05-static.md" rel="external nofollow noreferrer" target="_blank"> -->
+      <a href="https://github.com/entrylabs/docs/blob/master/source/entryjs/api/2024-03-05-static.md" rel="external nofollow noreferrer" target="_blank" itemprop="url">
         Edit this page on Github!
       </a>
     </div>
@@ -483,7 +483,7 @@
         <script src="/js/common.js"></script>
 
         <!-- at the end of the HEAD -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
         <style>
             :root {
                 --docsearch-primary-color: #42b983;

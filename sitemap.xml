@@ -2,24 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://docs.playentry.org/user/index.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://docs.playentry.org/user/others.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://docs.playentry.org/user/popup_model.html</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -128,6 +110,24 @@
   </url>
   
   <url>
+    <loc>https://docs.playentry.org/user/index.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/user/others.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://docs.playentry.org/user/block_ai_hand.html</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -146,15 +146,6 @@
   </url>
   
   <url>
-    <loc>https://docs.playentry.org/user/block_ai_stt.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://docs.playentry.org/user/block_ai_object.html</loc>
     
     <lastmod>2026-12-03</lastmod>
@@ -164,7 +155,7 @@
   </url>
   
   <url>
-    <loc>https://docs.playentry.org/user/block_ai_translate.html</loc>
+    <loc>https://docs.playentry.org/user/block_ai_stt.html</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -174,6 +165,15 @@
   
   <url>
     <loc>https://docs.playentry.org/user/block_ai_tts.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/user/block_ai_translate.html</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -272,7 +272,7 @@
   </url>
   
   <url>
-    <loc>https://docs.playentry.org/user/block_model_classification.html</loc>
+    <loc>https://docs.playentry.org/user/block_looks.html</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -281,7 +281,7 @@
   </url>
   
   <url>
-    <loc>https://docs.playentry.org/user/block_looks.html</loc>
+    <loc>https://docs.playentry.org/user/block_model_classification.html</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -362,7 +362,7 @@
   </url>
   
   <url>
-    <loc>https://docs.playentry.org/user/block_text.html</loc>
+    <loc>https://docs.playentry.org/user/block_table.html</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -371,7 +371,7 @@
   </url>
   
   <url>
-    <loc>https://docs.playentry.org/user/block_table.html</loc>
+    <loc>https://docs.playentry.org/user/block_text.html</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -407,7 +407,133 @@
   </url>
   
   <url>
-    <loc>https://docs.playentry.org/guide/etc/2019-12-11-updates.html</loc>
+    <loc>https://docs.playentry.org/guide/entry-offline/2017-12-21-project_structure.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/guide/entry-offline/2017-12-27-develop.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/guide/entry-offline/2017-12-28-translate.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/guide/entry-offline/2018-01-09-build.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/guide/entry-offline/2018-01-10-add_objects.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/guide/entry-offline/2018-10-30-custom_project.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/guide/entryjs/2016-05-22-add_new_blocks.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/guide/entryjs/2016-05-26-add_new_blocks2.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/guide/entryjs/2016-05-26-add_new_blocks3.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/guide/entryjs/2016-07-08-add_new_blocks4.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/guide/entryjs/2018-03-09-getting_started.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/guide/entryjs/2018-03-09-translate.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/guide/entryjs/2018-03-14-add_hardware.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/guide/entryjs/2018-03-23-test_project.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/guide/etc/2016-05-03-git_fork.html</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -417,6 +543,15 @@
   
   <url>
     <loc>https://docs.playentry.org/guide/etc/2020-06-24-doc_contribution.html</loc>
+    
+    <lastmod>2026-12-03</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://docs.playentry.org/guide/etc/2019-12-11-updates.html</loc>
     
     <lastmod>2026-12-03</lastmod>
     
@@ -515,142 +650,7 @@
   </url>
   
   <url>
-    <loc>https://docs.playentry.org/guide/entryjs/2016-05-26-add_new_blocks2.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://docs.playentry.org/guide/entryjs/2016-05-22-add_new_blocks.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://docs.playentry.org/guide/entryjs/2016-05-26-add_new_blocks3.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://docs.playentry.org/guide/entryjs/2016-07-08-add_new_blocks4.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://docs.playentry.org/guide/entryjs/2018-03-09-getting_started.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://docs.playentry.org/guide/entryjs/2018-03-09-translate.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://docs.playentry.org/guide/entryjs/2018-03-14-add_hardware.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://docs.playentry.org/guide/entryjs/2018-03-23-test_project.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://docs.playentry.org/guide/entry-offline/2017-12-20-getting_started.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://docs.playentry.org/guide/entry-offline/2017-12-21-project_structure.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://docs.playentry.org/guide/entry-offline/2017-12-27-develop.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://docs.playentry.org/guide/entry-offline/2017-12-28-translate.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://docs.playentry.org/guide/entry-offline/2018-01-09-build.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://docs.playentry.org/guide/entry-offline/2018-01-10-add_objects.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://docs.playentry.org/guide/entry-offline/2018-10-30-custom_project.html</loc>
-    
-    <lastmod>2026-12-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://docs.playentry.org/guide/etc/2016-05-03-git_fork.html</loc>
     
     <lastmod>2026-12-03</lastmod>
     

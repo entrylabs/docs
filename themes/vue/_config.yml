@@ -1,3 +1,43 @@
 site_description: "Entry Docs - 엔트리 개발 가이드&위키"
 google_analytics: UA-103554573-1
 root_domain: docs.playentry.org
+
+# 사이드바(partials/toc.ejs)에 보일 카테고리 순서. 검색 모달의 가이드 바로가기도 이 순서를 따른다.
+sidebar_categories:
+  - Quick Start
+  - Basic
+  - 블록만들기
+  - Entry HW
+  - Entry Offline
+  - 작품
+  - 화면의 구성 요소
+  - 블록
+  - 팝업
+  - Etc.
+  - 시작하기
+  - API문서
+  - 고급 기능 블록
+  - 타입정의
+  - 파일 관리
+  - 기타
+
+# 검색 모달에서 검색어를 넣기 전에 보여 줄 내용
+search:
+  # 추천 검색어: 문서에 결과가 실제로 나오는 말만 넣는다.
+  # 데스크톱 모달(입력 폭 528px)에서 한 줄에 들어가도록 6개 안팎으로 둔다.
+  suggestions:
+    - 블록
+    - 변수
+    - 신호 보내기
+    - 함수 만들기
+    - 하드웨어 연결
+    - 오브젝트
+  # 가이드별 바로가기: 각 type 의 사이드바 맨 앞 문서를 shortcut_count 개씩 보여 준다
+  shortcut_count: 3
+  shortcuts:
+    - title: 개발 가이드
+      type: entryjs
+    - title: 하드웨어 가이드
+      type: guide
+    - title: 사용자 위키
+      type: userGuide

@@ -90,8 +90,9 @@
         <link rel="stylesheet" href="<%- url_for("/pagefind/pagefind-component-ui.css") %>">
         <link rel="stylesheet" href="<%- url_for("/css/search.css") %>">
         <pagefind-config lang="ko" bundle-path="<%- url_for("/pagefind/") %>"></pagefind-config>
-        <pagefind-modal></pagefind-modal>
+        <%- partial('partials/search_modal') %>
         <script type="module" src="<%- url_for("/pagefind/pagefind-component-ui.js") %>"></script>
+        <script type="module" src="<%- url_for("/js/search-panel.js") %>"></script>
 
         <!-- fastclick -->
         <script src="//cdnjs.cloudflare.com/ajax/libs/fastclick/1.0.6/fastclick.min.js"></script>

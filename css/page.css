@@ -710,12 +710,8 @@ ul.demo li {
   padding-left: 0;
 }
 .content.menu #search-form,
-.content.menu .algolia-autocomplete,
 .content.menu input {
   width: 100%;
-}
-.content.menu .aa-dropdown-menu {
-  box-sizing: border-box;
 }
 .content.menu h3 {
   margin: 1.5em 0 0.75em;

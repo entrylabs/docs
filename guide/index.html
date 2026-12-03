@@ -101,7 +101,7 @@
   </a>
   <ul id="nav">
     <li class="search-query-nav-wrapper">
-  <div id="search-query-nav"></div>
+  <pagefind-modal-trigger id="search-query-nav" placeholder="검색"></pagefind-modal-trigger>
 </li>
 <li>
   <a href="/entryjs/" class="nav-link" itemprop="url">개발 가이드</a>
@@ -127,7 +127,7 @@
     <div class="sidebar-inner">
         <ul class="main-menu">
             <li class="search-query-sidebar-wrapper">
-  <div id="search-query-sidebar"></div>
+  <pagefind-modal-trigger id="search-query-sidebar" placeholder="검색" hide-shortcut></pagefind-modal-trigger>
 </li>
 <li>
   <a href="/entryjs/" class="nav-link" itemprop="url">개발 가이드</a>
@@ -168,7 +168,6 @@
                 </li>
             
         
-    
             
                 
                 
@@ -205,7 +204,6 @@
                 </li>
             
         
-    
             
                 
                 
@@ -274,7 +272,6 @@
                 </li>
             
         
-    
             
                 
                 
@@ -327,7 +324,6 @@
                 </li>
             
         
-    
             
                 
                 
@@ -388,19 +384,14 @@
                 </li>
             
         
-    
             
         
-    
             
         
-    
             
         
-    
             
         
-    
             
                 
                 
@@ -429,22 +420,16 @@
                 </li>
             
         
-    
             
         
-    
             
         
-    
             
         
-    
             
         
-    
             
         
-    
             
         
 </ul>
@@ -454,7 +439,7 @@
 </div>
 
 
-<div class="content guide with-sidebar index-guide">
+<div data-pagefind-body class="content guide with-sidebar index-guide">
     
       
     
@@ -468,7 +453,7 @@
 <li><a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entry-offline">Entry Offline</a>: 엔트리를 오프라인 환경에서 사용할 수 있도록 만들어진 프로그램</li>
 </ul>
 <p>이 문서는 엔트리 오픈소스 프로젝트를 이용하여 원하는 기능을 개발하는 데 도움을 주기 위하여 작성되었으며, 주로 하드웨어 모듈의 개발 및 연동 절차를 설명하는 데 초점이 맞춰져 있습니다.<br>현재 엔트리의 모든 기능을 다루고 있지는 않으며 점차 내용을 추가할 예정입니다.</p>
-<p>이 문서는 최신 버전과 다른 내용이 있을 수 있습니다.<br>이상한 점을 발견한 경우 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/docs/issues">이슈 리포트</a> 또는 <a href="mailto:&#x68;&#x65;&#108;&#x70;&#x40;&#x70;&#108;&#x61;&#x79;&#x65;&#110;&#116;&#114;&#121;&#46;&#x6f;&#114;&#x67;" rel="external nofollow noreferrer">엔트리 고객센터</a>에 문의 바랍니다.</p>
+<p>이 문서는 최신 버전과 다른 내용이 있을 수 있습니다.<br>이상한 점을 발견한 경우 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/docs/issues">이슈 리포트</a> 또는 <a href="mailto:&#x68;&#x65;&#x6c;&#x70;&#64;&#112;&#x6c;&#x61;&#x79;&#x65;&#110;&#116;&#x72;&#x79;&#x2e;&#x6f;&#114;&#x67;" rel="external nofollow noreferrer">엔트리 고객센터</a>에 문의 바랍니다.</p>
 <h2 id="문서-구성"><a href="#문서-구성" class="headerlink" title="문서 구성"></a>문서 구성</h2><ul>
 <li>시작하기<ul>
 <li><a href="/guide/quick_start/2018-07-30-tutorial.html">엔트리 하드웨어 개발 튜토리얼</a>: 소프트웨어 개발에 익숙하지 않은 하드웨어 개발자도 쉽게 따라할 수 있도록 간단한 예시를 사용하여 엔트리 하드웨어 개발 과정을 설명합니다.</li>
@@ -492,14 +477,14 @@
 </ul>
 
     
-      <div class="guide-links">
+      <div class="guide-links" data-pagefind-ignore>
         
         
           <span style="float:right"><a href="/guide/quick_start/2018-07-30-tutorial.html" itemprop="url">엔트리 하드웨어 개발 튜토리얼</a> →</span>
         
       </div>
     
-    <div class="footer">
+    <div class="footer" data-pagefind-ignore>
       Caught a mistake or want to contribute to the documentation?
       <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/guide/index.md" rel="external nofollow noreferrer" target="_blank"> -->
       <a href="https://github.com/entrylabs/docs/blob/master/source/guide/index.md" rel="external nofollow noreferrer" target="_blank" itemprop="url">
@@ -517,54 +502,99 @@
         <script src="/js/css.escape.js"></script>
         <script src="/js/common.js"></script>
 
-        <!-- at the end of the HEAD -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
-        <style>
-            :root {
-                --docsearch-primary-color: #42b983;
-            }
-            
-            .DocSearch-Button {
-                background: #ffffff;
-                border: 1px solid #e3e3e3;
-                height: 30px;
-                line-height: 30px;
-            }
+        <!-- 검색: hexo generate 뒤 public/ 을 색인한 Pagefind -->
+        <link rel="stylesheet" href="/pagefind/pagefind-component-ui.css">
+        <link rel="stylesheet" href="/css/search.css">
+        <pagefind-config lang="ko" bundle-path="/pagefind/"></pagefind-config>
+        
+<pagefind-modal>
+  <pagefind-modal-header>
+    <pagefind-input></pagefind-input>
+  </pagefind-modal-header>
+  <pagefind-modal-body>
+    <div class="search-panel" data-search-panel>
+      <section class="search-panel-section" data-search-recent hidden>
+        <h2 class="search-panel-title">최근 검색어</h2>
+        <ul class="search-recent" data-search-recent-list></ul>
+      </section>
+      
+      <section class="search-panel-section">
+        <h2 class="search-panel-title">추천 검색어</h2>
+        <ul class="search-chips">
+          
+          <li><button type="button" class="search-chip" data-search-term="블록">블록</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="변수">변수</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="신호 보내기">신호 보내기</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="함수 만들기">함수 만들기</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="하드웨어 연결">하드웨어 연결</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="오브젝트">오브젝트</button></li>
+          
+        </ul>
+      </section>
+      
+      
+      <section class="search-panel-section">
+        <h2 class="search-panel-title">가이드 바로가기</h2>
+        <div class="search-shortcuts">
+          
+          <div class="search-shortcut-group">
+            <h3 class="search-shortcut-title">개발 가이드</h3>
+            <ul class="search-shortcut-list">
+              
+              <li><a class="search-shortcut-link" href="/entryjs/index.html">소개</a></li>
+              
+              <li><a class="search-shortcut-link" href="/entryjs/started/2024-02-29-installation.html">설치방법</a></li>
+              
+              <li><a class="search-shortcut-link" href="/entryjs/started/2024-02-29-structure.html">프로젝트 구조</a></li>
+              
+            </ul>
+          </div>
+          
+          <div class="search-shortcut-group">
+            <h3 class="search-shortcut-title">하드웨어 가이드</h3>
+            <ul class="search-shortcut-list">
+              
+              <li><a class="search-shortcut-link" href="/guide/index.html">시작하기</a></li>
+              
+              <li><a class="search-shortcut-link" href="/guide/quick_start/2018-07-30-tutorial.html">엔트리 하드웨어 개발 튜토리얼</a></li>
+              
+              <li><a class="search-shortcut-link" href="/guide/basic/setting_environment.html">개발 환경 세팅</a></li>
+              
+            </ul>
+          </div>
+          
+          <div class="search-shortcut-group">
+            <h3 class="search-shortcut-title">사용자 위키</h3>
+            <ul class="search-shortcut-list">
+              
+              <li><a class="search-shortcut-link" href="/user/index.html">시작하기</a></li>
+              
+              <li><a class="search-shortcut-link" href="/user/what-is-project.html">작품</a></li>
+              
+              <li><a class="search-shortcut-link" href="/user/header.html">상단 메뉴</a></li>
+              
+            </ul>
+          </div>
+          
+        </div>
+      </section>
+      
+    </div>
+    <pagefind-summary></pagefind-summary>
+    <pagefind-results></pagefind-results>
+  </pagefind-modal-body>
+  <pagefind-modal-footer>
+    <pagefind-keyboard-hints></pagefind-keyboard-hints>
+  </pagefind-modal-footer>
+</pagefind-modal>
 
-            .DocSearch-Button:active, .DocSearch-Button:focus, .DocSearch-Button:hover {
-                background: var(--docsearch-searchbox-focus-background);
-                box-shadow: var(--docsearch-searchbox-shadow);
-                color: #2c3e50;
-                outline: none;
-            }
-            .DocSearch-Button-Placeholder {
-                font-size: 0.9rem;
-            }
-            .search-query-nav-wrapper {
-
-                vertical-align: middle !important;
-            }
-        </style>
-        <!-- at the end of the BODY -->
-        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@docsearch/js@3"></script>
-        <script>
-        [
-            '#search-query-nav',
-            '#search-query-sidebar',
-            '#search-query-menu'
-        ].forEach(function (selector) {
-            if (!document.querySelector(selector)) return
-                var match = window.location.pathname.match(/^\/(v\d+)/)
-                var version = match ? match[1] : 'v2'
-                docsearch({
-                    container: selector,
-                    appId: 'SA68SZF1Z4',
-                    apiKey: '2148f56602c452593e686003893d065b',
-                    indexName: 'entrylabs',
-                    insights: true
-                });
-            })
-        </script>
+        <script type="module" src="/pagefind/pagefind-component-ui.js"></script>
+        <script type="module" src="/js/search-panel.js"></script>
 
         <!-- fastclick -->
         <script src="//cdnjs.cloudflare.com/ajax/libs/fastclick/1.0.6/fastclick.min.js"></script>

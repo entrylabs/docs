@@ -101,7 +101,7 @@
   </a>
   <ul id="nav">
     <li class="search-query-nav-wrapper">
-  <div id="search-query-nav"></div>
+  <pagefind-modal-trigger id="search-query-nav" placeholder="검색"></pagefind-modal-trigger>
 </li>
 <li>
   <a href="/entryjs/" class="nav-link" itemprop="url">개발 가이드</a>
@@ -125,7 +125,7 @@
                     <div class="sidebar blog">
     <ul class="main-menu">
         <li class="search-query-nav-wrapper">
-  <div id="search-query-nav"></div>
+  <pagefind-modal-trigger id="search-query-nav" placeholder="검색"></pagefind-modal-trigger>
 </li>
 <li>
   <a href="/entryjs/" class="nav-link" itemprop="url">개발 가이드</a>
@@ -157,7 +157,7 @@
         </ul>
     </div>
 </div>
-<div class="content with-sidebar blog post">
+<div data-pagefind-body class="content with-sidebar blog post">
     <h1>Hello World</h1>
     <h4>Dec 3, 2026</h4>
     <p>Welcome to <a target="_blank" rel="noopener external nofollow noreferrer" href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a target="_blank" rel="noopener external nofollow noreferrer" href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a target="_blank" rel="noopener external nofollow noreferrer" href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
@@ -192,54 +192,99 @@
         <script src="/js/css.escape.js"></script>
         <script src="/js/common.js"></script>
 
-        <!-- at the end of the HEAD -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
-        <style>
-            :root {
-                --docsearch-primary-color: #42b983;
-            }
-            
-            .DocSearch-Button {
-                background: #ffffff;
-                border: 1px solid #e3e3e3;
-                height: 30px;
-                line-height: 30px;
-            }
+        <!-- 검색: hexo generate 뒤 public/ 을 색인한 Pagefind -->
+        <link rel="stylesheet" href="/pagefind/pagefind-component-ui.css">
+        <link rel="stylesheet" href="/css/search.css">
+        <pagefind-config lang="ko" bundle-path="/pagefind/"></pagefind-config>
+        
+<pagefind-modal>
+  <pagefind-modal-header>
+    <pagefind-input></pagefind-input>
+  </pagefind-modal-header>
+  <pagefind-modal-body>
+    <div class="search-panel" data-search-panel>
+      <section class="search-panel-section" data-search-recent hidden>
+        <h2 class="search-panel-title">최근 검색어</h2>
+        <ul class="search-recent" data-search-recent-list></ul>
+      </section>
+      
+      <section class="search-panel-section">
+        <h2 class="search-panel-title">추천 검색어</h2>
+        <ul class="search-chips">
+          
+          <li><button type="button" class="search-chip" data-search-term="블록">블록</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="변수">변수</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="신호 보내기">신호 보내기</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="함수 만들기">함수 만들기</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="하드웨어 연결">하드웨어 연결</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="오브젝트">오브젝트</button></li>
+          
+        </ul>
+      </section>
+      
+      
+      <section class="search-panel-section">
+        <h2 class="search-panel-title">가이드 바로가기</h2>
+        <div class="search-shortcuts">
+          
+          <div class="search-shortcut-group">
+            <h3 class="search-shortcut-title">개발 가이드</h3>
+            <ul class="search-shortcut-list">
+              
+              <li><a class="search-shortcut-link" href="/entryjs/index.html">소개</a></li>
+              
+              <li><a class="search-shortcut-link" href="/entryjs/started/2024-02-29-installation.html">설치방법</a></li>
+              
+              <li><a class="search-shortcut-link" href="/entryjs/started/2024-02-29-structure.html">프로젝트 구조</a></li>
+              
+            </ul>
+          </div>
+          
+          <div class="search-shortcut-group">
+            <h3 class="search-shortcut-title">하드웨어 가이드</h3>
+            <ul class="search-shortcut-list">
+              
+              <li><a class="search-shortcut-link" href="/guide/index.html">시작하기</a></li>
+              
+              <li><a class="search-shortcut-link" href="/guide/quick_start/2018-07-30-tutorial.html">엔트리 하드웨어 개발 튜토리얼</a></li>
+              
+              <li><a class="search-shortcut-link" href="/guide/basic/setting_environment.html">개발 환경 세팅</a></li>
+              
+            </ul>
+          </div>
+          
+          <div class="search-shortcut-group">
+            <h3 class="search-shortcut-title">사용자 위키</h3>
+            <ul class="search-shortcut-list">
+              
+              <li><a class="search-shortcut-link" href="/user/index.html">시작하기</a></li>
+              
+              <li><a class="search-shortcut-link" href="/user/what-is-project.html">작품</a></li>
+              
+              <li><a class="search-shortcut-link" href="/user/header.html">상단 메뉴</a></li>
+              
+            </ul>
+          </div>
+          
+        </div>
+      </section>
+      
+    </div>
+    <pagefind-summary></pagefind-summary>
+    <pagefind-results></pagefind-results>
+  </pagefind-modal-body>
+  <pagefind-modal-footer>
+    <pagefind-keyboard-hints></pagefind-keyboard-hints>
+  </pagefind-modal-footer>
+</pagefind-modal>
 
-            .DocSearch-Button:active, .DocSearch-Button:focus, .DocSearch-Button:hover {
-                background: var(--docsearch-searchbox-focus-background);
-                box-shadow: var(--docsearch-searchbox-shadow);
-                color: #2c3e50;
-                outline: none;
-            }
-            .DocSearch-Button-Placeholder {
-                font-size: 0.9rem;
-            }
-            .search-query-nav-wrapper {
-
-                vertical-align: middle !important;
-            }
-        </style>
-        <!-- at the end of the BODY -->
-        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@docsearch/js@3"></script>
-        <script>
-        [
-            '#search-query-nav',
-            '#search-query-sidebar',
-            '#search-query-menu'
-        ].forEach(function (selector) {
-            if (!document.querySelector(selector)) return
-                var match = window.location.pathname.match(/^\/(v\d+)/)
-                var version = match ? match[1] : 'v2'
-                docsearch({
-                    container: selector,
-                    appId: 'SA68SZF1Z4',
-                    apiKey: '2148f56602c452593e686003893d065b',
-                    indexName: 'entrylabs',
-                    insights: true
-                });
-            })
-        </script>
+        <script type="module" src="/pagefind/pagefind-component-ui.js"></script>
+        <script type="module" src="/js/search-panel.js"></script>
 
         <!-- fastclick -->
         <script src="//cdnjs.cloudflare.com/ajax/libs/fastclick/1.0.6/fastclick.min.js"></script>

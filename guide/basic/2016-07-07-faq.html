@@ -101,7 +101,7 @@
   </a>
   <ul id="nav">
     <li class="search-query-nav-wrapper">
-  <div id="search-query-nav"></div>
+  <pagefind-modal-trigger id="search-query-nav" placeholder="검색"></pagefind-modal-trigger>
 </li>
 <li>
   <a href="/entryjs/" class="nav-link" itemprop="url">개발 가이드</a>
@@ -127,7 +127,7 @@
     <div class="sidebar-inner">
         <ul class="main-menu">
             <li class="search-query-sidebar-wrapper">
-  <div id="search-query-sidebar"></div>
+  <pagefind-modal-trigger id="search-query-sidebar" placeholder="검색" hide-shortcut></pagefind-modal-trigger>
 </li>
 <li>
   <a href="/entryjs/" class="nav-link" itemprop="url">개발 가이드</a>
@@ -168,7 +168,6 @@
                 </li>
             
         
-    
             
                 
                 
@@ -205,7 +204,6 @@
                 </li>
             
         
-    
             
                 
                 
@@ -274,7 +272,6 @@
                 </li>
             
         
-    
             
                 
                 
@@ -327,7 +324,6 @@
                 </li>
             
         
-    
             
                 
                 
@@ -388,19 +384,14 @@
                 </li>
             
         
-    
             
         
-    
             
         
-    
             
         
-    
             
         
-    
             
                 
                 
@@ -429,22 +420,16 @@
                 </li>
             
         
-    
             
         
-    
             
         
-    
             
         
-    
             
         
-    
             
         
-    
             
         
 </ul>
@@ -454,7 +439,7 @@
 </div>
 
 
-<div class="content guide with-sidebar 2016-07-07-faq-guide">
+<div data-pagefind-body class="content guide with-sidebar 2016-07-07-faq-guide">
     
       
     
@@ -471,7 +456,7 @@
 <p><strong>Q. Git 에 대해서 잘 모릅니다. 블록 및 하드웨어 코드의 변경내역을 파일로 보내도 되나요?</strong></p>
 <p>A. 불가능한 것은 아닙니다만, 직접 코드 변경내역을 전부 확인하고 합치는데 큰 시간이 소요되므로 특수한 경우가 아니면 파일로는 받지 않고 있습니다.</p>
 <p><strong>Q. 문의사항은 어디로 보내면 되나요?</strong></p>
-<p>A. 엔트리 전반 및 일반적인 문의는 <a href="mailto:&#x68;&#101;&#108;&#x70;&#64;&#x70;&#108;&#97;&#x79;&#101;&#x6e;&#116;&#114;&#121;&#46;&#x6f;&#114;&#x67;" rel="external nofollow noreferrer">help@playentry.org</a> 로,<br>  하드웨어 및 오프라인 개발 관련 문의는 <a href="mailto:&#x64;&#108;&#x5f;&#x65;&#110;&#x74;&#114;&#121;&#95;&#x68;&#119;&#x40;&#110;&#116;&#115;&#x2d;&#x63;&#x6f;&#x72;&#112;&#46;&#99;&#111;&#x6d;" rel="external nofollow noreferrer">dl_entry_hw@nts-corp.com</a> 으로 문의주시면 됩니다.</p>
+<p>A. 엔트리 전반 및 일반적인 문의는 <a href="mailto:&#104;&#x65;&#108;&#112;&#64;&#x70;&#x6c;&#x61;&#121;&#x65;&#x6e;&#116;&#x72;&#x79;&#x2e;&#111;&#x72;&#103;" rel="external nofollow noreferrer">help@playentry.org</a> 로,<br>  하드웨어 및 오프라인 개발 관련 문의는 <a href="mailto:&#x64;&#x6c;&#x5f;&#x65;&#110;&#116;&#114;&#x79;&#95;&#x68;&#119;&#64;&#110;&#116;&#x73;&#45;&#99;&#x6f;&#x72;&#x70;&#x2e;&#x63;&#x6f;&#x6d;" rel="external nofollow noreferrer">dl_entry_hw@nts-corp.com</a> 으로 문의주시면 됩니다.</p>
 <p><strong>Q. 에러가 발생할 때 어떤 문의를 해야하나요?</strong></p>
 <p>A. 아예 실행조차 안되신다면 터미널 콘솔을, 실행은 된 후에 발생한 동작오류면 브라우저의 개발자도구 &gt; 콘솔을 포함해서 문의주세요.<br>  일렉트론 프로젝트의 경우 Control+Shift+i (mac 의 경우 Command+Alt+i) 를 입력하시면 개발자도구가 오픈됩니다.</p>
 <p><strong>Q. 반영은 언제 이루어지나요?</strong></p>
@@ -490,7 +475,7 @@
 <p>A. 매 반영 일주일전에는 QA 테스트 기간이 있기 때문에 이 기간에는 추가 이슈의 경우 반영이 되지 않습니다.<br>  이 점 유의하시어 매달 시작 2주차 이내에 Pull Request 올려주시는 것이 확실합니다.  </p>
 
     
-      <div class="guide-links">
+      <div class="guide-links" data-pagefind-ignore>
         
           <span>← <a href="/guide/basic/pull_request.html" itemprop="url">PR 요청하기</a></span>
         
@@ -499,7 +484,7 @@
         
       </div>
     
-    <div class="footer">
+    <div class="footer" data-pagefind-ignore>
       Caught a mistake or want to contribute to the documentation?
       <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/guide/basic/2016-07-07-faq.md" rel="external nofollow noreferrer" target="_blank"> -->
       <a href="https://github.com/entrylabs/docs/blob/master/source/guide/basic/2016-07-07-faq.md" rel="external nofollow noreferrer" target="_blank" itemprop="url">
@@ -517,54 +502,99 @@
         <script src="/js/css.escape.js"></script>
         <script src="/js/common.js"></script>
 
-        <!-- at the end of the HEAD -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3" />
-        <style>
-            :root {
-                --docsearch-primary-color: #42b983;
-            }
-            
-            .DocSearch-Button {
-                background: #ffffff;
-                border: 1px solid #e3e3e3;
-                height: 30px;
-                line-height: 30px;
-            }
+        <!-- 검색: hexo generate 뒤 public/ 을 색인한 Pagefind -->
+        <link rel="stylesheet" href="/pagefind/pagefind-component-ui.css">
+        <link rel="stylesheet" href="/css/search.css">
+        <pagefind-config lang="ko" bundle-path="/pagefind/"></pagefind-config>
+        
+<pagefind-modal>
+  <pagefind-modal-header>
+    <pagefind-input></pagefind-input>
+  </pagefind-modal-header>
+  <pagefind-modal-body>
+    <div class="search-panel" data-search-panel>
+      <section class="search-panel-section" data-search-recent hidden>
+        <h2 class="search-panel-title">최근 검색어</h2>
+        <ul class="search-recent" data-search-recent-list></ul>
+      </section>
+      
+      <section class="search-panel-section">
+        <h2 class="search-panel-title">추천 검색어</h2>
+        <ul class="search-chips">
+          
+          <li><button type="button" class="search-chip" data-search-term="블록">블록</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="변수">변수</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="신호 보내기">신호 보내기</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="함수 만들기">함수 만들기</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="하드웨어 연결">하드웨어 연결</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="오브젝트">오브젝트</button></li>
+          
+        </ul>
+      </section>
+      
+      
+      <section class="search-panel-section">
+        <h2 class="search-panel-title">가이드 바로가기</h2>
+        <div class="search-shortcuts">
+          
+          <div class="search-shortcut-group">
+            <h3 class="search-shortcut-title">개발 가이드</h3>
+            <ul class="search-shortcut-list">
+              
+              <li><a class="search-shortcut-link" href="/entryjs/index.html">소개</a></li>
+              
+              <li><a class="search-shortcut-link" href="/entryjs/started/2024-02-29-installation.html">설치방법</a></li>
+              
+              <li><a class="search-shortcut-link" href="/entryjs/started/2024-02-29-structure.html">프로젝트 구조</a></li>
+              
+            </ul>
+          </div>
+          
+          <div class="search-shortcut-group">
+            <h3 class="search-shortcut-title">하드웨어 가이드</h3>
+            <ul class="search-shortcut-list">
+              
+              <li><a class="search-shortcut-link" href="/guide/index.html">시작하기</a></li>
+              
+              <li><a class="search-shortcut-link" href="/guide/quick_start/2018-07-30-tutorial.html">엔트리 하드웨어 개발 튜토리얼</a></li>
+              
+              <li><a class="search-shortcut-link" href="/guide/basic/setting_environment.html">개발 환경 세팅</a></li>
+              
+            </ul>
+          </div>
+          
+          <div class="search-shortcut-group">
+            <h3 class="search-shortcut-title">사용자 위키</h3>
+            <ul class="search-shortcut-list">
+              
+              <li><a class="search-shortcut-link" href="/user/index.html">시작하기</a></li>
+              
+              <li><a class="search-shortcut-link" href="/user/what-is-project.html">작품</a></li>
+              
+              <li><a class="search-shortcut-link" href="/user/header.html">상단 메뉴</a></li>
+              
+            </ul>
+          </div>
+          
+        </div>
+      </section>
+      
+    </div>
+    <pagefind-summary></pagefind-summary>
+    <pagefind-results></pagefind-results>
+  </pagefind-modal-body>
+  <pagefind-modal-footer>
+    <pagefind-keyboard-hints></pagefind-keyboard-hints>
+  </pagefind-modal-footer>
+</pagefind-modal>
 
-            .DocSearch-Button:active, .DocSearch-Button:focus, .DocSearch-Button:hover {
-                background: var(--docsearch-searchbox-focus-background);
-                box-shadow: var(--docsearch-searchbox-shadow);
-                color: #2c3e50;
-                outline: none;
-            }
-            .DocSearch-Button-Placeholder {
-                font-size: 0.9rem;
-            }
-            .search-query-nav-wrapper {
-
-                vertical-align: middle !important;
-            }
-        </style>
-        <!-- at the end of the BODY -->
-        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@docsearch/js@3"></script>
-        <script>
-        [
-            '#search-query-nav',
-            '#search-query-sidebar',
-            '#search-query-menu'
-        ].forEach(function (selector) {
-            if (!document.querySelector(selector)) return
-                var match = window.location.pathname.match(/^\/(v\d+)/)
-                var version = match ? match[1] : 'v2'
-                docsearch({
-                    container: selector,
-                    appId: 'SA68SZF1Z4',
-                    apiKey: '2148f56602c452593e686003893d065b',
-                    indexName: 'entrylabs',
-                    insights: true
-                });
-            })
-        </script>
+        <script type="module" src="/pagefind/pagefind-component-ui.js"></script>
+        <script type="module" src="/js/search-panel.js"></script>
 
         <!-- fastclick -->
         <script src="//cdnjs.cloudflare.com/ajax/libs/fastclick/1.0.6/fastclick.min.js"></script>

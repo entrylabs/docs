@@ -45,8 +45,9 @@ $ git checkout develop-hw
 ```
 
 ### 의존성 모듈 설치  
+entryjs 는 패키지 매니저로 pnpm 을 사용합니다. 설치 방법은 [개발환경설정](/guide/basic/setting_environment.html)을 참고해 주세요.
 ```bash
-$ npm install
+$ pnpm install
 ```
 
 ### 테스트용 워크스페이스 페이지 로드
@@ -55,7 +56,7 @@ $ npm install
 아래의 명령어를 통해 `localhost:8080` 서버를 띄울 수 있습니다.
 
 ```bash
-$ npm run serve
+$ pnpm serve
 ```
 
 ### 빌드
@@ -63,6 +64,6 @@ $ npm run serve
 일반 개발시에는 빌드작업이 필요없습니다. 하지만 빌드 결과물이 필요한 경우 (오프라인 프로젝트 및 기타 위치에서 사용) 유효합니다.
 
 ``` bash
-$ npm run dev # 개발모드로 실행 (파일 수정시 실시간으로 빌드 파일이 생성됨)
-$ npm run dist # 프로덕션 빌드파일 생성
+$ pnpm dev # 개발모드로 실행 (파일 수정시 실시간으로 빌드 파일이 생성됨)
+$ pnpm dist # 프로덕션 빌드파일 생성
 ```

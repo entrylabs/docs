@@ -37,7 +37,7 @@ order: 1
 
 Node.js를 설치하려면 [Node.js](https://nodejs.org/ko/)에서 설치 파일을 다운로드하여 실행합니다.
 
-> 현재 엔트리 개발팀은 16.19.0 버전을 사용 중입니다(2022.05.25 기준). 최소 14이상의 버전 사용을 추천드립니다.
+> entryjs 의 `develop` 브랜치는 Node.js 22.15 이상이 필요합니다(2026.12.18 기준). 필요한 버전은 entryjs `package.json` 의 `engines` 항목에서 확인할 수 있습니다.
 
 Node.js를 설치하면 npm이 함께 설치됩니다.
 npm을 이용하여 라이브러리를 설치하고 관리할 수 있습니다.
@@ -56,10 +56,22 @@ node --version
 
 
 ---
-#### Yarn 설치
+#### 패키지 매니저 설치 (pnpm, yarn)
 
-엔트리 팀은 패키지 매니저로 yarn 을 사용합니다. 그러므로 yarn 을 통해 의존성 관리를 하는 것을 추천드립니다.  
-**yarn 설치가 필수사항은 아니지만, 패키지의 세부버전들이 yarn.lock에 맞추어져 있습니다. npm을 그대로 사용하실 경우 package-lock.json을 제거하시고 사용하시는 것을 추천드립니다.**
+프로젝트마다 쓰는 패키지 매니저가 다릅니다.
+
+| 프로젝트 | 패키지 매니저 | 기준 파일 |
+|---|---|---|
+| entryjs | pnpm | `pnpm-lock.yaml` |
+| entry-hw | yarn | `yarn.lock` |
+
+**entryjs 는 패키지의 세부버전들이 pnpm-lock.yaml 에 맞추어져 있으므로 pnpm 을 사용해 주세요.** `develop` 브랜치는 pnpm 11 이상이 필요합니다(2026.12.18 기준, `package.json` 의 `engines` 항목).
+
+```bash
+npm install --global pnpm
+```
+
+entry-hw 는 yarn 을 사용합니다. yarn 설치가 필수사항은 아니지만, 패키지의 세부버전들이 yarn.lock에 맞추어져 있습니다. npm을 그대로 사용하실 경우 package-lock.json을 제거하시고 사용하시는 것을 추천드립니다.
 
 yarn 을 설치한 경우, `npm install` 및 `npm run` 명령어는 `yarn` 으로 대체됩니다.  
 (`npm install -> yarn`, `npm run start -> yarn start`)
@@ -144,14 +156,12 @@ git checkout develop-hw
 ---
 #### 의존성 라이브러리 설치하기
 
-엔트리 프로젝트를 실행하려면 추가 라이브러리가 필요합니다. npm을 이용하여 필요한 라이브러리를 설치할 수 있습니다.
+엔트리 프로젝트를 실행하려면 추가 라이브러리가 필요합니다. 앞에서 설치한 패키지 매니저로 필요한 라이브러리를 설치할 수 있습니다.
 
 > entryjs 디렉터리에서 다음 명령어를 실행합니다.
 
 ```bash
-yarn
-//or
-npm install
+pnpm install
 ```
 
 > entry-hw 디렉터리에서 다음 명령어를 실행합니다.
@@ -177,9 +187,7 @@ npm run setting
 > entryjs 디렉터리에서 다음 명령어를 실행합니다.
 
 ```bash
-yarn serve
-//or
-npm run serve
+pnpm serve
 ```
 
 > entry-hw 디렉터리에서 다음 명령어를 실행합니다.

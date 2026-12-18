@@ -10,7 +10,7 @@ description:
 thumbnail: 
 author: Entrylabs
 date: 2024-02-29
-updated: 2024-03-04
+updated: 2026-12-18
 ---
 
 ## 수동설치
@@ -71,7 +71,7 @@ EntryJS를 웹 프로젝트에 성공적으로 통합하려면, EntryJS 라이�
     <script src="path/to/lib/entry-js/extern/lang/ko.js"></script>
 
     <!-- 의존성 라이브러리들 -->
-    <script src="path/to/lib/lodash/dist/lodash.min.js"></script>
+    <script src="path/to/lib/lodash/lodash.min.js"></script>
     <script src="path/to/js/ws/locales.js"></script>
     <script src="path/to/js/react18/react.production.min.js"></script>
     <script src="path/to/js/react18/react-dom.production.min.js"></script>
@@ -80,7 +80,7 @@ EntryJS를 웹 프로젝트에 성공적으로 통합하려면, EntryJS 라이�
     <script src="path/to/lib/SoundJS/lib/soundjs-0.6.0.min.js"></script>
     <script src="path/to/lib/SoundJS/lib/flashaudioplugin-0.6.0.min.js"></script>
     <script src="path/to/lib/jquery/jquery.min.js"></script>
-    <script src="path/to/lib/jquery-ui/ui/minified/jquery-ui.min.js"></script>
+    <script src="path/to/lib/jquery-ui/jquery-ui.min.js"></script>
     <script src="path/to/lib/velocity/velocity.min.js"></script>
     <script src="path/to/lib/codemirror/lib/codemirror.js"></script>
     <script src="path/to/lib/codemirror/addon/hint/show-hint.js"></script>

@@ -1,0 +1,579 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <title>실행 속도 옵션 — Entry Docs</title>
+        <meta charset="utf-8">
+        <meta name="description" content="Entry Docs - 엔트리 개발 가이드&위키">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd" />
+
+        <link rel="canonical" href="https://docs.playentry.org/entryjs/api/2026-12-18-performance.html"/>
+
+        <meta property="og:type" content="article">
+        <meta property="og:title" content="실행 속도 옵션 — Entry Docs">
+        <meta property="og:description" content="Entry Docs - 엔트리 개발 가이드&위키">
+        <meta property="og:image" content="https://docs.playentry.org/images/logo.png">
+
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:title" content="실행 속도 옵션 — Entry Docs">
+        <meta name="twitter:description" content="Entry Docs - 엔트리 개발 가이드&위키">
+        <meta name="twitter:image" content="https://docs.playentry.org/images/logo.png">
+
+        <link rel="apple-touch-icon" sizes="57x57" href="/images/icons/apple-icon-57x57.png">
+        <link rel="apple-touch-icon" sizes="60x60" href="/images/icons/apple-icon-60x60.png">
+        <link rel="apple-touch-icon" sizes="72x72" href="/images/icons/apple-icon-72x72.png">
+        <link rel="apple-touch-icon" sizes="76x76" href="/images/icons/apple-icon-76x76.png">
+        <link rel="apple-touch-icon" sizes="114x114" href="/images/icons/apple-icon-114x114.png">
+        <link rel="apple-touch-icon" sizes="120x120" href="/images/icons/apple-icon-120x120.png">
+        <link rel="apple-touch-icon" sizes="144x144" href="/images/icons/apple-icon-144x144.png">
+        <link rel="apple-touch-icon" sizes="152x152" href="/images/icons/apple-icon-152x152.png">
+        <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-icon-180x180.png">
+        <link rel="icon" type="image/png" sizes="192x192"  href="/images/icons/android-icon-192x192.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="96x96" href="/images/icons/favicon-96x96.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png">
+        <meta name="msapplication-TileImage" content="/images/icons/ms-icon-144x144.png">
+        <meta name="msapplication-TileColor" content="#4fc08d">
+        <meta name="theme-color" content="#4fc08d">
+
+        <meta name="msapplication-config" content="browserconfig.xml">
+        <link rel="manifest" href="/manifest.json">
+
+        <link href='//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono' rel='stylesheet' type='text/css'>
+        <link href='//fonts.googleapis.com/css?family=Dosis:500' rel='stylesheet' type='text/css'>
+
+        <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+
+        <!-- main page styles -->
+        
+<link rel="stylesheet" href="/css/page.css">
+
+
+        <!-- this needs to be loaded before guide's inline scripts -->
+        <script>window.PAGE_TYPE = "entryjs"</script>
+
+        <!-- ga -->
+        <script>
+            (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+            (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+            m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+            })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+            ga('create', 'UA-103554573-1', 'auto');
+            ga('send', 'pageview');
+        </script>
+        
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "author": {
+            "@type": "Person",
+            "name": "Entrylabs"
+        },
+        "headline": "실행 속도 옵션",
+        "image": "https://docs.playentry.org/images/logo.png",
+        
+        
+        "datePublished": "2026-12-18",
+        "dateCreated": "2026-12-18",
+        "dateModified": "2026-12-18",
+        "url": "https://docs.playentry.org/entryjs/api/2026-12-18-performance.html",
+        "description": "Entry Docs - 엔트리 개발 가이드&위키",
+        "wordCount": "266",
+        "publisher": "Entrylabs",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://docs.playentry.org/entryjs/api/2026-12-18-performance.html"
+        }
+    }
+</script>
+    <meta name="generator" content="Hexo 8.1.2"></head>
+    <body class="docs">
+        <div id="mobile-bar" >
+            <a class="menu-button"></a>
+            <a class="logo" href="/"></a>
+        </div>
+        <div id="header">
+  <a id="logo" href="/">
+    <img src="/images/logo.png">
+  </a>
+  <ul id="nav">
+    <li class="search-query-nav-wrapper">
+  <pagefind-modal-trigger id="search-query-nav" placeholder="검색"></pagefind-modal-trigger>
+</li>
+<li>
+  <a href="/entryjs/" class="nav-link current" itemprop="url">개발 가이드</a>
+</li>
+<li>
+  <a href="/guide/" class="nav-link" itemprop="url">하드웨어 가이드</a>
+</li>
+<li>
+    <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
+</li>
+<li>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
+</li>
+
+  </ul>
+</div>
+
+        
+            <div id="main" class="fix-sidebar">
+                
+                    
+    <div class="sidebar">
+    <div class="sidebar-inner">
+        <ul class="main-menu">
+            <li class="search-query-sidebar-wrapper">
+  <pagefind-modal-trigger id="search-query-sidebar" placeholder="검색" hide-shortcut></pagefind-modal-trigger>
+</li>
+<li>
+  <a href="/entryjs/" class="nav-link current" itemprop="url">개발 가이드</a>
+</li>
+<li>
+  <a href="/guide/" class="nav-link" itemprop="url">하드웨어 가이드</a>
+</li>
+<li>
+    <a href="/user/" class="nav-link" itemprop="url">사용자 위키</a>
+</li>
+<li>
+  <a href="http://github.com/entrylabs/" rel="external nofollow noreferrer" target="_blank" class="nav-link" itemprop="url">GitHub</a>
+</li>
+
+        </ul>
+        <div class="list">
+            <ul class="menu-root">
+    
+    
+    
+            
+        
+            
+        
+            
+        
+            
+        
+            
+        
+            
+        
+            
+        
+            
+        
+            
+        
+            
+        
+            
+                
+                
+                    
+                        <li><h3>시작하기</h3></li>
+                    
+                
+                <li>
+                    <a href="/entryjs/index.html" class="sidebar-link" itemprop="url">소개</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/started/2024-02-29-installation.html" class="sidebar-link" itemprop="url">설치방법</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/started/2024-02-29-structure.html" class="sidebar-link" itemprop="url">프로젝트 구조</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/started/2024-03-05-run.html" class="sidebar-link" itemprop="url">EntryJS 실행하기</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/started/2024-05-03-example.html" class="sidebar-link" itemprop="url">기본예제</a>
+                </li>
+            
+        
+            
+                
+                
+                    
+                        <li><h3>API문서</h3></li>
+                    
+                
+                <li>
+                    <a href="/entryjs/api/2024-02-29-api.html" class="sidebar-link" itemprop="url">핵심 API</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/api/2024-02-29-data.html" class="sidebar-link" itemprop="url">Entry Event 사용법</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/api/2024-02-29-event.html" class="sidebar-link" itemprop="url">Entry Event 목록</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/api/2024-03-05-util.html" class="sidebar-link" itemprop="url">Entry Util</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/api/2024-02-29-popup.html" class="sidebar-link" itemprop="url">팝업 관리</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/api/2024-03-05-static.html" class="sidebar-link" itemprop="url">STATIC JS</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/api/2024-04-24-ml.html" class="sidebar-link" itemprop="url">인공지능 학습하기</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/api/2026-12-18-performance.html" class="sidebar-link current" itemprop="url">실행 속도 옵션</a>
+                </li>
+            
+        
+            
+                
+                
+                    
+                        <li><h3>고급 기능 블록</h3></li>
+                    
+                
+                <li>
+                    <a href="/entryjs/blocks/2024-03-25-expansion-block.html" class="sidebar-link" itemprop="url">확장블록</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/blocks/2024-04-17-ai-block.html" class="sidebar-link" itemprop="url">인공지능 블록</a>
+                </li>
+            
+        
+            
+                
+                
+                    
+                        <li><h3>타입정의</h3></li>
+                    
+                
+                <li>
+                    <a href="/entryjs/typedef/2024-03-11-init-options.html" class="sidebar-link" itemprop="url">Init Options</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/typedef/2024-03-15-function-data.html" class="sidebar-link" itemprop="url">Function Data</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/typedef/2024-03-15-interface-state.html" class="sidebar-link" itemprop="url">Interface State</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/typedef/2024-03-15-message-data.html" class="sidebar-link" itemprop="url">Message Data</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/typedef/2024-03-15-object-data.html" class="sidebar-link" itemprop="url">Object Data</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/typedef/2024-03-15-project-data.html" class="sidebar-link" itemprop="url">Project Data</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/typedef/2024-03-15-scene-data.html" class="sidebar-link" itemprop="url">Scene Data</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/typedef/2024-03-15-table-data.html" class="sidebar-link" itemprop="url">Table Data</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/typedef/2024-03-15-variable-data.html" class="sidebar-link" itemprop="url">Variable Data</a>
+                </li>
+            
+        
+            
+                
+                
+                    
+                        <li><h3>파일 관리</h3></li>
+                    
+                
+                <li>
+                    <a href="/entryjs/file/2024-07-24-ent.html" class="sidebar-link" itemprop="url">ENT파일 관리</a>
+                </li>
+            
+        
+            
+                
+                
+                    
+                        <li><h3>기타</h3></li>
+                    
+                
+                <li>
+                    <a href="/entryjs/etc/2024-02-29-faq.html" class="sidebar-link" itemprop="url">자주 묻는 질문(FAQ)</a>
+                </li>
+            
+        
+</ul>
+
+        </div>
+    </div>
+</div>
+
+
+<div data-pagefind-body class="content entryjs with-sidebar ">
+    
+      
+    
+    
+      <h1>실행 속도 옵션</h1>
+    
+    <p>EntryJS 에는 블록 실행을 빠르게 하는 컴파일러가 두 개 들어 있고, 둘 다 기본으로 켜져 있습니다. 블록 실행 순서와 결과는 기존 인터프리터와 같습니다. 이 페이지는 컴파일러가 하는 일과 끄는 방법을 설명합니다.</p>
+<blockquote>
+<p>이 기능은 entryjs 의 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/pull/3153">#3153</a>, <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/pull/3160">#3160</a> 으로 <code>develop</code> 브랜치에 들어갔고, 이 변경이 포함된 릴리스부터 적용됩니다.</p>
+</blockquote>
+<h2 id="옵션"><a href="#옵션" class="headerlink" title="옵션"></a>옵션</h2><table>
+<thead>
+<tr>
+<th>옵션</th>
+<th>타입</th>
+<th>기본값</th>
+<th>설명</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Entry.useBlockCompiler</td>
+<td>boolean</td>
+<td>켜짐</td>
+<td>값 블록(계산, 비교, 변수 값 등)의 계산을 JS 함수로 컴파일합니다.</td>
+</tr>
+<tr>
+<td>Entry.useTurboCompiler</td>
+<td>boolean</td>
+<td>켜짐</td>
+<td>스크립트(이벤트 블록부터 끝까지)를 함수 하나로 컴파일합니다.</td>
+</tr>
+</tbody></table>
+<p>두 옵션 모두 <code>false</code> 로 두면 꺼지고 기존 인터프리터로만 실행합니다. 값은 작품을 실행하기 전에 정해 주세요.</p>
+<figure class="highlight js"><table><tr><td class="code"><pre><span class="line"><span class="title class_">Entry</span>.<span class="property">useTurboCompiler</span> = <span class="literal">false</span>; <span class="comment">// 스크립트 컴파일러 끄기</span></span><br><span class="line"><span class="title class_">Entry</span>.<span class="property">useBlockCompiler</span> = <span class="literal">false</span>; <span class="comment">// 값 블록 컴파일러 끄기</span></span><br></pre></td></tr></table></figure>
+
+<p>특정 작품이 이전과 다르게 동작한다면 먼저 <code>Entry.useTurboCompiler</code> 를 끄고 같은 증상이 나는지 확인해 주세요. 끈 뒤에 증상이 사라진다면 <a target="_blank" rel="noopener external nofollow noreferrer" href="https://github.com/entrylabs/entryjs/issues">EntryJS 저장소</a>에 작품과 함께 알려 주시기 바랍니다.</p>
+<h2 id="컴파일하지-않는-경우"><a href="#컴파일하지-않는-경우" class="headerlink" title="컴파일하지 않는 경우"></a>컴파일하지 않는 경우</h2><p>컴파일러는 기존과 똑같이 실행할 수 있는 스크립트만 컴파일합니다. 그렇지 않은 스크립트는 자동으로 기존 인터프리터가 실행하므로 따로 처리할 것은 없습니다. 다음 경우가 여기에 해당합니다.</p>
+<ul>
+<li><a href="/entryjs/api/2024-02-29-event.html#blockExecute">blockExecute</a>, <a href="/entryjs/api/2024-02-29-event.html#blockExecuteEnd">blockExecuteEnd</a> 이벤트를 듣는 리스너가 있는 경우. 실행 중인 블록을 강조해 보여 주는 화면이 여기에 해당합니다.</li>
+<li>블록 실행을 채점하는 블록이 들어 있는 작품을 실행하는 경우</li>
+<li>컴파일러가 같은 결과를 보장하지 못하는 블록 조합이 들어 있는 스크립트</li>
+</ul>
+<p>스크립트를 컴파일하지 못한 이유는 <code>Entry.turboDebug</code> 에 함수를 넣어 받아 볼 수 있습니다.</p>
+<figure class="highlight js"><table><tr><td class="code"><pre><span class="line"><span class="title class_">Entry</span>.<span class="property">turboDebug</span> = <span class="keyword">function</span> (<span class="params">error</span>) &#123;</span><br><span class="line">    <span class="variable language_">console</span>.<span class="title function_">log</span>(error.<span class="property">message</span>);</span><br><span class="line">&#125;;</span><br></pre></td></tr></table></figure>
+
+<h2 id="보안-정책-CSP-을-쓰는-경우"><a href="#보안-정책-CSP-을-쓰는-경우" class="headerlink" title="보안 정책(CSP)을 쓰는 경우"></a>보안 정책(CSP)을 쓰는 경우</h2><p>스크립트 컴파일러는 <code>new Function</code> 을 사용합니다. 페이지의 CSP 가 이를 막고 있으면 컴파일러는 스스로 꺼지고 기존 인터프리터로 실행합니다. 작품은 그대로 실행되지만 속도 개선은 적용되지 않습니다.</p>
+
+    
+    <div class="footer" data-pagefind-ignore>
+      Caught a mistake or want to contribute to the documentation?
+      <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/entryjs/api/2026-12-18-performance.md" rel="external nofollow noreferrer" target="_blank"> -->
+      <a href="https://github.com/entrylabs/docs/blob/master/source/entryjs/api/2026-12-18-performance.md" rel="external nofollow noreferrer" target="_blank" itemprop="url">
+        Edit this page on Github!
+      </a>
+    </div>
+</div>
+
+                
+            </div>
+            <script src="/js/smooth-scroll.min.js"></script>
+        
+
+        <!-- main custom script for sidebars, version selects etc. -->
+        <script src="/js/css.escape.js"></script>
+        <script src="/js/common.js"></script>
+
+        <!-- 검색: hexo generate 뒤 public/ 을 색인한 Pagefind -->
+        <link rel="stylesheet" href="/pagefind/pagefind-component-ui.css">
+        <link rel="stylesheet" href="/css/search.css">
+        <pagefind-config lang="ko" bundle-path="/pagefind/"></pagefind-config>
+        
+<pagefind-modal>
+  <pagefind-modal-header>
+    <pagefind-input></pagefind-input>
+  </pagefind-modal-header>
+  <pagefind-modal-body>
+    <div class="search-panel" data-search-panel>
+      <section class="search-panel-section" data-search-recent hidden>
+        <h2 class="search-panel-title">최근 검색어</h2>
+        <ul class="search-recent" data-search-recent-list></ul>
+      </section>
+      
+      <section class="search-panel-section">
+        <h2 class="search-panel-title">추천 검색어</h2>
+        <ul class="search-chips">
+          
+          <li><button type="button" class="search-chip" data-search-term="블록">블록</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="변수">변수</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="신호 보내기">신호 보내기</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="함수 만들기">함수 만들기</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="하드웨어 연결">하드웨어 연결</button></li>
+          
+          <li><button type="button" class="search-chip" data-search-term="오브젝트">오브젝트</button></li>
+          
+        </ul>
+      </section>
+      
+      
+      <section class="search-panel-section">
+        <h2 class="search-panel-title">가이드 바로가기</h2>
+        <div class="search-shortcuts">
+          
+          <div class="search-shortcut-group">
+            <h3 class="search-shortcut-title">개발 가이드</h3>
+            <ul class="search-shortcut-list">
+              
+              <li><a class="search-shortcut-link" href="/entryjs/index.html">소개</a></li>
+              
+              <li><a class="search-shortcut-link" href="/entryjs/started/2024-02-29-installation.html">설치방법</a></li>
+              
+              <li><a class="search-shortcut-link" href="/entryjs/started/2024-02-29-structure.html">프로젝트 구조</a></li>
+              
+            </ul>
+          </div>
+          
+          <div class="search-shortcut-group">
+            <h3 class="search-shortcut-title">하드웨어 가이드</h3>
+            <ul class="search-shortcut-list">
+              
+              <li><a class="search-shortcut-link" href="/guide/index.html">시작하기</a></li>
+              
+              <li><a class="search-shortcut-link" href="/guide/quick_start/2018-07-30-tutorial.html">엔트리 하드웨어 개발 튜토리얼</a></li>
+              
+              <li><a class="search-shortcut-link" href="/guide/basic/setting_environment.html">개발 환경 세팅</a></li>
+              
+            </ul>
+          </div>
+          
+          <div class="search-shortcut-group">
+            <h3 class="search-shortcut-title">사용자 위키</h3>
+            <ul class="search-shortcut-list">
+              
+              <li><a class="search-shortcut-link" href="/user/index.html">시작하기</a></li>
+              
+              <li><a class="search-shortcut-link" href="/user/what-is-project.html">작품</a></li>
+              
+              <li><a class="search-shortcut-link" href="/user/header.html">상단 메뉴</a></li>
+              
+            </ul>
+          </div>
+          
+        </div>
+      </section>
+      
+    </div>
+    <pagefind-summary></pagefind-summary>
+    <pagefind-results></pagefind-results>
+  </pagefind-modal-body>
+  <pagefind-modal-footer>
+    <pagefind-keyboard-hints></pagefind-keyboard-hints>
+  </pagefind-modal-footer>
+</pagefind-modal>
+
+        <script type="module" src="/pagefind/pagefind-component-ui.js"></script>
+        <script type="module" src="/js/search-panel.js"></script>
+
+        <!-- fastclick -->
+        <script src="//cdnjs.cloudflare.com/ajax/libs/fastclick/1.0.6/fastclick.min.js"></script>
+        <script>
+        document.addEventListener('DOMContentLoaded', function() {
+          FastClick.attach(document.body)
+        }, false)
+        </script>
+    </body>
+</html>

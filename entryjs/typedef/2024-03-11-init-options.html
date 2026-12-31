@@ -78,10 +78,10 @@
         
         "datePublished": "2024-03-11",
         "dateCreated": "2024-03-11",
-        "dateModified": "2024-04-15",
+        "dateModified": "2026-12-18",
         "url": "https://docs.playentry.org/entryjs/typedef/2024-03-11-init-options.html",
         "description": "Entry Docs - 엔트리 개발 가이드&위키",
-        "wordCount": "117",
+        "wordCount": "188",
         "publisher": "Entrylabs",
         "mainEntityOfPage": {
             "@type": "WebPage",
@@ -271,6 +271,14 @@
                     <a href="/entryjs/api/2024-04-24-ml.html" class="sidebar-link" itemprop="url">인공지능 학습하기</a>
                 </li>
             
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/api/2026-12-18-performance.html" class="sidebar-link" itemprop="url">실행 속도 옵션</a>
+                </li>
+            
         
             
                 
@@ -418,7 +426,7 @@
 <tbody><tr>
 <td>type</td>
 <td>‘workspace’|’minimize’</td>
-<td>entryjs를 띄울 기본형식. ‘’</td>
+<td>entryjs를 띄울 기본형식. (workspace: 만들기 환경, minimize: 구경하기 환경)</td>
 </tr>
 <tr>
 <td>libDir</td>
@@ -451,7 +459,12 @@
 <td>웹폰트 정보</td>
 </tr>
 <tr>
-<td>objectAddable</td>
+<td>projectsaveable</td>
+<td>boolean</td>
+<td>프로젝트 저장가능 여부 (true)</td>
+</tr>
+<tr>
+<td>objectaddable</td>
 <td>boolean</td>
 <td>오브젝트 추가가능 여부 (true)</td>
 </tr>
@@ -513,7 +526,7 @@
 <tr>
 <td>textCodingEnable</td>
 <td>boolean</td>
-<td>엔트리 파이선 사용가능 여부 (true)</td>
+<td>엔트리 파이선 사용가능 여부 (false)</td>
 </tr>
 <tr>
 <td>hardwareEnable</td>
@@ -523,17 +536,57 @@
 <tr>
 <td>expansionDisable</td>
 <td>boolean</td>
-<td>확장블록 사용가능 여부 (true)</td>
+<td>확장블록 사용 안 함 (false). true 로 주면 확장블록을 쓸 수 없습니다.</td>
 </tr>
 <tr>
 <td>aiUtilizeDisable</td>
 <td>boolean</td>
-<td>인공지능블록 사용가능 여부 (true)</td>
+<td>인공지능블록 사용 안 함 (false). true 로 주면 인공지능블록을 쓸 수 없습니다.</td>
 </tr>
 <tr>
 <td>blockSaveImageEnable</td>
 <td>boolean</td>
 <td>블록 이미지로 저장하기 사용가능 여부 (true)</td>
+</tr>
+<tr>
+<td>exportObjectEnable</td>
+<td>boolean</td>
+<td>오브젝트 내보내기 사용가능 여부 (true)</td>
+</tr>
+<tr>
+<td>fullScreenEnable</td>
+<td>boolean</td>
+<td>전체 화면 사용가능 여부 (true)</td>
+</tr>
+<tr>
+<td>backpackDisable</td>
+<td>boolean</td>
+<td>나의 보관함 사용 안 함 (false)</td>
+</tr>
+<tr>
+<td>readOnly</td>
+<td>boolean</td>
+<td>읽기 전용 (false). true 로 주면 소리·장면 수정과 오브젝트 추가가 막힙니다.</td>
+</tr>
+<tr>
+<td>isStartOnLoaded</td>
+<td>boolean</td>
+<td>구경하기 환경에서 프로젝트를 불러오면 바로 실행할지 여부 (false)</td>
+</tr>
+<tr>
+<td>useWebGL</td>
+<td>boolean</td>
+<td>WebGL(PixiJS) 렌더러 사용 여부 (false). PixiJS 를 먼저 불러와야 합니다.</td>
+</tr>
+<tr>
+<td>paintMode</td>
+<td>string</td>
+<td>그림판 종류 (기본값: ‘entry-paint’)</td>
+</tr>
+<tr>
+<td>modalContainer</td>
+<td>HTMLElement</td>
+<td>모달을 붙일 DOM 노드 (기본값: document.body)</td>
 </tr>
 </tbody></table>
 

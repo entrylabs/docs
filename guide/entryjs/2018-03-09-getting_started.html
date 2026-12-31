@@ -76,12 +76,12 @@
         "image": "https://docs.playentry.org/images/logo.png",
         
         
-        "datePublished": "2026-12-03",
-        "dateCreated": "2026-12-03",
-        "dateModified": "2026-12-03",
+        "datePublished": "2026-12-31",
+        "dateCreated": "2026-12-31",
+        "dateModified": "2026-12-31",
         "url": "https://docs.playentry.org/guide/entryjs/2018-03-09-getting_started.html",
         "description": "Entry Docs - 엔트리 개발 가이드&위키",
-        "wordCount": "281",
+        "wordCount": "290",
         "publisher": "Entrylabs",
         "mainEntityOfPage": {
             "@type": "WebPage",
@@ -459,13 +459,14 @@
 <p>기본 브랜치를 먼저 <code>develop-hw</code> 로 수정해주세요. 현재 브랜치가 <code>develop-hw</code> 라면 수정할 필요 없습니다.</p>
 <figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ git checkout develop-hw</span><br></pre></td></tr></table></figure>
 
-<h3 id="의존성-모듈-설치"><a href="#의존성-모듈-설치" class="headerlink" title="의존성 모듈 설치"></a>의존성 모듈 설치</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ npm install</span><br></pre></td></tr></table></figure>
+<h3 id="의존성-모듈-설치"><a href="#의존성-모듈-설치" class="headerlink" title="의존성 모듈 설치"></a>의존성 모듈 설치</h3><p>entryjs 는 패키지 매니저로 pnpm 을 사용합니다. 설치 방법은 <a href="/guide/basic/setting_environment.html">개발환경설정</a>을 참고해 주세요.</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ pnpm install</span><br></pre></td></tr></table></figure>
 
 <h3 id="테스트용-워크스페이스-페이지-로드"><a href="#테스트용-워크스페이스-페이지-로드" class="headerlink" title="테스트용 워크스페이스 페이지 로드"></a>테스트용 워크스페이스 페이지 로드</h3><p>단순 블록 개발의 경우, 내장되어있는 dev-server 를 실행하여 워크스페이스를 확인해 볼 수 있습니다.<br>아래의 명령어를 통해 <code>localhost:8080</code> 서버를 띄울 수 있습니다.</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ npm run serve</span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ pnpm serve</span><br></pre></td></tr></table></figure>
 
 <h3 id="빌드"><a href="#빌드" class="headerlink" title="빌드"></a>빌드</h3><p>일반 개발시에는 빌드작업이 필요없습니다. 하지만 빌드 결과물이 필요한 경우 (오프라인 프로젝트 및 기타 위치에서 사용) 유효합니다.</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ npm run dev <span class="comment"># 개발모드로 실행 (파일 수정시 실시간으로 빌드 파일이 생성됨)</span></span><br><span class="line">$ npm run dist <span class="comment"># 프로덕션 빌드파일 생성</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ pnpm dev <span class="comment"># 개발모드로 실행 (파일 수정시 실시간으로 빌드 파일이 생성됨)</span></span><br><span class="line">$ pnpm dist <span class="comment"># 프로덕션 빌드파일 생성</span></span><br></pre></td></tr></table></figure>
 
     
       <div class="guide-links" data-pagefind-ignore>

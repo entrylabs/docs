@@ -78,10 +78,10 @@
         
         "datePublished": "2024-02-29",
         "dateCreated": "2024-02-29",
-        "dateModified": "2024-03-18",
+        "dateModified": "2026-12-18",
         "url": "https://docs.playentry.org/entryjs/api/2024-02-29-event.html",
         "description": "Entry Docs - 엔트리 개발 가이드&위키",
-        "wordCount": "716",
+        "wordCount": "749",
         "publisher": "Entrylabs",
         "mainEntityOfPage": {
             "@type": "WebPage",
@@ -269,6 +269,14 @@
                 
                 <li>
                     <a href="/entryjs/api/2024-04-24-ml.html" class="sidebar-link" itemprop="url">인공지능 학습하기</a>
+                </li>
+            
+                
+                
+                    
+                
+                <li>
+                    <a href="/entryjs/api/2026-12-18-performance.html" class="sidebar-link" itemprop="url">실행 속도 옵션</a>
                 </li>
             
         
@@ -524,6 +532,9 @@
 </ul>
 <h2 id="프로젝트-이벤트"><a href="#프로젝트-이벤트" class="headerlink" title="프로젝트 이벤트"></a>프로젝트 이벤트</h2><h3 id="beforeStop"><a href="#beforeStop" class="headerlink" title="beforeStop"></a>beforeStop</h3><p>프로젝트의 실행이 중지되기 바로 전에 발생합니다.</p>
 <h3 id="blockExecute"><a href="#blockExecute" class="headerlink" title="blockExecute"></a>blockExecute</h3><p>프로그래밍 블록의 실행이 시작될 때 발생합니다.</p>
+<blockquote>
+<p>이 이벤트나 <a href="#blockExecuteEnd">blockExecuteEnd</a> 를 듣는 리스너가 있으면 EntryJS 는 스크립트를 컴파일하지 않고 블록을 하나씩 실행합니다. 이벤트는 블록마다 그대로 발생하지만 블록 실행 속도는 느려질 수 있습니다. 자세한 내용은 <a href="/entryjs/api/2026-12-18-performance.html">실행 속도 옵션</a>을 확인해 주세요.</p>
+</blockquote>
 <table>
 <thead>
 <tr>

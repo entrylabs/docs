@@ -10,7 +10,7 @@ description:
 thumbnail: 
 author: Entrylabs
 date: 2024-02-29
-updated: 2024-03-04
+updated: 2026-12-18
 ---
 
 ## 수동설치
@@ -22,10 +22,11 @@ EntryJS를 사용하여 프로젝트에 풍부한 프로그래밍 교육 기능�
    - 최신 Tag를 확인하시면 됩니다. https://github.com/entrylabs/entryjs/tags
 
 2. **라이브러리 다운로드**:
-   - 원하는 버전의 EntryJS 파일을 다운로드합니다. 일반적으로는 `entry.min.js` 같은 압축된 JavaScript 파일을 사용하게 됩니다.
+   - 원하는 버전의 EntryJS 를 다운로드합니다. `dist` 폴더에 들어 있는 파일을 사용하게 됩니다.
 
 3. **웹 프로젝트에 포함시키기**:
-   - 다운로드한 `entry.min.js` 파일을 웹 프로젝트의 적절한 위치에 저장합니다. 그리고 HTML 파일 내에서 이 JavaScript 파일을 참조하도록 `<script>` 태그를 추가합니다.
+   - 다운로드한 `dist` 폴더를 웹 프로젝트의 적절한 위치에 저장합니다. 그리고 HTML 파일 내에서 `dist/entry.min.js` 를 참조하도록 `<script>` 태그를 추가합니다.
+   - `dist` 폴더에 `hardware.*.js` 같은 파일이 함께 들어 있는 버전은 `entry.min.js` 만 옮기면 안 됩니다. 아래 "dist 폴더는 통째로 둡니다" 절을 확인해 주세요.
 
 > entry-tool도 [공개 배포](https://github.com/entrylabs/entry-tool/tree/dist/develop/dist)되고 있습니다.
 
@@ -47,6 +48,37 @@ EntryJS를 사용하여 프로젝트에 풍부한 프로그래밍 교육 기능�
 
 4. **EntryJS 사용 시작하기**:
    - `<script>` 태그 내부 또는 별도의 JavaScript 파일에서 EntryJS의 기능을 사용하여 프로젝트를 구현합니다.
+
+## dist 폴더는 통째로 둡니다
+
+`dist` 폴더에 `hardware.*.js`, `ai-learning-*.js` 같은 파일이 함께 들어 있는 버전부터는 `entry.min.js` 가 모든 코드를 담고 있지 않습니다. 하드웨어 블록과 인공지능 모델 학습 모듈처럼 일부 작품에서만 쓰는 코드는 따로 나뉘어 있고, 필요해질 때 `entry.min.js` 가 직접 받아 옵니다. 그래서 작품을 열 때 처음 받는 파일이 작아졌습니다.
+
+| 파일 | 내용 | 받는 시점 |
+|---|---|---|
+| `entry.min.js` | EntryJS 본체 | 페이지를 열 때 |
+| `hardware.*.js` | 하드웨어 블록 | 만들기 환경을 열 때. 구경하기 환경에서는 필요할 때 |
+| `ai-learning-*.js`, `libkhaiii.wasm` | 인공지능 모델 학습 모듈 | 해당 모델을 불러올 때 |
+| `newmotion-worker.*.js` 와 숫자로 시작하는 `*.js` | 워커와 공통 코드 | 필요할 때 |
+
+파일 이름의 `*` 자리는 빌드마다 바뀌는 값입니다. 파일을 골라서 옮기지 말고 `dist` 폴더를 통째로 `entry.min.js` 와 같은 위치에 두세요. 나뉜 파일이 없으면 하드웨어 블록이나 인공지능 모델 학습이 필요한 순간에 404 오류가 나고 그 기능이 동작하지 않습니다.
+
+### 나뉜 파일을 찾는 위치
+
+`entry.min.js` 는 나뉜 파일을 자기 자신이 있는 폴더에서 찾습니다. `/lib/entry-js/dist/entry.min.js` 로 불러왔다면 `/lib/entry-js/dist/` 에서 받으므로, `dist` 폴더를 통째로 두었다면 따로 설정할 것이 없습니다.
+
+다음 경우에는 EntryJS 를 불러오기 전에 위치를 직접 정해 주세요.
+
+- 나뉜 파일을 `entry.min.js` 와 다른 주소에 둔 경우
+- `entry.min.js` 를 `<script>` 태그로 불러오지 않는 경우(다른 번들에 합친 경우 등). 이때는 스크립트 위치를 알 수 없어 페이지 주소 기준의 `dist/` 에서 찾게 됩니다.
+
+```html
+<script>
+    window.PUBLIC_PATH_FOR_ENTRYJS = '/lib/entry-js/dist/';
+</script>
+<script src="path/to/lib/entry-js/dist/entry.min.js"></script>
+```
+
+> 워커 파일은 브라우저 규칙상 페이지와 같은 출처(origin)에서만 열립니다. `dist` 폴더는 페이지와 같은 출처에 두는 것을 권장합니다.
 
 ## 의존성 라이브러리 포함하기
 
@@ -71,7 +103,7 @@ EntryJS를 웹 프로젝트에 성공적으로 통합하려면, EntryJS 라이�
     <script src="path/to/lib/entry-js/extern/lang/ko.js"></script>
 
     <!-- 의존성 라이브러리들 -->
-    <script src="path/to/lib/lodash/dist/lodash.min.js"></script>
+    <script src="path/to/lib/lodash/lodash.min.js"></script>
     <script src="path/to/js/ws/locales.js"></script>
     <script src="path/to/js/react18/react.production.min.js"></script>
     <script src="path/to/js/react18/react-dom.production.min.js"></script>
@@ -80,7 +112,7 @@ EntryJS를 웹 프로젝트에 성공적으로 통합하려면, EntryJS 라이�
     <script src="path/to/lib/SoundJS/lib/soundjs-0.6.0.min.js"></script>
     <script src="path/to/lib/SoundJS/lib/flashaudioplugin-0.6.0.min.js"></script>
     <script src="path/to/lib/jquery/jquery.min.js"></script>
-    <script src="path/to/lib/jquery-ui/ui/minified/jquery-ui.min.js"></script>
+    <script src="path/to/lib/jquery-ui/jquery-ui.min.js"></script>
     <script src="path/to/lib/velocity/velocity.min.js"></script>
     <script src="path/to/lib/codemirror/lib/codemirror.js"></script>
     <script src="path/to/lib/codemirror/addon/hint/show-hint.js"></script>
